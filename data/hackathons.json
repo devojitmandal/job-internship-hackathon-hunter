@@ -1,5 +1,19 @@
 [
   {
+    "id": "devfolio_2689d878c21e4cf1a61a50f5104587f0",
+    "name": "Clash of Commits",
+    "platform": "Devfolio",
+    "tagline": "Every commit is a battle!",
+    "description": "# CLASH OF COMMITS\n### Build Your Clan. Prepare for War. Claim the Crown.\n\nThe kingdom is calling. The battlefield is open. Is your clan ready?\n\n**Clash of Commits** is not your usual hackathon. It's a clan-based coding battlefield where ideas become weapons, code becomes your arsenal, and only the strongest clans make it to the crown.\n\nGather your squad of **4-5 members**, bring your boldest ideas, and prepare to battle through three rounds of innovation. Build your base, survive the raid, and fight your way into the Arena Finals!\n\nRound 0 PPT submission link(mandatory for further rounds): [https://clash-of-commits.ieeerasvitc.in/submit](https://clash-of-commits.ieeerasvitc.in/submit)\n\n\n**One battlefield. 120 clans. One crown.**\n\n---\n\n## ⚠️ BEFORE YOU ENTER THE BATTLEFIELD\n\n**This registration is ONLY for Round 1 – Build Your Base (Online).**\n\nRegistering here does not guarantee participation in the offline rounds.\n\n- Shortlisted clans must complete a separate registration through the institute portal to secure their participation in the offline rounds.\n- Clans that fail to complete the institute portal registration will not be eligible to compete offline, even if shortlisted.\n- **Joining the official [WhatsApp group](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl) is MANDATORY.** All announcements, shortlists, deadlines, problem statements, and schedule updates will be shared there first.\n- Missing important announcements will not qualify clans for rescheduling or special exceptions.\n\n**Battlefield Communication Channels**\n- WhatsApp Group: [https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl)\n\n---\n\n## THE ROAD TO THE CROWN\n\nThree rounds. Two Clan Wars. One ultimate champion.\n\n### ROUND 1: BUILD YOUR BASE\n*Online | Idea Submission*\n\nEvery legendary kingdom starts with a strong foundation. This is where your clan makes its first move.\n\nSubmit a **10-slide idea deck** showcasing:\n- The problem you're setting out to solve.\n- Who you're building for.\n- Your proposed solution.\n- Your technology stack.\n- Your execution and build plan.\n\nEvery submission will be evaluated, and the **top 120 clans** will earn their place in the offline battlefield.\n\nBuild wisely. Your journey starts here.\n\n### ROUND 2: THE RAID\n*Offline | 24-Hour Hackathon*\n\n\nThe shortlisted clans enter campus for an intense **24-hour building showdown**. Turn your ideas into working solutions, tackle problem statements, collaborate with mentors, and make every second count.\n\nBut the battlefield has its own economy: **ELIXIR**.\n\nOnce the code freeze hits, it's time for **CLAN WAR I**.\n\nJudges evaluate every submission based on innovation, technical depth, impact, and execution. Only the **top 8 clans** survive the raid and advance to the Arena Finals.\n\n### ROUND 3: ARENA FINALS\n*Offline | The Ultimate Pitch Battle*\n\nEight clans enter. Only one walks away with the crown.\n\nWelcome to **CLAN WAR II**.\n\nThe top 8 clans face off in a knockout pitching bracket. Present your solution, demonstrate what you've built, and convince the judges why your clan deserves the throne.\n\nWith a live audience, high-stakes presentations, and an audience vote, every pitch matters.\n\nThe final showdown is the **CROWN MATCH** — where the last two contenders battle it out to determine the ultimate champion.\n\n---\n## CHOOSE YOUR BATTLEFIELD\n\nEight tracks. Countless possibilities. Your clan decides what to build.\n\n**AI & MACHINE LEARNING**\nBuild intelligent agents, develop generative AI applications, explore computer vision, or push the boundaries of predictive models and edge AI.\n\n**ROBOTICS & IoT**\nBring hardware to life with autonomous systems, drones, smart sensors, microcontrollers, embedded intelligence, and connected technologies.\n\n**WEB & APPLICATIONS**\nCreate powerful full-stack platforms, mobile applications, SaaS products, developer tools, and scalable digital experiences.\n\n**BLOCKCHAIN & WEB3**\nExplore decentralised applications, smart contracts, DeFi, DAOs, digital assets, and next-generation decentralised infrastructure.\n\n**CYBERSECURITY**\nChallenge vulnerabilities, strengthen digital security, develop threat detection systems, and explore ethical hacking, privacy, and digital forensics.\n\n**FINTECH & BUSINESS INNOVATION**\nReimagine financial services through digital payments, financial intelligence, automation, algorithmic trading, and innovative business solutions.\n\n## READY TO CLAIM THE CROWN?\n\nYour clan has been formed. Your strategy is ready. Now it's time to enter the battlefield.\n\n**YOUR NEXT MOVES:**\n\n1. **Register Your Clan: Devfolio Registration\n2. **Join the WhatsApp Group:** [https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl)\n3. **Build Your Base:** Submit your 10-slide idea deck before deadline.\n4. **Prepare for the Raid:** If shortlisted, complete your institute portal registration to secure your offline participation.\n\n**BUILD YOUR BASE. SURVIVE THE RAID. CONQUER THE ARENA.**\n\n*The battlefield awaits. The crown belongs to the strongest.*",
+    "dates": "2026-12-04 to 2026-12-05",
+    "location": "VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India",
+    "is_online": false,
+    "prizes": "Prize pool & perks listed on site",
+    "url": "https://clash-of-commits.devfolio.co",
+    "source": "Devfolio API",
+    "fetched_at": "2026-11-28T21:50:30.427960+00:00"
+  },
+  {
     "id": "devfolio_cdf2af90c090403a9db2f0162a99b687",
     "name": "Founders' House Kolkata",
     "platform": "Devfolio",
@@ -11,7 +25,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://founders-house-kolkata.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412398+00:00"
+    "fetched_at": "2026-11-28T21:50:30.427990+00:00"
   },
   {
     "id": "devfolio_92cc2d2e2fb34353962958ed0258c2ab",
@@ -25,21 +39,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://abhyudaya.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412418+00:00"
-  },
-  {
-    "id": "devfolio_2689d878c21e4cf1a61a50f5104587f0",
-    "name": "Clash of Commits",
-    "platform": "Devfolio",
-    "tagline": "Every commit is a battle!",
-    "description": "# CLASH OF COMMITS\n### Build Your Clan. Prepare for War. Claim the Crown.\n\nThe kingdom is calling. The battlefield is open. Is your clan ready?\n\n**Clash of Commits** is not your usual hackathon. It's a clan-based coding battlefield where ideas become weapons, code becomes your arsenal, and only the strongest clans make it to the crown.\n\nGather your squad of **4-5 members**, bring your boldest ideas, and prepare to battle through three rounds of innovation. Build your base, survive the raid, and fight your way into the Arena Finals!\n\n\n**One battlefield. 120 clans. One crown.**\n\n---\n\n## ⚠️ BEFORE YOU ENTER THE BATTLEFIELD\n\n**This registration is ONLY for Round 1 – Build Your Base (Online).**\n\nRegistering here does not guarantee participation in the offline rounds.\n\n- Shortlisted clans must complete a separate registration through the institute portal to secure their participation in the offline rounds.\n- Clans that fail to complete the institute portal registration will not be eligible to compete offline, even if shortlisted.\n- **Joining the official [WhatsApp group](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl) is MANDATORY.** All announcements, shortlists, deadlines, problem statements, and schedule updates will be shared there first.\n- Missing important announcements will not qualify clans for rescheduling or special exceptions.\n\n**Battlefield Communication Channels**\n- WhatsApp Group: [https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl)\n\n---\n\n## THE ROAD TO THE CROWN\n\nThree rounds. Two Clan Wars. One ultimate champion.\n\n### ROUND 1: BUILD YOUR BASE\n*Online | Idea Submission*\n\nEvery legendary kingdom starts with a strong foundation. This is where your clan makes its first move.\n\nSubmit a **10-slide idea deck** showcasing:\n- The problem you're setting out to solve.\n- Who you're building for.\n- Your proposed solution.\n- Your technology stack.\n- Your execution and build plan.\n\nEvery submission will be evaluated, and the **top 120 clans** will earn their place in the offline battlefield.\n\nBuild wisely. Your journey starts here.\n\n### ROUND 2: THE RAID\n*Offline | 24-Hour Hackathon*\n\n\nThe shortlisted clans enter campus for an intense **24-hour building showdown**. Turn your ideas into working solutions, tackle problem statements, collaborate with mentors, and make every second count.\n\nBut the battlefield has its own economy: **ELIXIR**.\n\nOnce the code freeze hits, it's time for **CLAN WAR I**.\n\nJudges evaluate every submission based on innovation, technical depth, impact, and execution. Only the **top 8 clans** survive the raid and advance to the Arena Finals.\n\n### ROUND 3: ARENA FINALS\n*Offline | The Ultimate Pitch Battle*\n\nEight clans enter. Only one walks away with the crown.\n\nWelcome to **CLAN WAR II**.\n\nThe top 8 clans face off in a knockout pitching bracket. Present your solution, demonstrate what you've built, and convince the judges why your clan deserves the throne.\n\nWith a live audience, high-stakes presentations, and an audience vote, every pitch matters.\n\nThe final showdown is the **CROWN MATCH** — where the last two contenders battle it out to determine the ultimate champion.\n\n---\n## CHOOSE YOUR BATTLEFIELD\n\nEight tracks. Countless possibilities. Your clan decides what to build.\n\n**AI & MACHINE LEARNING**\nBuild intelligent agents, develop generative AI applications, explore computer vision, or push the boundaries of predictive models and edge AI.\n\n**ROBOTICS & IoT**\nBring hardware to life with autonomous systems, drones, smart sensors, microcontrollers, embedded intelligence, and connected technologies.\n\n**WEB & APPLICATIONS**\nCreate powerful full-stack platforms, mobile applications, SaaS products, developer tools, and scalable digital experiences.\n\n**BLOCKCHAIN & WEB3**\nExplore decentralised applications, smart contracts, DeFi, DAOs, digital assets, and next-generation decentralised infrastructure.\n\n**CYBERSECURITY**\nChallenge vulnerabilities, strengthen digital security, develop threat detection systems, and explore ethical hacking, privacy, and digital forensics.\n\n**FINTECH & BUSINESS INNOVATION**\nReimagine financial services through digital payments, financial intelligence, automation, algorithmic trading, and innovative business solutions.\n\n## READY TO CLAIM THE CROWN?\n\nYour clan has been formed. Your strategy is ready. Now it's time to enter the battlefield.\n\n**YOUR NEXT MOVES:**\n\n1. **Register Your Clan: Devfolio Registration\n2. **Join the WhatsApp Group:** [https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl)\n3. **Build Your Base:** Submit your 10-slide idea deck before deadline.\n4. **Prepare for the Raid:** If shortlisted, complete your institute portal registration to secure your offline participation.\n\n**BUILD YOUR BASE. SURVIVE THE RAID. CONQUER THE ARENA.**\n\n*The battlefield awaits. The crown belongs to the strongest.*",
-    "dates": "2026-12-04 to 2026-12-05",
-    "location": "VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India",
-    "is_online": false,
-    "prizes": "Prize pool & perks listed on site",
-    "url": "https://clash-of-commits.devfolio.co",
-    "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412424+00:00"
+    "fetched_at": "2026-11-28T21:50:30.427993+00:00"
   },
   {
     "id": "devfolio_e800e7f7535945b59b3516a08424db39",
@@ -53,7 +53,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://health-hackathon.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412427+00:00"
+    "fetched_at": "2026-11-28T21:50:30.427995+00:00"
   },
   {
     "id": "devfolio_4d73b335011e473e9b40c05d28d5c8dc",
@@ -67,7 +67,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://udaya-2-o.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412429+00:00"
+    "fetched_at": "2026-11-28T21:50:30.427997+00:00"
   },
   {
     "id": "devfolio_0c74c99ebe4d4bc8b1b9972451f350ca",
@@ -81,7 +81,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hft2026.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412432+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428000+00:00"
   },
   {
     "id": "devfolio_65d42f71b14f4e4b810d3eac1e14ac5a",
@@ -95,7 +95,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://promptwaves.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412434+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428002+00:00"
   },
   {
     "id": "devfolio_cf5fb5645ec44de88ee455be936825da",
@@ -109,7 +109,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://chiangmai.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412441+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428008+00:00"
   },
   {
     "id": "devfolio_50e23a48e3964f43878279a3bf81339d",
@@ -123,7 +123,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://haxfinity.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412446+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428012+00:00"
   },
   {
     "id": "devfolio_c84b90d65eff4ae083366fc1cc549e81",
@@ -137,7 +137,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hackodisha-6a.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412449+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428015+00:00"
   },
   {
     "id": "devfolio_819bd7bcedf34639aa2f1ac9444265f8",
@@ -151,7 +151,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hackfinity27.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412451+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428017+00:00"
   },
   {
     "id": "devfolio_409173af22ac40d5aecb47ea06886ab3",
@@ -165,7 +165,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hack-nexus.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412456+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428019+00:00"
   },
   {
     "id": "devfolio_6ab81312cb504b4195e46290f44e7191",
@@ -179,7 +179,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hacksprint-3.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412458+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428021+00:00"
   },
   {
     "id": "devfolio_feaf6d51a5ba4774acf1ccaaa1d4b789",
@@ -193,7 +193,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://innerve-11.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412461+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428023+00:00"
   },
   {
     "id": "devfolio_fd0e448aac74401697c00e7e41745383",
@@ -207,7 +207,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://woc6.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.412463+00:00"
+    "fetched_at": "2026-11-28T21:50:30.428025+00:00"
   },
   {
     "id": "devfolio_6a9a810d11934e278fe5a13409791cde",
@@ -221,7 +221,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://touch-some-grass.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730464+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723476+00:00"
   },
   {
     "id": "devfolio_4a726052359d4ba8af95d60e9dc253cf",
@@ -235,7 +235,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://makeathon-9.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730472+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723493+00:00"
   },
   {
     "id": "devfolio_c3799771d6044d5dab5b1166ed242bc7",
@@ -249,7 +249,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://coderave-2.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730475+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723496+00:00"
   },
   {
     "id": "devfolio_f7babc21a0554c1883c9aed5f810a5e4",
@@ -263,7 +263,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hacktu-8.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730478+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723498+00:00"
   },
   {
     "id": "devfolio_dbea472849f54f6dba58d9495e94e8be",
@@ -277,7 +277,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://devnexus-3.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730481+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723501+00:00"
   },
   {
     "id": "devfolio_2ffe46ed620f46e88380ade076a25d9e",
@@ -291,7 +291,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://convergence2027.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730483+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723502+00:00"
   },
   {
     "id": "devfolio_33da0fd4233c4ea1a4549375c145864c",
@@ -305,7 +305,49 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://eclipse.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-11-27T22:52:50.730486+00:00"
+    "fetched_at": "2026-11-28T21:50:30.723505+00:00"
+  },
+  {
+    "id": "unstop_1832268",
+    "name": "NullOrigin: Beyond the Earth CTF | CyberHX International Space Cybersecurity Challenge 2027",
+    "platform": "Unstop",
+    "tagline": "Organized by Cyber HX",
+    "description": "Hackathon hosted by Cyber HX",
+    "dates": "Deadline: 2027-01-31 (2 months left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986072+00:00"
+  },
+  {
+    "id": "unstop_1830705",
+    "name": "CodeAtScale - National Hackathon",
+    "platform": "Unstop",
+    "tagline": "Organized by HackWithPune",
+    "description": "Hackathon hosted by HackWithPune",
+    "dates": "Deadline: 2026-12-27 (28 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": ", , , ",
+    "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986096+00:00"
+  },
+  {
+    "id": "unstop_1831784",
+    "name": "DSA WAR",
+    "platform": "Unstop",
+    "tagline": "Organized by GLA University (GLAU), Uttar Pradesh",
+    "description": "Hackathon hosted by GLA University (GLAU), Uttar Pradesh",
+    "dates": "Deadline: 2027-01-10 (1 month left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986102+00:00"
   },
   {
     "id": "unstop_1831394",
@@ -319,7 +361,7 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419616+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986107+00:00"
   },
   {
     "id": "unstop_1831393",
@@ -333,7 +375,7 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419628+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986111+00:00"
   },
   {
     "id": "unstop_1831381",
@@ -347,7 +389,7 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419633+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986115+00:00"
   },
   {
     "id": "unstop_1831390",
@@ -361,7 +403,7 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419637+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986118+00:00"
   },
   {
     "id": "unstop_1831389",
@@ -375,119 +417,7 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419641+00:00"
-  },
-  {
-    "id": "unstop_1830429",
-    "name": "CodeHive Coding Night",
-    "platform": "Unstop",
-    "tagline": "Organized by Code Hive",
-    "description": "Hackathon hosted by Code Hive",
-    "dates": "Deadline: 2026-11-28 (12 hours left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419645+00:00"
-  },
-  {
-    "id": "unstop_1830923",
-    "name": "ActTrident AI Hackathon 2026",
-    "platform": "Unstop",
-    "tagline": "Organized by ActTrident",
-    "description": "Hackathon hosted by ActTrident",
-    "dates": "Deadline: 2026-12-05 (7 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419649+00:00"
-  },
-  {
-    "id": "unstop_1829467",
-    "name": "Infriqa Design. Build. Operate. Challenge",
-    "platform": "Unstop",
-    "tagline": "Organized by Infriqa",
-    "description": "Hackathon hosted by Infriqa",
-    "dates": "Deadline: 2026-12-10 (11 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , , ",
-    "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419659+00:00"
-  },
-  {
-    "id": "unstop_1830705",
-    "name": "CodeAtScale - National Hackathon",
-    "platform": "Unstop",
-    "tagline": "Organized by HackWithPune",
-    "description": "Hackathon hosted by HackWithPune",
-    "dates": "Deadline: 2026-12-27 (29 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , , ",
-    "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419664+00:00"
-  },
-  {
-    "id": "unstop_1828645",
-    "name": "InteractUp Nexus National Hackathon",
-    "platform": "Unstop",
-    "tagline": "Organized by InteractUp",
-    "description": "Hackathon hosted by InteractUp",
-    "dates": "Deadline: 2026-12-31 (1 month left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419667+00:00"
-  },
-  {
-    "id": "unstop_1829321",
-    "name": "Tech Eximius 3.0",
-    "platform": "Unstop",
-    "tagline": "Organized by Tech Circle",
-    "description": "Hackathon hosted by Tech Circle",
-    "dates": "Deadline: 2027-01-24 (1 month left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/tech-eximius-30-tech-circle-1829321",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419670+00:00"
-  },
-  {
-    "id": "unstop_1829639",
-    "name": "Novatrix 2026",
-    "platform": "Unstop",
-    "tagline": "Organized by AltairX Tech",
-    "description": "Hackathon hosted by AltairX Tech",
-    "dates": "Deadline: 2026-12-03 (4 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/novatrix-2026-altairx-tech-1829639",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419676+00:00"
-  },
-  {
-    "id": "unstop_1826953",
-    "name": "Imagine the Impossible: The Game Design Challenge ",
-    "platform": "Unstop",
-    "tagline": "Organized by Kalindi College (KC), University of Delhi (DU), Delhi",
-    "description": "Hackathon hosted by Kalindi College (KC), University of Delhi (DU), Delhi",
-    "dates": "Deadline: 2026-11-28 (14 hours left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", ",
-    "url": "https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953",
-    "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419679+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986135+00:00"
   },
   {
     "id": "unstop_1828749",
@@ -501,21 +431,91 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419682+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986139+00:00"
   },
   {
-    "id": "unstop_1828382",
-    "name": "Hack for Good: Open Innovation Hackathon",
+    "id": "unstop_1730314",
+    "name": "Craft N Code (Rajasthan)",
     "platform": "Unstop",
-    "tagline": "Organized by ICFAI Business School (IBS), Hyderabad",
-    "description": "Hackathon hosted by ICFAI Business School (IBS), Hyderabad",
-    "dates": "Deadline: 2026-12-05 (7 days left)",
+    "tagline": "Organized by International Institute of Information Technology (IIIT), Bhubaneswar",
+    "description": "Hackathon hosted by International Institute of Information Technology (IIIT), Bhubaneswar",
+    "dates": "Deadline: 2026-11-28 (Ended)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/craft-n-code-rajasthan-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1730314",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986143+00:00"
+  },
+  {
+    "id": "unstop_1830429",
+    "name": "CodeHive Coding Night",
+    "platform": "Unstop",
+    "tagline": "Organized by Code Hive",
+    "description": "Hackathon hosted by Code Hive",
+    "dates": "Deadline: 2026-11-28 (Ended)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986146+00:00"
+  },
+  {
+    "id": "unstop_1826953",
+    "name": "Imagine the Impossible: The Game Design Challenge ",
+    "platform": "Unstop",
+    "tagline": "Organized by Kalindi College (KC), University of Delhi (DU), Delhi",
+    "description": "Hackathon hosted by Kalindi College (KC), University of Delhi (DU), Delhi",
+    "dates": "Deadline: 2026-11-28 (Ended)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": ", ",
+    "url": "https://unstop.com/hackathons/imagine-the-impossible-the-game-design-challenge-kalindi-college-kc-university-of-delhi-du-delhi-1826953",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986149+00:00"
+  },
+  {
+    "id": "unstop_1830923",
+    "name": "ActTrident AI Hackathon 2026",
+    "platform": "Unstop",
+    "tagline": "Organized by ActTrident",
+    "description": "Hackathon hosted by ActTrident",
+    "dates": "Deadline: 2026-12-05 (6 days left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/hack-for-good-open-innovation-hackathon-ibs-hyderabad-1828382",
+    "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
     "source": "Unstop API",
-    "fetched_at": "2026-11-27T22:52:51.419685+00:00"
+    "fetched_at": "2026-11-28T21:50:31.986155+00:00"
+  },
+  {
+    "id": "unstop_1829467",
+    "name": "Infriqa Design. Build. Operate. Challenge",
+    "platform": "Unstop",
+    "tagline": "Organized by Infriqa",
+    "description": "Hackathon hosted by Infriqa",
+    "dates": "Deadline: 2026-12-10 (10 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": ", , , ",
+    "url": "https://unstop.com/hackathons/infriqa-design-build-operate-challenge-infriqa-1829467",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986158+00:00"
+  },
+  {
+    "id": "unstop_1828645",
+    "name": "InteractUp Nexus National Hackathon",
+    "platform": "Unstop",
+    "tagline": "Organized by InteractUp",
+    "description": "Hackathon hosted by InteractUp",
+    "dates": "Deadline: 2026-12-31 (1 month left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645",
+    "source": "Unstop API",
+    "fetched_at": "2026-11-28T21:50:31.986160+00:00"
   },
   {
     "id": "devpost_31667",
@@ -529,7 +529,7 @@
     "prizes": "$100,000",
     "url": "https://kiroween.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.618979+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126938+00:00"
   },
   {
     "id": "devpost_31572",
@@ -543,7 +543,7 @@
     "prizes": "$120,000",
     "url": "https://codegeist2026.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.618995+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126956+00:00"
   },
   {
     "id": "devpost_31808",
@@ -557,7 +557,7 @@
     "prizes": "$30,000",
     "url": "https://firebasehybridaihackathon.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619003+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126962+00:00"
   },
   {
     "id": "devpost_31644",
@@ -571,7 +571,7 @@
     "prizes": "$35,000",
     "url": "https://redditgameofday2026.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619010+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126967+00:00"
   },
   {
     "id": "devpost_32026",
@@ -585,7 +585,7 @@
     "prizes": "$10,000",
     "url": "https://cognizant-agenticweb.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619016+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126971+00:00"
   },
   {
     "id": "devpost_31083",
@@ -599,7 +599,7 @@
     "prizes": "$50,000",
     "url": "https://qnx.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619022+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126975+00:00"
   },
   {
     "id": "devpost_31973",
@@ -613,7 +613,7 @@
     "prizes": "$25,000",
     "url": "https://deckthepixels.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619028+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126979+00:00"
   },
   {
     "id": "devpost_31571",
@@ -627,20 +627,20 @@
     "prizes": "$25,000",
     "url": "https://cloud9.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619038+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126986+00:00"
   },
   {
-    "id": "devpost_31642",
-    "name": "AWS MSP AI Hackathon",
+    "id": "devpost_30789",
+    "name": "Arbiter Hacks V1",
     "platform": "Devpost",
-    "tagline": "Machine Learning/AI, Productivity, Web",
-    "description": "Themes: Machine Learning/AI, Productivity, Web",
-    "dates": "Nov 02 - Dec 11, 2026",
+    "tagline": "Beginner Friendly, Machine Learning/AI, Open Ended",
+    "description": "Themes: Beginner Friendly, Machine Learning/AI, Open Ended",
+    "dates": "Oct 20 - Dec 21, 2026",
     "location": "Online / Global",
     "is_online": true,
-    "prizes": "$64,000",
-    "url": "https://aws-agentic-msp.devpost.com/",
+    "prizes": "$7,800",
+    "url": "https://arbiter-hacks-v1.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-11-27T22:52:51.619046+00:00"
+    "fetched_at": "2026-11-28T21:50:32.126990+00:00"
   }
 ]
