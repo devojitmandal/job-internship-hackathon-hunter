@@ -10,10 +10,10 @@
       "skills_hint": [
         "react"
       ],
-      "deadline": "2026-12-07 (7 days left)",
+      "deadline": "2026-12-07 (6 days left)",
       "url": "https://unstop.com/internships/react-native-app-development-internship-digital-dictionary-1825287",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:45.043999+00:00",
+      "fetched_at": "2026-11-29T21:54:06.967814+00:00",
       "match_score": 99,
       "matching_skills": [
         "FRONTEND",
@@ -36,7 +36,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3099142",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.333861+00:00",
+      "fetched_at": "2026-11-29T21:53:54.195709+00:00",
       "match_score": 95,
       "matching_skills": [
         "RTL",
@@ -58,7 +58,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3093660",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785076+00:00",
+      "fetched_at": "2026-11-29T21:53:54.747957+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
@@ -80,7 +80,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3093661",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785077+00:00",
+      "fetched_at": "2026-11-29T21:53:54.747971+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
@@ -102,53 +102,11 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3095752",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785082+00:00",
+      "fetched_at": "2026-11-29T21:53:54.747980+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
         "Git"
-      ]
-    },
-    {
-      "id": "qualcomm_3098738",
-      "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3098738",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.333857+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "RTL"
-      ]
-    },
-    {
-      "id": "qualcomm_3099058",
-      "title": "FY27 Intern - Display IP FPGA Emulation Intern - Canada (4 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3099058",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.333865+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "RTL"
       ]
     },
     {
@@ -166,7 +124,49 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3098439",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785053+00:00",
+      "fetched_at": "2026-11-29T21:53:54.195698+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "HARDWARE"
+      ]
+    },
+    {
+      "id": "qualcomm_3098738",
+      "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3098738",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-11-29T21:53:54.195717+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "RTL"
+      ]
+    },
+    {
+      "id": "qualcomm_3099170",
+      "title": "FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3099170",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-11-29T21:53:54.747974+00:00",
       "match_score": 80,
       "matching_skills": [
         "HARDWARE"
@@ -187,28 +187,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3095120",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785071+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "HARDWARE"
-      ]
-    },
-    {
-      "id": "qualcomm_3099170",
-      "title": "FY27 Intern - Hardware Design for Post-Quantum Cryptography - 6 months, Sophia",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3099170",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785074+00:00",
+      "fetched_at": "2026-11-29T21:53:54.747976+00:00",
       "match_score": 80,
       "matching_skills": [
         "HARDWARE"
@@ -229,10 +208,48 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3098299",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-11-28T21:50:32.785079+00:00",
+      "fetched_at": "2026-11-29T21:53:54.747978+00:00",
       "match_score": 80,
       "matching_skills": [
         "HARDWARE"
+      ]
+    },
+    {
+      "id": "arbeitnow_a3a45fa707be",
+      "title": "AI Agent Builder Intern (Student Project / 3- 6 Months)",
+      "company": "Transreport Limited",
+      "location": "London",
+      "description": "Remote, Data Scientist",
+      "skills_hint": [
+        "Remote",
+        "Data Scientist"
+      ],
+      "deadline": "Rolling / Open",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/transreport-limited/ai-agent-builder-intern-student-project-3-6-months-london-91002",
+      "source": "Arbeitnow",
+      "fetched_at": "2026-11-29T21:54:12.217154+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "FRONTEND"
+      ]
+    },
+    {
+      "id": "arbeitnow_f37a58029c11",
+      "title": "Talent & Recruitment Internship",
+      "company": "SyncVR Medical B.V. / GmbH / ApS / Ltd.",
+      "location": "Utrecht",
+      "description": "Remote, Recruitment and Selection",
+      "skills_hint": [
+        "Remote",
+        "Recruitment and Selection"
+      ],
+      "deadline": "Rolling / Open",
+      "url": "https://www.arbeitnow.nl/jobs/companies/syncvr-medical-bv-gmbh-aps-ltd/talent-recruitment-internship-utrecht-158027",
+      "source": "Arbeitnow",
+      "fetched_at": "2026-11-29T21:54:12.217617+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "FRONTEND"
       ]
     },
     {
@@ -244,10 +261,10 @@
       "skills_hint": [
         "hardware"
       ],
-      "deadline": "2026-12-09 (9 days left)",
+      "deadline": "2026-12-09 (8 days left)",
       "url": "https://unstop.com/internships/bachelors-hardware-engineering-internship-honeywell-technologies-1825174",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:41.039317+00:00",
+      "fetched_at": "2026-11-29T21:54:01.405422+00:00",
       "match_score": 70,
       "matching_skills": [
         "HARDWARE"
@@ -262,46 +279,28 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-03 (4 days left)",
+      "deadline": "2026-12-03 (3 days left)",
       "url": "https://unstop.com/internships/frontend-developer-internship-clarity2cloud-technology-private-limited-1819464",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:42.958357+00:00",
+      "fetched_at": "2026-11-29T21:54:04.120993+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
       ]
     },
     {
-      "id": "unstop_1812981",
-      "title": "Full Stack Developer Internship",
-      "company": "Cornixe Edutech Pvt. Ltd.",
+      "id": "unstop_1820827",
+      "title": "Full Stack Developer Internship ",
+      "company": "Unicraft Tech",
       "location": "India (City)",
-      "description": "Internship at Cornixe Edutech Pvt. Ltd.",
+      "description": "Internship at Unicraft Tech",
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-11-30 (20 hours left)",
-      "url": "https://unstop.com/internships/full-stack-developer-internship-cornixe-edutech-pvt-ltd-1812981",
+      "deadline": "2026-12-04 (3 days left)",
+      "url": "https://unstop.com/internships/full-stack-developer-internship-unicraft-tech-1820827",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:42.958372+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1826331",
-      "title": "Full Stack Developer Internship",
-      "company": "Anantnetra  Technology",
-      "location": "India (City)",
-      "description": "Internship at Anantnetra  Technology",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-11-30 (20 hours left)",
-      "url": "https://unstop.com/internships/full-stack-developer-internship-anantnetra-technology-1826331",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:42.958374+00:00",
+      "fetched_at": "2026-11-29T21:54:04.121006+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -316,10 +315,46 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-03 (3 days left)",
+      "deadline": "2026-12-03 (2 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-webmobril-technologies-1818984",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:42.958376+00:00",
+      "fetched_at": "2026-11-29T21:54:04.121008+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "FRONTEND"
+      ]
+    },
+    {
+      "id": "unstop_1828400",
+      "title": "Full Stack Developer Internship",
+      "company": "Aeromedia",
+      "location": "India (City)",
+      "description": "Internship at Aeromedia",
+      "skills_hint": [
+        "developer"
+      ],
+      "deadline": "2026-12-09 (8 days left)",
+      "url": "https://unstop.com/internships/full-stack-developer-internship-aeromedia-1828400",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-11-29T21:54:04.121011+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "FRONTEND"
+      ]
+    },
+    {
+      "id": "unstop_1820983",
+      "title": "Full Stack Developer Internship",
+      "company": "Nexvora",
+      "location": "India (City)",
+      "description": "Internship at Nexvora",
+      "skills_hint": [
+        "developer"
+      ],
+      "deadline": "2026-12-04 (3 days left)",
+      "url": "https://unstop.com/internships/full-stack-developer-nexvora-1820983",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-11-29T21:54:04.121013+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -334,10 +369,10 @@
       "skills_hint": [
         "engineer"
       ],
-      "deadline": "2026-12-10 (10 days left)",
+      "deadline": "2026-12-10 (9 days left)",
       "url": "https://unstop.com/internships/web-frontend-engineer-internship-vyntage-1829812",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:44.242304+00:00",
+      "fetched_at": "2026-11-29T21:54:05.536953+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -352,10 +387,10 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2026-12-10 (11 days left)",
+      "deadline": "2026-12-10 (10 days left)",
       "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1803889",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:46.785853+00:00",
+      "fetched_at": "2026-11-29T21:54:09.706945+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -370,75 +405,35 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2026-12-07 (7 days left)",
+      "deadline": "2026-12-07 (6 days left)",
       "url": "https://unstop.com/internships/frontend-ui-developer-internship-koimilo-1825411",
       "source": "Unstop Internships",
-      "fetched_at": "2026-11-28T21:50:46.785873+00:00",
+      "fetched_at": "2026-11-29T21:54:09.706964+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
       ]
     },
     {
-      "id": "arbeitnow_f8a57f7b77db",
-      "title": "Internship - 3D Graphics for Robotics",
-      "company": "Fiducial",
-      "location": "Delft",
-      "description": "Internships",
+      "id": "unstop_1833682",
+      "title": "Web Design UI/UX Developer Internship",
+      "company": "Voke - AI Powered Mock Interview Platform",
+      "location": "India (City)",
+      "description": "Internship at Voke - AI Powered Mock Interview Platform",
       "skills_hint": [
-        "Internships"
+        "web"
       ],
-      "deadline": "Rolling / Open",
-      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-3d-graphics-for-robotics-delft-449264",
-      "source": "Arbeitnow",
-      "fetched_at": "2026-11-28T21:50:48.384053+00:00",
+      "deadline": "2026-12-13 (12 days left)",
+      "url": "https://unstop.com/internships/web-design-uiux-developer-internship-voke-ai-powered-mock-interview-platform-1833682",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-11-29T21:54:11.056565+00:00",
       "match_score": 70,
       "matching_skills": [
-        "IOT"
-      ]
-    },
-    {
-      "id": "arbeitnow_960c5900beba",
-      "title": "Internship - 3D Vision for Robotics",
-      "company": "Fiducial",
-      "location": "Delft",
-      "description": "Internships",
-      "skills_hint": [
-        "Internships"
-      ],
-      "deadline": "Rolling / Open",
-      "url": "https://www.arbeitnow.nl/jobs/companies/fiducial/internship-3d-vision-for-robotics-delft-426625",
-      "source": "Arbeitnow",
-      "fetched_at": "2026-11-28T21:50:48.384059+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "IOT"
+        "FRONTEND"
       ]
     }
   ],
   "top_hackathons": [
-    {
-      "id": "devfolio_2689d878c21e4cf1a61a50f5104587f0",
-      "name": "Clash of Commits",
-      "platform": "Devfolio",
-      "tagline": "Every commit is a battle!",
-      "description": "# CLASH OF COMMITS\n### Build Your Clan. Prepare for War. Claim the Crown.\n\nThe kingdom is calling. The battlefield is open. Is your clan ready?\n\n**Clash of Commits** is not your usual hackathon. It's a clan-based coding battlefield where ideas become weapons, code becomes your arsenal, and only the strongest clans make it to the crown.\n\nGather your squad of **4-5 members**, bring your boldest ideas, and prepare to battle through three rounds of innovation. Build your base, survive the raid, and fight your way into the Arena Finals!\n\nRound 0 PPT submission link(mandatory for further rounds): [https://clash-of-commits.ieeerasvitc.in/submit](https://clash-of-commits.ieeerasvitc.in/submit)\n\n\n**One battlefield. 120 clans. One crown.**\n\n---\n\n## ⚠️ BEFORE YOU ENTER THE BATTLEFIELD\n\n**This registration is ONLY for Round 1 – Build Your Base (Online).**\n\nRegistering here does not guarantee participation in the offline rounds.\n\n- Shortlisted clans must complete a separate registration through the institute portal to secure their participation in the offline rounds.\n- Clans that fail to complete the institute portal registration will not be eligible to compete offline, even if shortlisted.\n- **Joining the official [WhatsApp group](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl) is MANDATORY.** All announcements, shortlists, deadlines, problem statements, and schedule updates will be shared there first.\n- Missing important announcements will not qualify clans for rescheduling or special exceptions.\n\n**Battlefield Communication Channels**\n- WhatsApp Group: [https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl)\n\n---\n\n## THE ROAD TO THE CROWN\n\nThree rounds. Two Clan Wars. One ultimate champion.\n\n### ROUND 1: BUILD YOUR BASE\n*Online | Idea Submission*\n\nEvery legendary kingdom starts with a strong foundation. This is where your clan makes its first move.\n\nSubmit a **10-slide idea deck** showcasing:\n- The problem you're setting out to solve.\n- Who you're building for.\n- Your proposed solution.\n- Your technology stack.\n- Your execution and build plan.\n\nEvery submission will be evaluated, and the **top 120 clans** will earn their place in the offline battlefield.\n\nBuild wisely. Your journey starts here.\n\n### ROUND 2: THE RAID\n*Offline | 24-Hour Hackathon*\n\n\nThe shortlisted clans enter campus for an intense **24-hour building showdown**. Turn your ideas into working solutions, tackle problem statements, collaborate with mentors, and make every second count.\n\nBut the battlefield has its own economy: **ELIXIR**.\n\nOnce the code freeze hits, it's time for **CLAN WAR I**.\n\nJudges evaluate every submission based on innovation, technical depth, impact, and execution. Only the **top 8 clans** survive the raid and advance to the Arena Finals.\n\n### ROUND 3: ARENA FINALS\n*Offline | The Ultimate Pitch Battle*\n\nEight clans enter. Only one walks away with the crown.\n\nWelcome to **CLAN WAR II**.\n\nThe top 8 clans face off in a knockout pitching bracket. Present your solution, demonstrate what you've built, and convince the judges why your clan deserves the throne.\n\nWith a live audience, high-stakes presentations, and an audience vote, every pitch matters.\n\nThe final showdown is the **CROWN MATCH** — where the last two contenders battle it out to determine the ultimate champion.\n\n---\n## CHOOSE YOUR BATTLEFIELD\n\nEight tracks. Countless possibilities. Your clan decides what to build.\n\n**AI & MACHINE LEARNING**\nBuild intelligent agents, develop generative AI applications, explore computer vision, or push the boundaries of predictive models and edge AI.\n\n**ROBOTICS & IoT**\nBring hardware to life with autonomous systems, drones, smart sensors, microcontrollers, embedded intelligence, and connected technologies.\n\n**WEB & APPLICATIONS**\nCreate powerful full-stack platforms, mobile applications, SaaS products, developer tools, and scalable digital experiences.\n\n**BLOCKCHAIN & WEB3**\nExplore decentralised applications, smart contracts, DeFi, DAOs, digital assets, and next-generation decentralised infrastructure.\n\n**CYBERSECURITY**\nChallenge vulnerabilities, strengthen digital security, develop threat detection systems, and explore ethical hacking, privacy, and digital forensics.\n\n**FINTECH & BUSINESS INNOVATION**\nReimagine financial services through digital payments, financial intelligence, automation, algorithmic trading, and innovative business solutions.\n\n## READY TO CLAIM THE CROWN?\n\nYour clan has been formed. Your strategy is ready. Now it's time to enter the battlefield.\n\n**YOUR NEXT MOVES:**\n\n1. **Register Your Clan: Devfolio Registration\n2. **Join the WhatsApp Group:** [https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl](https://chat.whatsapp.com/IwSfav6SpDa0ZPSQdX6rvl)\n3. **Build Your Base:** Submit your 10-slide idea deck before deadline.\n4. **Prepare for the Raid:** If shortlisted, complete your institute portal registration to secure your offline participation.\n\n**BUILD YOUR BASE. SURVIVE THE RAID. CONQUER THE ARENA.**\n\n*The battlefield awaits. The crown belongs to the strongest.*",
-      "dates": "2026-12-04 to 2026-12-05",
-      "location": "VIT Chennai, Kelambakkam - Vandalur Road, Chennai, Tamil Nadu, India",
-      "is_online": false,
-      "prizes": "Prize pool & perks listed on site",
-      "url": "https://clash-of-commits.devfolio.co",
-      "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.427960+00:00",
-      "match_score": 99,
-      "matching_skills": [
-        "AI",
-        "IOT",
-        "HARDWARE",
-        "ROBOTICS",
-        "WEB"
-      ]
-    },
     {
       "id": "devfolio_4d73b335011e473e9b40c05d28d5c8dc",
       "name": "UDAYA 2.O",
@@ -451,7 +446,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://udaya-2-o.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.427997+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113583+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -472,7 +467,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://haxfinity.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428012+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113602+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -494,7 +489,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428023+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113612+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -502,6 +497,28 @@
         "WEB",
         "HACK",
         "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_16159aa9a84d4cddb42554fe5e48fa5a",
+      "name": "Techacks 5.0",
+      "platform": "Devfolio",
+      "tagline": "24 hours, in person Hackathon. From Bharat to World 🇮🇳→🌍",
+      "description": "## 🚀 Season 5 is cleared for launch.\n\n**TecHacks 5.0** is Season 05 of TecHacks: one **24-hour hackathon, fully in person**, on one stage at Chitkara University, Punjab. Form a crew, pick a track and turn an idea into a working solution in one night, in one room. Learn from mentors, meet like-minded builders and pitch to the judges.\n\nTecHacks is a hacker community committed to inclusive tech literacy, open-source engagement and industry preparedness. Since 2019 we've helped thousands of builders learn, ship and grow.\n\nIt's **free to register**, and first-timers are welcome.\n\n🏳️ **TecHacks 5.0 is an official [Major League Hacking (MLH)](https://mlh.io) Member Event** for the 2027 season. Everyone at TecHacks 5.0 follows the [MLH Code of Conduct](https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md) alongside our own.\n\n### 🎪 Launch window\n- 📅 **15–16 January 2027** · 24 hours · fully in person · no online round\n- 📍 Chitkara University, Chandigarh–Patiala National Highway, Rajpura, Punjab\n- 👥 Crews of 2–4 (solo? find a crew on our Discord)\n- ✅ Open to anyone aged 18+, students and working professionals alike\n- 📝 Registrations close **10 January 2027**\n- 📜 [MLH Code of Conduct](https://github.com/MLH/mlh-policies/blob/main/code-of-conduct.md) · TecHacks Code of Conduct and FAQs on [techacks.tech](https://techacks.tech)\n\n### 🛰️ 7 tracks\n🏛️ GovTech · 🤖 Robotics & IoT · 🧠 AI Agents · 🩺 Healthcare · 🌾 Agriculture & Sustainability · 🔐 Cybersecurity · 💡 Open Innovation\n\nProblem statements unlock at the opening ceremony.\n\n### 🏆 Payload: prizes worth ₹6 lakh\n- 🥇 Winners: ₹3 lakh worth\n- 🥈 1st runner-up: ₹2 lakh worth\n- 🥉 2nd runner-up: ₹1 lakh worth\n\n**Special missions:** Best First Flight · Best All-Girls Flight Crew · Mission Control's Favourite · Best Space Correspondent\n\nCertificates and goodies for every crew. Food and rest on campus for all 24 hours.\n\n### 🎒 Bring\nLaptop, charger, an extension board and a valid ID. Hardware is not provided (sponsored kits only; email hi@techacks.tech to check). Travel is not covered; Chandigarh and Rajpura are the nearest cities.\n\n### 🤝 Season 5 partners\nInternational Institution Partner: **Deakin University** · Venue partner: **Chitkara University** · Hackathon partners: **MLH** and **Devfolio**\n\n### 🎵 Soundtrack\n**TecHacks Musicals** is the Season 5 album: 7 tracks to hack to, from *Intro · T-Minus Zero* to *Outro · Splashdown*. Composed with ❤️ by Aryan Kaushik.\n\n👉 [Listen to TecHacks Musicals](https://tr.ee/HdTN83VPHI)\n\n🌐 [techacks.tech](https://techacks.tech) · 💬 [Discord](https://discord.gg/87DfB5tvfm) · ✉️ hi@techacks.tech\n\nFrom Bharat to World 🇮🇳→🌍 #TecHacks5",
+      "dates": "2027-01-15 to 2027-01-16",
+      "location": "Chitkara University, Rajpura, Punjab, India",
+      "is_online": false,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://techacks05.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-11-29T21:53:51.113615+00:00",
+      "match_score": 99,
+      "matching_skills": [
+        "AI",
+        "IOT",
+        "HARDWARE",
+        "ROBOTICS",
+        "HACK"
       ]
     },
     {
@@ -516,7 +533,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://touch-some-grass.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723476+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245199+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -538,7 +555,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://coderave-2.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723496+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245223+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -560,7 +577,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://eclipse.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723505+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245225+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -582,7 +599,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://abhyudaya.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.427993+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113551+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -603,7 +620,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://health-hackathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.427995+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113578+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -624,7 +641,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hft2026.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428000+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113586+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -645,7 +662,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hackodisha-6a.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428015+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113598+00:00",
       "match_score": 95,
       "matching_skills": [
         "WEB",
@@ -666,7 +683,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428021+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113610+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -687,7 +704,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://makeathon-9.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723493+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245213+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -708,7 +725,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacktu-8.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723498+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245216+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -729,7 +746,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://convergence2027.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723502+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245221+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -750,7 +767,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://chiangmai.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428008+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113592+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -770,7 +787,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://devnexus-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.723501+00:00",
+      "fetched_at": "2026-11-29T21:53:52.245219+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -790,7 +807,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://promptwaves.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428002+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113589+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -809,7 +826,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-nexus.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428019+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113608+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -828,29 +845,10 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://woc6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-11-28T21:50:30.428025+00:00",
+      "fetched_at": "2026-11-29T21:53:51.113614+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
-        "CODE"
-      ]
-    },
-    {
-      "id": "unstop_1830705",
-      "name": "CodeAtScale - National Hackathon",
-      "platform": "Unstop",
-      "tagline": "Organized by HackWithPune",
-      "description": "Hackathon hosted by HackWithPune",
-      "dates": "Deadline: 2026-12-27 (28 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , , ",
-      "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
-      "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986096+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
         "CODE"
       ]
     },
@@ -866,7 +864,7 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/craft-n-code-punjab-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit-1831394",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986107+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516294+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -885,7 +883,7 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/craft-n-code-bihar-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iiit--1831393",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986111+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516298+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -904,7 +902,7 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/craft-n-code-andhra-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831381",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986115+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516301+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -923,7 +921,7 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/craft-n-code-jharkhand-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1831390",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986118+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516304+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -942,45 +940,7 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/craft-n-code-madhya-pradesh-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technol-1831389",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986135+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
-        "CODE"
-      ]
-    },
-    {
-      "id": "unstop_1828749",
-      "name": "Online Coding Challenge",
-      "platform": "Unstop",
-      "tagline": "Organized by Rastrakavi Ramdhari Singh Dinkar College of Engineering(RRSDCE), Begusarai",
-      "description": "Hackathon hosted by Rastrakavi Ramdhari Singh Dinkar College of Engineering(RRSDCE), Begusarai",
-      "dates": "Deadline: 2026-11-26 (Ended)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749",
-      "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986139+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1730314",
-      "name": "Craft N Code (Rajasthan)",
-      "platform": "Unstop",
-      "tagline": "Organized by International Institute of Information Technology (IIIT), Bhubaneswar",
-      "description": "Hackathon hosted by International Institute of Information Technology (IIIT), Bhubaneswar",
-      "dates": "Deadline: 2026-11-28 (Ended)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/craft-n-code-rajasthan-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-i-1730314",
-      "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986143+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516311+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -999,7 +959,26 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/codehive-rivalry-night-code-hive-1830429",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986146+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516315+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "HACK",
+        "CODE"
+      ]
+    },
+    {
+      "id": "unstop_1830705",
+      "name": "CodeAtScale - National Hackathon",
+      "platform": "Unstop",
+      "tagline": "Organized by HackWithPune",
+      "description": "Hackathon hosted by HackWithPune",
+      "dates": "Deadline: 2026-12-27 (27 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , , ",
+      "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
+      "source": "Unstop API",
+      "fetched_at": "2026-11-29T21:53:53.516323+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -1012,13 +991,32 @@
       "platform": "Unstop",
       "tagline": "Organized by ActTrident",
       "description": "Hackathon hosted by ActTrident",
-      "dates": "Deadline: 2026-12-05 (6 days left)",
+      "dates": "Deadline: 2026-12-05 (5 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": ", , ",
       "url": "https://unstop.com/hackathons/acttrident-ai-hackathon-2026-trident-shield-2026-acttrident-1830923",
       "source": "Unstop API",
-      "fetched_at": "2026-11-28T21:50:31.986155+00:00",
+      "fetched_at": "2026-11-29T21:53:53.516329+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1828749",
+      "name": "Online Coding Challenge",
+      "platform": "Unstop",
+      "tagline": "Organized by Rastrakavi Ramdhari Singh Dinkar College of Engineering(RRSDCE), Begusarai",
+      "description": "Hackathon hosted by Rastrakavi Ramdhari Singh Dinkar College of Engineering(RRSDCE), Begusarai",
+      "dates": "Deadline: 2026-11-26 (Ended)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": "Prizes Available",
+      "url": "https://unstop.com/hackathons/online-coding-challenge-rastrakavi-ramdhari-singh-dinkar-college-of-engineeringrrsdce-begusarai-1828749",
+      "source": "Unstop API",
+      "fetched_at": "2026-11-29T21:53:53.516334+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -1026,6 +1024,6 @@
       ]
     }
   ],
-  "all_scored_jobs_count": 179,
+  "all_scored_jobs_count": 159,
   "all_scored_hackathons_count": 46
 }
