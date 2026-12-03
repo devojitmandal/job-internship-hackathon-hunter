@@ -10,10 +10,10 @@
       "skills_hint": [
         "react"
       ],
-      "deadline": "2026-12-07 (4 days left)",
+      "deadline": "2026-12-07 (3 days left)",
       "url": "https://unstop.com/internships/react-native-app-development-internship-digital-dictionary-1825287",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:44.562655+00:00",
+      "fetched_at": "2026-12-03T16:48:09.240728+00:00",
       "match_score": 99,
       "matching_skills": [
         "FRONTEND",
@@ -36,7 +36,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3099142",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:28.814497+00:00",
+      "fetched_at": "2026-12-03T16:47:57.613522+00:00",
       "match_score": 95,
       "matching_skills": [
         "RTL",
@@ -58,7 +58,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3093660",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:29.151996+00:00",
+      "fetched_at": "2026-12-03T16:47:57.989845+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
@@ -80,7 +80,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3093661",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:29.152011+00:00",
+      "fetched_at": "2026-12-03T16:47:57.989849+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
@@ -102,53 +102,11 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3095752",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:29.152019+00:00",
+      "fetched_at": "2026-12-03T16:47:57.989853+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
         "Git"
-      ]
-    },
-    {
-      "id": "qualcomm_3098738",
-      "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3098738",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:28.814491+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "RTL"
-      ]
-    },
-    {
-      "id": "qualcomm_3100171",
-      "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3100171",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:28.814503+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "EMBEDDED"
       ]
     },
     {
@@ -166,10 +124,31 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3098439",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:28.814514+00:00",
+      "fetched_at": "2026-12-03T16:47:57.613532+00:00",
       "match_score": 80,
       "matching_skills": [
         "HARDWARE"
+      ]
+    },
+    {
+      "id": "qualcomm_3098738",
+      "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3098738",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-03T16:47:57.613537+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "RTL"
       ]
     },
     {
@@ -187,7 +166,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3095120",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:29.152015+00:00",
+      "fetched_at": "2026-12-03T16:47:57.989830+00:00",
       "match_score": 80,
       "matching_skills": [
         "HARDWARE"
@@ -208,10 +187,31 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3098299",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-02T12:36:29.152017+00:00",
+      "fetched_at": "2026-12-03T16:47:57.989851+00:00",
       "match_score": 80,
       "matching_skills": [
         "HARDWARE"
+      ]
+    },
+    {
+      "id": "qualcomm_3100171",
+      "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3100171",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-03T16:47:57.989856+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "EMBEDDED"
       ]
     },
     {
@@ -223,31 +223,13 @@
       "skills_hint": [
         "hardware"
       ],
-      "deadline": "2026-12-09 (6 days left)",
+      "deadline": "2026-12-09 (5 days left)",
       "url": "https://unstop.com/internships/bachelors-hardware-engineering-internship-honeywell-technologies-1825174",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:38.754825+00:00",
+      "fetched_at": "2026-12-03T16:48:03.779754+00:00",
       "match_score": 70,
       "matching_skills": [
         "HARDWARE"
-      ]
-    },
-    {
-      "id": "unstop_1819464",
-      "title": "Frontend Developer Internship",
-      "company": "Clarity2Cloud Technology Private Limited",
-      "location": "India (City)",
-      "description": "Internship at Clarity2Cloud Technology Private Limited",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-12-03 (1 days left)",
-      "url": "https://unstop.com/internships/frontend-developer-internship-clarity2cloud-technology-private-limited-1819464",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055559+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
       ]
     },
     {
@@ -259,46 +241,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-08 (6 days left)",
+      "deadline": "2026-12-08 (4 days left)",
       "url": "https://unstop.com/internships/web-developer-internship-starium-innovative-healthcare-1826960",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055584+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1818984",
-      "title": "Full Stack Developer Internship",
-      "company": "Webmobril Technologies",
-      "location": "India (City)",
-      "description": "Internship at Webmobril Technologies",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-12-03 (5 hours left)",
-      "url": "https://unstop.com/internships/full-stack-developer-internship-webmobril-technologies-1818984",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055601+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1820983",
-      "title": "Full Stack Developer Internship",
-      "company": "Nexvora",
-      "location": "India (City)",
-      "description": "Internship at Nexvora",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-12-04 (1 days left)",
-      "url": "https://unstop.com/internships/full-stack-developer-nexvora-1820983",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055608+00:00",
+      "fetched_at": "2026-12-03T16:48:06.785279+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -313,10 +259,28 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-04 (1 days left)",
+      "deadline": "2026-12-04 (1 hour left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-unicraft-tech-1820827",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055611+00:00",
+      "fetched_at": "2026-12-03T16:48:06.785296+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "FRONTEND"
+      ]
+    },
+    {
+      "id": "unstop_1820983",
+      "title": "Full Stack Developer Internship",
+      "company": "Nexvora",
+      "location": "India (City)",
+      "description": "Internship at Nexvora",
+      "skills_hint": [
+        "developer"
+      ],
+      "deadline": "2026-12-04 (1 hour left)",
+      "url": "https://unstop.com/internships/full-stack-developer-nexvora-1820983",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-12-03T16:48:06.785303+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -331,28 +295,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-09 (6 days left)",
+      "deadline": "2026-12-09 (5 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-aeromedia-1828400",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055618+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1825411",
-      "title": "Frontend UI Developer Internship",
-      "company": "Koimilo",
-      "location": "India (State)",
-      "description": "Internship at Koimilo",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-12-07 (4 days left)",
-      "url": "https://unstop.com/internships/frontend-ui-developer-internship-koimilo-1825411",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.055622+00:00",
+      "fetched_at": "2026-12-03T16:48:06.785305+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -367,10 +313,10 @@
       "skills_hint": [
         "engineer"
       ],
-      "deadline": "2026-12-10 (7 days left)",
+      "deadline": "2026-12-10 (6 days left)",
       "url": "https://unstop.com/internships/web-frontend-engineer-internship-vyntage-1829812",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:42.888433+00:00",
+      "fetched_at": "2026-12-03T16:48:07.576172+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -385,28 +331,46 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2026-12-10 (7 days left)",
+      "deadline": "2026-12-10 (6 days left)",
       "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1803889",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:47.000907+00:00",
+      "fetched_at": "2026-12-03T16:48:11.025476+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
       ]
     },
     {
-      "id": "unstop_1833682",
-      "title": "Web Design UI/UX Developer Internship",
-      "company": "Voke - AI Powered Mock Interview Platform",
-      "location": "India (City)",
-      "description": "Internship at Voke - AI Powered Mock Interview Platform",
+      "id": "unstop_1825411",
+      "title": "Frontend UI Developer Internship",
+      "company": "Koimilo",
+      "location": "India (State)",
+      "description": "Internship at Koimilo",
       "skills_hint": [
-        "web"
+        "frontend"
       ],
-      "deadline": "2026-12-07 (5 days left)",
-      "url": "https://unstop.com/internships/web-design-uiux-developer-internship-voke-ai-powered-mock-interview-platform-1833682",
+      "deadline": "2026-12-07 (3 days left)",
+      "url": "https://unstop.com/internships/frontend-ui-developer-internship-koimilo-1825411",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-02T12:36:47.545747+00:00",
+      "fetched_at": "2026-12-03T16:48:11.025495+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "FRONTEND"
+      ]
+    },
+    {
+      "id": "unstop_1840652",
+      "title": "Frontend Web Developer & UI/UX Internship",
+      "company": "Webora",
+      "location": "India (City)",
+      "description": "Internship at Webora",
+      "skills_hint": [
+        "frontend"
+      ],
+      "deadline": "2026-12-05 (1 days left)",
+      "url": "https://unstop.com/internships/frontend-web-developer-uiux-internship-weborashivsinghbaghelme-webora-1840652",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-12-03T16:48:11.025506+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -414,27 +378,6 @@
     }
   ],
   "top_hackathons": [
-    {
-      "id": "devfolio_4d73b335011e473e9b40c05d28d5c8dc",
-      "name": "UDAYA 2.O",
-      "platform": "Devfolio",
-      "tagline": "\" Where Ideas Awaken \"",
-      "description": "Udaya 2.0 is a 12-hour innovation-driven hackathon organised by the Department of Computer Science & Design at Dayananda Sagar College of Engineering, Bengaluru.\nBringing together aspiring developers, designers, problem-solvers and innovators, Udaya 2.0 provides a platform to transform ideas into meaningful solutions through creativity, collaboration and technology.\nParticipants will explore three exciting domains i.e. AI/ML & Generative AI, Sustainability & Social Impact, and Open Innovation, challenging themselves to think beyond conventional boundaries and build solutions to real-world problems.",
-      "dates": "2026-12-04 to 2026-12-04",
-      "location": "Dayananda Sagar College of Engineering, 1st Stage, Kumaraswamy Layout, Bengaluru, Karnataka, India",
-      "is_online": false,
-      "prizes": "Prize pool & perks listed on site",
-      "url": "https://udaya-2-o.devfolio.co",
-      "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769232+00:00",
-      "match_score": 99,
-      "matching_skills": [
-        "AI",
-        "HACK",
-        "INNOVAT",
-        "Acharya Campus / Bengaluru"
-      ]
-    },
     {
       "id": "devfolio_50e23a48e3964f43878279a3bf81339d",
       "name": "haxfinity",
@@ -447,7 +390,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://haxfinity.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769281+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618114+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -469,7 +412,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769307+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618132+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -491,7 +434,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://techacks05.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769315+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618139+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -513,7 +456,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://coderave-2.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:26.849363+00:00",
+      "fetched_at": "2026-12-03T16:47:55.729858+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -535,7 +478,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://eclipse.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:26.849367+00:00",
+      "fetched_at": "2026-12-03T16:47:55.729861+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -557,7 +500,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://abhyudaya.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769264+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618077+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -578,7 +521,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hft2026.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769268+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618098+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -599,7 +542,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hackodisha-6a.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769278+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618111+00:00",
       "match_score": 95,
       "matching_skills": [
         "WEB",
@@ -620,7 +563,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769304+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618129+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -641,7 +584,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacktu-8.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:26.849341+00:00",
+      "fetched_at": "2026-12-03T16:47:55.729839+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -662,7 +605,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://convergence2027.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:26.849360+00:00",
+      "fetched_at": "2026-12-03T16:47:55.729855+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -683,7 +626,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://chiangmai.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769274+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618105+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -692,23 +635,23 @@
       ]
     },
     {
-      "id": "devfolio_c163f2c5e7bb4c7bb7acbdb3c572bfa3",
-      "name": "HACK WITH GDG S4",
+      "id": "devfolio_f70d5bcd5515445b82f0f5342157b20a",
+      "name": "CTF CICADA 2026",
       "platform": "Devfolio",
-      "tagline": "Challenge Reality. Build What's Next.",
-      "description": "# Hack With GDG S4\n\n### 36 Hours of Innovation, Building, and Impact\n\n**Hack With GDG S4** is the fourth season of the flagship hackathon organized by **Google Developer Groups – KSR College of Engineering (GDG KSRCE)**. The event brings together developers, designers, innovators, and problem-solvers to transform ideas into impactful solutions through technology.\n\n## Important Update\n\nDue to unforeseen circumstances, **Hack With GDG S4 has been postponed**.\n\n**The revised dates for the hackathon will be announced soon.**\n\nParticipants are requested to follow our official communication channels for updates regarding the new schedule, submission deadlines, and other event-related announcements.\n\n## Event Structure\n\n### Round 1 — Ideation & Selection\n\nParticipants will submit their **project idea in PPT/PDF format** for evaluation.\n\nTeams will be evaluated based on their problem statement, proposed solution, innovation, feasibility, and potential impact. A working prototype is not mandatory at this stage, but prior technical work may be considered an advantage.\n\nSelected teams will advance to the offline hackathon.\n\n### Round 2 — The Hack\n\nSelected teams will participate in a **36-hour offline hackathon**, where they will build and demonstrate their solutions on-site.\n\nParticipants will have access to:\n\n* Industry mentorship\n* Technical guidance\n* Networking opportunities\n* Side events and activities\n* Meals and refreshments throughout the event\n\n## Who Can Participate?\n\nHack With GDG S4 welcomes participants across different skill levels and backgrounds.\n\n* **Developers** — Build and implement innovative solutions\n* **Designers** — Create engaging and user-friendly experiences\n* **Innovators** — Identify real-world problems and develop meaningful solutions\n\n**Team Size:** 1–4 members\n\nBoth **beginners and experienced participants** are welcome to participate.\n\n## Themes & Innovation\n\nThe hackathon follows an **Open Innovation** approach. Participants are encouraged to identify meaningful real-world problems and develop technology-driven solutions across diverse domains.\n\n## Rewards & Recognition\n\n🏆 **Cash prizes** for winning teams\n📜 **Participation certificates** for attendees\n🤝 **Mentorship and networking opportunities**\n💡 **Hands-on experience building solutions in a 36-hour environment**\n\n## Venue\n\n**KSR College of Engineering**\nNamakkal, Tamil Nadu, India\n\n**Event Format:** Offline\n**Duration:** 36 Hours\n**Dates:** **To be announced**\n\n## Contact\n\nFor queries and further information:\n\n**Email:** [gdgksrce@gmail.com](mailto:gdgksrce@gmail.com)\n**Instagram:** @gdg_ksrce\n\n### Stay Tuned\n\nThe **revised event dates and updated schedule will be announced soon**. Participants are encouraged to stay connected with GDG KSRCE for the latest announcements.",
-      "dates": "2027-01-22 to 2027-01-24",
-      "location": "K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India",
-      "is_online": false,
+      "tagline": "Crack the Code. Unravel the Mystery. Conquer the Challenge.",
+      "description": "**CTF CICADA 2026** – **Capture The Flag**\n\nOrganised by IEEE Student Branch & IET On Campus, BIT Mesra\n\nGet ready to enter the world of cryptic clues, hidden messages, ciphers, and challenging puzzles!\n\n**CTF CICADA 2026**  brings back our Capture The Flag competition with an entirely new experience inspired by Cicada 3301, the mysterious internet puzzle phenomenon that captivated thousands of people worldwide.\n\nThis year, we are moving beyond the traditional Jeopardy-style CTF format and introducing an Alternate Reality Game (ARG)-style experience. Participants will navigate through 30 levels, each presenting a trail of clues that must be deciphered to unlock the next stage.\n\nWhether you enjoy cryptography, cybersecurity, logical reasoning, digital investigation, or solving unconventional puzzles, CICADA is your opportunity to put your skills to the test.\n\n**Event Format**:\n\n> - Competition: Capture The Flag (CTF)\n>- Format: ARG-style, fully online\n>- Total Levels: 30\n>- Team Size: 1–3 members\n>- Participation: Open across India\n>- Duration: 10 December 2026 – 10 January 2027\n\n\n**What Makes CICADA Different?**\n\nUnlike conventional CTF competitions that present standalone challenges on a leaderboard, CICADA follows a progressive puzzle-solving journey.\n\n> **30 Progressive Levels**: Every level contains a trail of clues. Solve one to unlock the next.\nARG-Inspired Challenges: Explore clues involving images, ciphers, websites, and hidden information.\n**Staged Releases:** Levels will open in stages and remain accessible until the competition ends.\nHints Along the Way: Hints will be released to help participants progress.\n**No Elimination**: Participants can continue solving challenges throughout the competition period.\n\n**Who Can Participate?**\n\nCICADA 2026 welcomes curious, analytical, and technically inclined participants from across India.\n\n**You can participate:**\n\n> - Individually, or\n> - In a team of 2–3 members.\n\n Bring your friends together, form a team, and take on the challenge.\n\n**Prizes and Recognition**\n\n> Exciting prizes for the winning teams.\nE-certificates for every participant.\nRecognition for outstanding performance.\n\n\n**About the Organisers**\n\n>**IEEE** Student Branch and **IET** On Campus at Birla Institute of Technology, Mesra, Ranchi, are student-run campus chapters of two leading engineering societies.\n>Since 2019, we have been organising Capture The Flag competitions, technical events, and hands-on workshops covering Linux, Git, Python, web development, and more.\n>With CICADA 2026, we aim to bring an engaging, month-long puzzle-solving experience to participants across India.\n\n**Important Dates**\n\n>- Competition Starts: 10 December 2026\n>- Competition Ends: 10 January 2027\n>- Mode: Completely Online\n>- Get ready to decode, investigate, collaborate, and uncover what lies beyond the next clue.\n\n**Organised by:**\n\n> IEEE Student Branch & IET On Campus\nBirla Institute of Technology, Mesra, Ranchi\n\nThe trail is waiting. Will you follow it?\n\n**CTF CICADA 2026 – Every clue leads somewhere.**",
+      "dates": "2026-12-10 to 2027-01-10",
+      "location": "Online",
+      "is_online": true,
       "prizes": "Prize pool & perks listed on site",
-      "url": "https://hack-with-gdg-s4.devfolio.co",
+      "url": "https://ctf-cicada26.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769318+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618108+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
-        "HACK",
-        "INNOVAT"
+        "WEB",
+        "CODE"
       ]
     },
     {
@@ -723,7 +666,27 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://goa-buildathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769320+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618137+00:00",
+      "match_score": 85,
+      "matching_skills": [
+        "AI",
+        "HACK",
+        "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_c163f2c5e7bb4c7bb7acbdb3c572bfa3",
+      "name": "HACK WITH GDG S4",
+      "platform": "Devfolio",
+      "tagline": "Challenge Reality. Build What's Next.",
+      "description": "# Hack With GDG S4\n\n### 36 Hours of Innovation, Building, and Impact\n\n**Hack With GDG S4** is the fourth season of the flagship hackathon organized by **Google Developer Groups – KSR College of Engineering (GDG KSRCE)**. The event brings together developers, designers, innovators, and problem-solvers to transform ideas into impactful solutions through technology.\n\n## Important Update\n\nDue to unforeseen circumstances, **Hack With GDG S4 has been postponed**.\n\n**The revised dates for the hackathon will be announced soon.**\n\nParticipants are requested to follow our official communication channels for updates regarding the new schedule, submission deadlines, and other event-related announcements.\n\n## Event Structure\n\n### Round 1 — Ideation & Selection\n\nParticipants will submit their **project idea in PPT/PDF format** for evaluation.\n\nTeams will be evaluated based on their problem statement, proposed solution, innovation, feasibility, and potential impact. A working prototype is not mandatory at this stage, but prior technical work may be considered an advantage.\n\nSelected teams will advance to the offline hackathon.\n\n### Round 2 — The Hack\n\nSelected teams will participate in a **36-hour offline hackathon**, where they will build and demonstrate their solutions on-site.\n\nParticipants will have access to:\n\n* Industry mentorship\n* Technical guidance\n* Networking opportunities\n* Side events and activities\n* Meals and refreshments throughout the event\n\n## Who Can Participate?\n\nHack With GDG S4 welcomes participants across different skill levels and backgrounds.\n\n* **Developers** — Build and implement innovative solutions\n* **Designers** — Create engaging and user-friendly experiences\n* **Innovators** — Identify real-world problems and develop meaningful solutions\n\n**Team Size:** 1–4 members\n\nBoth **beginners and experienced participants** are welcome to participate.\n\n## Themes & Innovation\n\nThe hackathon follows an **Open Innovation** approach. Participants are encouraged to identify meaningful real-world problems and develop technology-driven solutions across diverse domains.\n\n## Rewards & Recognition\n\n🏆 **Cash prizes** for winning teams\n📜 **Participation certificates** for attendees\n🤝 **Mentorship and networking opportunities**\n💡 **Hands-on experience building solutions in a 36-hour environment**\n\n## Venue\n\n**KSR College of Engineering**\nNamakkal, Tamil Nadu, India\n\n**Event Format:** Offline\n**Duration:** 36 Hours\n**Dates:** **To be announced**\n\n## Contact\n\nFor queries and further information:\n\n**Email:** [gdgksrce@gmail.com](mailto:gdgksrce@gmail.com)\n**Instagram:** @gdg_ksrce\n\n### Stay Tuned\n\nThe **revised event dates and updated schedule will be announced soon**. Participants are encouraged to stay connected with GDG KSRCE for the latest announcements.",
+      "dates": "2027-01-22 to 2027-01-24",
+      "location": "K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India",
+      "is_online": false,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://hack-with-gdg-s4.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-03T16:47:54.618142+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -743,27 +706,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://devnexus-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:26.849356+00:00",
-      "match_score": 85,
-      "matching_skills": [
-        "AI",
-        "HACK",
-        "INNOVAT"
-      ]
-    },
-    {
-      "id": "unstop_1839104",
-      "name": "Aurelion 2.0 International AI Innovation Camp and Hackathon",
-      "platform": "Unstop",
-      "tagline": "Organized by Karunya Institute of Technology and Sciences (KITS), Coimbatore",
-      "description": "Hackathon hosted by Karunya Institute of Technology and Sciences (KITS), Coimbatore",
-      "dates": "Deadline: 2027-02-10 (2 months left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/aurelion-20-international-ai-innovation-camp-and-hackathon-karunya-institute-of-technology-and-sciences-kits--1839104",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-02T12:36:28.255987+00:00",
+      "fetched_at": "2026-12-03T16:47:55.729852+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -783,7 +726,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://promptwaves.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769271+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618102+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -802,7 +745,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-nexus.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769300+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618126+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -821,7 +764,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://woc6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-02T12:36:25.769312+00:00",
+      "fetched_at": "2026-12-03T16:47:54.618134+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -829,37 +772,94 @@
       ]
     },
     {
-      "id": "unstop_1836876",
-      "name": "Odisha Energy Innovation Challenge & Hackathon 2027",
+      "id": "unstop_1842145",
+      "name": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
       "platform": "Unstop",
-      "tagline": "Organized by PanIIT Alumni India",
-      "description": "Hackathon hosted by PanIIT Alumni India",
-      "dates": "Deadline: 2026-12-15 (13 days left)",
+      "tagline": "Organized by GRAB THE TECH",
+      "description": "Hackathon hosted by GRAB THE TECH",
+      "dates": "Deadline: 2026-12-15 (1 hour left)",
       "location": "Online / Campus",
       "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/odisha-energy-innovation-challenge-hackathon-2027-odisha-energy-innovation-challange-hackathon-2027-paniit-al-1836876",
+      "prizes": ", , ",
+      "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
       "source": "Unstop API",
-      "fetched_at": "2026-12-02T12:36:28.255983+00:00",
+      "fetched_at": "2026-12-03T16:47:57.076293+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
-        "INNOVAT"
+        "CODE"
       ]
     },
     {
-      "id": "unstop_1833609",
-      "name": "Genisys",
+      "id": "unstop_1842005",
+      "name": "Interloop AI Hackathon ",
       "platform": "Unstop",
-      "tagline": "Organized by Malaviya National Institute of Technology (MNIT), Jaipur",
-      "description": "Hackathon hosted by Malaviya National Institute of Technology (MNIT), Jaipur",
-      "dates": "Deadline: 2026-12-10 (7 days left)",
+      "tagline": "Organized by Interloop Consulting",
+      "description": "Hackathon hosted by Interloop Consulting",
+      "dates": "Deadline: 2026-12-31 (3 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , ",
+      "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-03T16:47:57.076297+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1841214",
+      "name": "Gemini AI Hackathon 2026",
+      "platform": "Unstop",
+      "tagline": "Organized by Anna University (AU), Chennai",
+      "description": "Hackathon hosted by Anna University (AU), Chennai",
+      "dates": "Deadline: 2026-12-10 (6 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , ",
+      "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-03T16:47:57.076314+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1841253",
+      "name": "Winter of Code Social 2026",
+      "platform": "Unstop",
+      "tagline": "Organized by Code Social",
+      "description": "Hackathon hosted by Code Social",
+      "dates": "Deadline: 2027-02-01 (1 month left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/genisys-esummit27-malaviya-national-institute-of-technology-mnit-jaipur-1833609",
+      "url": "https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1841253",
       "source": "Unstop API",
-      "fetched_at": "2026-12-02T12:36:28.256021+00:00",
+      "fetched_at": "2026-12-03T16:47:57.076318+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "HACK",
+        "CODE"
+      ]
+    },
+    {
+      "id": "unstop_1840412",
+      "name": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
+      "platform": "Unstop",
+      "tagline": "Organized by Ofpeople Foundation",
+      "description": "Hackathon hosted by Ofpeople Foundation",
+      "dates": "Deadline: 2026-12-16 (12 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , , , ",
+      "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-03T16:47:57.076326+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -872,39 +872,20 @@
       "platform": "Unstop",
       "tagline": "Organized by Vishwakarma Institute Of Technology, Pune",
       "description": "Hackathon hosted by Vishwakarma Institute Of Technology, Pune",
-      "dates": "Deadline: 2026-12-07 (5 days left)",
+      "dates": "Deadline: 2026-12-07 (4 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/webverse-vishwakarma-institute-of-technology-pune-1837898",
       "source": "Unstop API",
-      "fetched_at": "2026-12-02T12:36:28.256024+00:00",
+      "fetched_at": "2026-12-03T16:47:57.076341+00:00",
       "match_score": 75,
       "matching_skills": [
         "WEB",
         "HACK"
       ]
-    },
-    {
-      "id": "unstop_1836830",
-      "name": "Smart Mobility Innovation Challenge 2026",
-      "platform": "Unstop",
-      "tagline": "Organized by Army Institute of technology, Pune",
-      "description": "Hackathon hosted by Army Institute of technology, Pune",
-      "dates": "Deadline: 2026-12-18 (15 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , ",
-      "url": "https://unstop.com/hackathons/smart-mobility-innovation-challenge-2026-army-institute-of-technology-pune-1836830",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-02T12:36:28.256035+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
-        "INNOVAT"
-      ]
     }
   ],
-  "all_scored_jobs_count": 167,
+  "all_scored_jobs_count": 97,
   "all_scored_hackathons_count": 44
 }
