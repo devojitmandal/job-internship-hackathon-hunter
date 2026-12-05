@@ -1,19 +1,5 @@
 [
   {
-    "id": "devfolio_0c74c99ebe4d4bc8b1b9972451f350ca",
-    "name": "Hack For Tomorrow 2026",
-    "platform": "Devfolio",
-    "tagline": "Innovate Today. Impact Tomorrow",
-    "description": "## About Hack For Tomorrow\n\nHack For Tomorrow is the flagship 24-hour offline hackathon of Excel, the annual techno-managerial fest of Govt. Model Engineering College (MEC), Kochi, bringing together aspiring developers, innovators, and problem-solvers from across the country.\n\nThis edition embraces the theme **Beyond Intelligence: Why Cognition Matters in an AI-First World**, encouraging participants to explore the role of cognition beyond conventional AI. In association with **YE Stack – The Cognition Company**, our Cognition Challenge Partner, participants will tackle real-world problems and develop meaningful technological solutions.\n\nOver 24 hours of innovation and collaboration, participants will explore challenging problem statements, exchange ideas, and transform them into functional prototypes.\n\n**Event Details**\n- **Date:** January 2–3, 2027\n- **Mode:** Offline\n- **Venue:** Govt. Model Engineering College (MEC), Kochi\n- **Team Size:** **2–4 members only.**\n- **Website:** https://hft.excelmec.org\n\nJoin us for an experience where ideas meet engineering and innovation goes beyond the ordinary.\n\nDon't miss out on important updates! Join our WhatsApp group for the latest announcements and event-related updates.\n\nhttps://chat.whatsapp.com/KTuG3a9rT0UF23uZYvEXy0?mode=gi_t",
-    "dates": "2027-01-02 to 2027-01-03",
-    "location": "Government Model Engineering College, Model Engineering College Road, Karimakkad, Thrikkakara, Edappally, Ernakulam, Kochi, Keralam, India",
-    "is_online": false,
-    "prizes": "Prize pool & perks listed on site",
-    "url": "https://hft2026.devfolio.co",
-    "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822618+00:00"
-  },
-  {
     "id": "devfolio_65d42f71b14f4e4b810d3eac1e14ac5a",
     "name": "promptwaves",
     "platform": "Devfolio",
@@ -25,7 +11,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://promptwaves.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822646+00:00"
+    "fetched_at": "2026-12-05T21:58:58.985944+00:00"
   },
   {
     "id": "devfolio_f70d5bcd5515445b82f0f5342157b20a",
@@ -39,21 +25,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://ctf-cicada26.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822650+00:00"
-  },
-  {
-    "id": "devfolio_c84b90d65eff4ae083366fc1cc549e81",
-    "name": "hackodisha-6.0",
-    "platform": "Devfolio",
-    "tagline": "Eastern India's one of the largest hackathon organized by Webwiz, NIT Rourkela.",
-    "description": "Welcome to HackOdisha 6.0\nA 36-hour online hackathon organized by Webwiz, the official tech club of NIT Rourkela\n\nAfter five successful seasons, HackOdisha returns bigger and better uniting developers and creatives from across the globe to tackle real-world challenges.\n\nWhether you’re a beginner or an expert, if you thrive on problem‑solving and innovation, this is your arena.\n\nYou can participate solo or form a team but remember: every member must register individually to be eligible.\n\nJoin us on this journey of creativity, code, and community at HackOdisha 6.0!",
-    "dates": "2026-12-11 to 2026-12-13",
-    "location": "Online",
-    "is_online": true,
-    "prizes": "Prize pool & perks listed on site",
-    "url": "https://hackodisha-6a.devfolio.co",
-    "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822652+00:00"
+    "fetched_at": "2026-12-05T21:58:58.985973+00:00"
   },
   {
     "id": "devfolio_50e23a48e3964f43878279a3bf81339d",
@@ -67,7 +39,21 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://haxfinity.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822653+00:00"
+    "fetched_at": "2026-12-05T21:58:58.985977+00:00"
+  },
+  {
+    "id": "devfolio_c84b90d65eff4ae083366fc1cc549e81",
+    "name": "hackodisha-6.0",
+    "platform": "Devfolio",
+    "tagline": "Eastern India's one of the largest hackathon organized by Webwiz, NIT Rourkela.",
+    "description": "Welcome to HackOdisha 6.0\nA 36-hour online hackathon organized by Webwiz, the official tech club of NIT Rourkela\n\nAfter five successful seasons, HackOdisha returns bigger and better uniting developers and creatives from across the globe to tackle real-world challenges.\n\nWhether you’re a beginner or an expert, if you thrive on problem‑solving and innovation, this is your arena.\n\nYou can participate solo or form a team but remember: every member must register individually to be eligible.\n\nJoin us on this journey of creativity, code, and community at HackOdisha 6.0!",
+    "dates": "2026-12-11 to 2026-12-13",
+    "location": "Online",
+    "is_online": true,
+    "prizes": "Prize pool & perks listed on site",
+    "url": "https://hackodisha-6a.devfolio.co",
+    "source": "Devfolio API",
+    "fetched_at": "2026-12-05T21:58:58.985981+00:00"
   },
   {
     "id": "devfolio_819bd7bcedf34639aa2f1ac9444265f8",
@@ -81,7 +67,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hackfinity27.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822655+00:00"
+    "fetched_at": "2026-12-05T21:58:58.985984+00:00"
   },
   {
     "id": "devfolio_409173af22ac40d5aecb47ea06886ab3",
@@ -95,7 +81,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hack-nexus.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822657+00:00"
+    "fetched_at": "2026-12-05T21:58:58.985987+00:00"
   },
   {
     "id": "devfolio_cf5fb5645ec44de88ee455be936825da",
@@ -109,7 +95,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://chiangmai.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822665+00:00"
+    "fetched_at": "2026-12-05T21:58:58.985990+00:00"
   },
   {
     "id": "devfolio_6ab81312cb504b4195e46290f44e7191",
@@ -123,7 +109,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hacksprint-3.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822667+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986001+00:00"
   },
   {
     "id": "devfolio_feaf6d51a5ba4774acf1ccaaa1d4b789",
@@ -137,7 +123,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://innerve-11.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822669+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986005+00:00"
   },
   {
     "id": "devfolio_fd0e448aac74401697c00e7e41745383",
@@ -151,7 +137,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://woc6.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822671+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986009+00:00"
   },
   {
     "id": "devfolio_1c7af64a076f43d5a088b7b65ae793a3",
@@ -165,7 +151,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://goa-buildathon.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822673+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986012+00:00"
   },
   {
     "id": "devfolio_16159aa9a84d4cddb42554fe5e48fa5a",
@@ -179,7 +165,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://techacks05.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822674+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986015+00:00"
   },
   {
     "id": "devfolio_c163f2c5e7bb4c7bb7acbdb3c572bfa3",
@@ -193,7 +179,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hack-with-gdg-s4.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822677+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986018+00:00"
   },
   {
     "id": "devfolio_1c56ad13b8b0467ca2c3772566a0fdd2",
@@ -207,7 +193,21 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hack-1736.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:09.822678+00:00"
+    "fetched_at": "2026-12-05T21:58:58.986021+00:00"
+  },
+  {
+    "id": "devfolio_4a726052359d4ba8af95d60e9dc253cf",
+    "name": "Makeathon 9.0",
+    "platform": "Devfolio",
+    "tagline": "An official MLH Member Event",
+    "description": "Now in its ninth edition, **MAKEATHON 9.0** is the flagship hackathon of the Microsoft Learn Student Chapter. It brings together developers, designers, and problem solvers from across the country to turn ideas into working solutions. Through workshops, mentorship, and a focused 24-hour building experience, participants will explore real-world challenges and demonstrate what they can create together.\n\n**Who can participate?**\n\nUndergraduate students from all colleges, academic years, and disciplines are welcome. Teams can include students from different disciplines. A mix of skills in development, design, AI/ML, and databases is encouraged.\n\nEach team must choose one track from the officially released list and build a solution that addresses it.\n\n**[Tracks here](https://makeathon9.mlsctiet.com/tracks)**\n\nFollow our Instagram for all updates: [@mlsc_tiet](https://www.instagram.com/mlsc_tiet/)\n\n**Round 1 — Online Screening**\n\nThere is no presentation to upload. Teams are screened on their answers to the questions in the application form:\n- The project title and the track you are building for.\n- The problem you are solving, and for whom.\n- Your solution, and what makes it different.\n- How you will build it in 24 hours: technologies, key features, and who does what.\n\nAll members of a team should submit identical answers. Shortlisted teams will advance to the on-campus hackathon.\n\n**Round 2 — On-Campus Hackathon**\n\nShortlisted teams will develop a functional prototype from scratch during the hackathon. Pre-built solutions or prototypes are not permitted, and physical attendance throughout the hackathon is compulsory.\n\n**Final Submission**\nEach team must provide:\n- A functional prototype with a live demonstration.\n- A GitHub repository containing the source code.\n- A project presentation with at least seven slides.\n- Project documentation.\n\n**Participation Guidelines**\n- Register through the official platform using accurate participant details.\n- Work on only one official problem statement.\n- Submit original work. Plagiarism will result in disqualification.\n- Demonstrate your own understanding of the project and avoid AI-generated answers and presentation content.\n- Join the official event community and follow the Code of Conduct.\n- Violations of event rules may result in disqualification. Judges’ decisions are final and binding.\n\n## Hackathon Resources\n\n**(A) [Access Langfuse Coding agent here all free!](https://langfuse.com/)**\n**Langfuse coupon code:** LF-NONPROFIT-X5MSL\n\n**(B) Probe0 setup documentation for Mac:**\n1. Open Terminal and run: curl -fsSL https://probe0.xyz/i/h-makeathon | bash\n2. Sign in once when asked, and enter the Mac password once. That trusts a local certificate, which is how probe0 sees the agent traffic.\n3. Open a new terminal and use Claude Code or Codex as usual. The probe0 dashboard shows what every call used.\n4. Nothing leaves the machine, and running probe0 uninstall removes everything.\n\nDemo [Link](https://drive.google.com/file/d/1zrEUf4iqlpyQarQhjkDI-3PLA29mAB2Y/view?usp=sharing) for Probe0 Setup\n\nThere is also a Mac app download [here](https://probe0.xyz/betaInstall)",
+    "dates": "2027-01-30 to 2027-01-31",
+    "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
+    "is_online": false,
+    "prizes": "Prize pool & perks listed on site",
+    "url": "https://makeathon-9.devfolio.co",
+    "source": "Devfolio API",
+    "fetched_at": "2026-12-05T21:58:58.986023+00:00"
   },
   {
     "id": "devfolio_f7babc21a0554c1883c9aed5f810a5e4",
@@ -221,7 +221,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://hacktu-8.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:10.740205+00:00"
+    "fetched_at": "2026-12-05T21:58:59.323931+00:00"
   },
   {
     "id": "devfolio_dbea472849f54f6dba58d9495e94e8be",
@@ -235,7 +235,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://devnexus-3.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:10.740222+00:00"
+    "fetched_at": "2026-12-05T21:58:59.323948+00:00"
   },
   {
     "id": "devfolio_2ffe46ed620f46e88380ade076a25d9e",
@@ -249,7 +249,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://convergence2027.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:10.740225+00:00"
+    "fetched_at": "2026-12-05T21:58:59.323951+00:00"
   },
   {
     "id": "devfolio_c3799771d6044d5dab5b1166ed242bc7",
@@ -263,7 +263,7 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://coderave-2.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:10.740227+00:00"
+    "fetched_at": "2026-12-05T21:58:59.323956+00:00"
   },
   {
     "id": "devfolio_33da0fd4233c4ea1a4549375c145864c",
@@ -277,147 +277,91 @@
     "prizes": "Prize pool & perks listed on site",
     "url": "https://eclipse.devfolio.co",
     "source": "Devfolio API",
-    "fetched_at": "2026-12-04T22:07:10.740229+00:00"
+    "fetched_at": "2026-12-05T21:58:59.323959+00:00"
   },
   {
-    "id": "unstop_1843390",
-    "name": "Dunesday",
+    "id": "unstop_1844080",
+    "name": "Beyond Limits 2027",
     "platform": "Unstop",
-    "tagline": "Organized by Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-    "description": "Hackathon hosted by Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-    "dates": "Deadline: 2026-12-10 (4 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093688+00:00"
-  },
-  {
-    "id": "unstop_1842625",
-    "name": "TechFiesta'27",
-    "platform": "Unstop",
-    "tagline": "Organized by Pune Institute Of Computer Technology (PICT)  Pune",
-    "description": "Hackathon hosted by Pune Institute Of Computer Technology (PICT)  Pune",
-    "dates": "Deadline: 2026-12-15 (9 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093709+00:00"
-  },
-  {
-    "id": "unstop_1832285",
-    "name": "DATAFORGE || E-Summit'27",
-    "platform": "Unstop",
-    "tagline": "Organized by Indian Institute of Technology Roorkee",
-    "description": "Hackathon hosted by Indian Institute of Technology Roorkee",
-    "dates": "Deadline: 2027-01-29 (1 month left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/dataforge-e-summit-27-e-summit27-iit-roorkee-indian-institute-of-technology-roorkee-1832285",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093714+00:00"
-  },
-  {
-    "id": "unstop_1842145",
-    "name": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
-    "platform": "Unstop",
-    "tagline": "Organized by GRAB THE TECH",
-    "description": "Hackathon hosted by GRAB THE TECH",
-    "dates": "Deadline: 2027-01-01 (27 days left)",
+    "tagline": "Organized by Beunwrapd",
+    "description": "Hackathon hosted by Beunwrapd",
+    "dates": "Deadline: 2027-02-01 (1 month left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
+    "url": "https://unstop.com/hackathons/beyond-limits-2027-beunwrapd-1844080",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093718+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940397+00:00"
   },
   {
-    "id": "unstop_1842146",
-    "name": "The Frontier",
+    "id": "unstop_1844916",
+    "name": "Realms 2.0 – National XR Hackathon",
     "platform": "Unstop",
-    "tagline": "Organized by Frontend Arena",
-    "description": "Hackathon hosted by Frontend Arena",
-    "dates": "Deadline: 2026-12-17 (11 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , , , , ",
-    "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093722+00:00"
-  },
-  {
-    "id": "unstop_1841591",
-    "name": "EchoVerse 2026",
-    "platform": "Unstop",
-    "tagline": "Organized by ECHO ENGINEERS",
-    "description": "Hackathon hosted by ECHO ENGINEERS",
-    "dates": "Deadline: 2026-12-24 (18 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093725+00:00"
-  },
-  {
-    "id": "unstop_1842005",
-    "name": "Interloop AI Hackathon ",
-    "platform": "Unstop",
-    "tagline": "Organized by Interloop Consulting",
-    "description": "Hackathon hosted by Interloop Consulting",
-    "dates": "Deadline: 2026-12-31 (25 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/interloop-ai-hackathon-interloop-consulting-1842005",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093727+00:00"
-  },
-  {
-    "id": "unstop_1798284",
-    "name": "AlgoUtsav 2027",
-    "platform": "Unstop",
-    "tagline": "Organized by National Institute of Technology (NIT), Rourkela",
-    "description": "Hackathon hosted by National Institute of Technology (NIT), Rourkela",
-    "dates": "Deadline: 2026-12-16 (11 days left)",
+    "tagline": "Organized by KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra",
+    "description": "Hackathon hosted by KJ Somaiya College Of Science & Commerce, Mumbai, Maharashtra",
+    "dates": "Deadline: 2026-12-21 (14 days left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/algoutsav-2027-nit-rourkela-1798284",
+    "url": "https://unstop.com/hackathons/realms-20-national-xr-hackathon-kj-somaiya-college-of-science-commerce-mumbai-maharashtra-1844916",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093734+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940418+00:00"
   },
   {
-    "id": "unstop_1841367",
-    "name": "Operation Blackout: Doomsday Protocol CTF",
+    "id": "unstop_1844897",
+    "name": "Codesummit 3.0 – National Level Coding Competition",
     "platform": "Unstop",
-    "tagline": "Organized by ExoQuest",
-    "description": "Hackathon hosted by ExoQuest",
-    "dates": "Deadline: 2027-01-02 (28 days left)",
+    "tagline": "Organized by D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+    "description": "Hackathon hosted by D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai",
+    "dates": "Deadline: 2026-12-17 (10 days left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": "Prizes Available",
-    "url": "https://unstop.com/hackathons/operation-blackout-doomsday-protocol-ctf-operation-blackout-doomsday-protocol-ctf-exoquest-1841367",
+    "url": "https://unstop.com/hackathons/codesummit-30-national-level-coding-competition-dy-patil-ramrao-adik-institute-of-technology-rait-navi-mumbai-1844897",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093737+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940423+00:00"
   },
   {
-    "id": "unstop_1841214",
-    "name": "Gemini AI Hackathon 2026",
+    "id": "unstop_1844651",
+    "name": "Build & Hired Sprint",
     "platform": "Unstop",
-    "tagline": "Organized by Anna University (AU), Chennai",
-    "description": "Hackathon hosted by Anna University (AU), Chennai",
-    "dates": "Deadline: 2026-12-10 (5 days left)",
+    "tagline": "Organized by Workelate",
+    "description": "Hackathon hosted by Workelate",
+    "dates": "Deadline: 2026-12-19 (12 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/build-hired-sprint-workelate-1844651",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940428+00:00"
+  },
+  {
+    "id": "unstop_1821495",
+    "name": "Collzap College Fest'26 (Hackathon)",
+    "platform": "Unstop",
+    "tagline": "Organized by Collzap",
+    "description": "Hackathon hosted by Collzap",
+    "dates": "Deadline: 2026-12-20 (13 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/collzap-college-fest26-hackathon-collzap-college-fest26-collzap-1821495",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940434+00:00"
+  },
+  {
+    "id": "unstop_1843198",
+    "name": "Scetathon 2.0",
+    "platform": "Unstop",
+    "tagline": "Organized by Sarvajanik College of Engineering and Technology (SCET), Surat",
+    "description": "Hackathon hosted by Sarvajanik College of Engineering and Technology (SCET), Surat",
+    "dates": "Deadline: 2026-12-26 (19 days left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/gemini-ai-hackathon-2026-anna-university-au-chennai-1841214",
+    "url": "https://unstop.com/hackathons/scetathon-20-sarvajanik-college-of-engineering-and-technology-scet-surat-1843198",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093740+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940440+00:00"
   },
   {
     "id": "unstop_1841253",
@@ -431,63 +375,119 @@
     "prizes": "Prizes Available",
     "url": "https://unstop.com/hackathons/winter-of-code-social-2026-code-social-1841253",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093742+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940444+00:00"
   },
   {
-    "id": "unstop_1825823",
-    "name": "HackNexus’27",
+    "id": "unstop_1845013",
+    "name": "CodeOfDuty Hackathon",
     "platform": "Unstop",
-    "tagline": "Organized by KPR Institution of Engineering and Technology",
-    "description": "Hackathon hosted by KPR Institution of Engineering and Technology",
-    "dates": "Deadline: 2027-01-27 (1 month left)",
+    "tagline": "Organized by WeCodeCoders",
+    "description": "Hackathon hosted by WeCodeCoders",
+    "dates": "Deadline: 2027-01-26 (1 month left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": ", , , ",
+    "url": "https://unstop.com/hackathons/codeofduty-hackathon-wecodecoders-1845013",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940454+00:00"
+  },
+  {
+    "id": "unstop_1829531",
+    "name": "Kalpa 2026: Deep Tech Hackathon",
+    "platform": "Unstop",
+    "tagline": "Organized by Kairos Creative",
+    "description": "Hackathon hosted by Kairos Creative",
+    "dates": "Deadline: 2027-01-07 (1 month left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": ", , , , , , ",
+    "url": "https://unstop.com/hackathons/kalpa-2026-deep-tech-hackathon-kairos-creative-1829531",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940463+00:00"
+  },
+  {
+    "id": "unstop_1843777",
+    "name": "Cosmothon",
+    "platform": "Unstop",
+    "tagline": "Organized by Cosmino",
+    "description": "Hackathon hosted by Cosmino",
+    "dates": "Deadline: 2026-12-12 (6 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/cosmothon-cosmino-1843777",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940468+00:00"
+  },
+  {
+    "id": "unstop_1843390",
+    "name": "Dunesday",
+    "platform": "Unstop",
+    "tagline": "Organized by Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+    "description": "Hackathon hosted by Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
+    "dates": "Deadline: 2026-12-10 (3 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/dunesday-igdtuw-delhi-1843390",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940472+00:00"
+  },
+  {
+    "id": "unstop_1842625",
+    "name": "TechFiesta'27",
+    "platform": "Unstop",
+    "tagline": "Organized by Pune Institute Of Computer Technology (PICT)  Pune",
+    "description": "Hackathon hosted by Pune Institute Of Computer Technology (PICT)  Pune",
+    "dates": "Deadline: 2026-12-15 (8 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": "Prizes Available",
+    "url": "https://unstop.com/hackathons/techfiesta27-pune-institute-of-computer-technology-pict-pune-1842625",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940476+00:00"
+  },
+  {
+    "id": "unstop_1842145",
+    "name": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
+    "platform": "Unstop",
+    "tagline": "Organized by GRAB THE TECH",
+    "description": "Hackathon hosted by GRAB THE TECH",
+    "dates": "Deadline: 2027-01-01 (26 days left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/hacknexus27-kpr-institution-of-engineering-and-technology-1825823",
+    "url": "https://unstop.com/hackathons/grab-the-tech-hackathon-2026-27-grab-the-tech-1842145",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093745+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940480+00:00"
   },
   {
-    "id": "unstop_1794479",
-    "name": "Inceptrix 3.0",
+    "id": "unstop_1842146",
+    "name": "The Frontier",
     "platform": "Unstop",
-    "tagline": "Organized by Faculty of Engineering and Technology, Jain Deemed to be University",
-    "description": "Hackathon hosted by Faculty of Engineering and Technology, Jain Deemed to be University",
-    "dates": "Deadline: 2026-12-24 (19 days left)",
+    "tagline": "Organized by Frontend Arena",
+    "description": "Hackathon hosted by Frontend Arena",
+    "dates": "Deadline: 2026-12-17 (10 days left)",
+    "location": "Online / Campus",
+    "is_online": true,
+    "prizes": ", , , , , ",
+    "url": "https://unstop.com/hackathons/the-frontier-frontend-arena-1842146",
+    "source": "Unstop API",
+    "fetched_at": "2026-12-05T21:58:59.940485+00:00"
+  },
+  {
+    "id": "unstop_1841591",
+    "name": "EchoVerse 2026",
+    "platform": "Unstop",
+    "tagline": "Organized by ECHO ENGINEERS",
+    "description": "Hackathon hosted by ECHO ENGINEERS",
+    "dates": "Deadline: 2026-12-24 (17 days left)",
     "location": "Online / Campus",
     "is_online": true,
     "prizes": ", , ",
-    "url": "https://unstop.com/hackathons/inceptrix-30-faculty-of-engineering-and-technology-jain-deemed-to-be-university-1794479",
+    "url": "https://unstop.com/hackathons/echoverse-2026-echo-engineers-1841591",
     "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093748+00:00"
-  },
-  {
-    "id": "unstop_1836910",
-    "name": "Protocol-03 National Level Hackathon",
-    "platform": "Unstop",
-    "tagline": "Organized by Code Variant",
-    "description": "Hackathon hosted by Code Variant",
-    "dates": "Deadline: 2026-12-12 (7 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , , , ",
-    "url": "https://unstop.com/hackathons/protocol-03-code-variant-1836910",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093751+00:00"
-  },
-  {
-    "id": "unstop_1840412",
-    "name": "OfEd Agent Engineering Hackathon 2026: Data, Evals & Optimisation – Build and Measure AI Agents",
-    "platform": "Unstop",
-    "tagline": "Organized by Ofpeople Foundation",
-    "description": "Hackathon hosted by Ofpeople Foundation",
-    "dates": "Deadline: 2026-12-16 (10 days left)",
-    "location": "Online / Campus",
-    "is_online": true,
-    "prizes": ", , , , ",
-    "url": "https://unstop.com/hackathons/ofed-agent-engineering-hackathon-2026-data-evals-optimisation-build-and-measure-ai-agents-ofpeople-foundation-1840412",
-    "source": "Unstop API",
-    "fetched_at": "2026-12-04T22:07:12.093753+00:00"
+    "fetched_at": "2026-12-05T21:58:59.940489+00:00"
   },
   {
     "id": "devpost_31572",
@@ -501,7 +501,7 @@
     "prizes": "$120,000",
     "url": "https://codegeist2026.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355234+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144069+00:00"
   },
   {
     "id": "devpost_31644",
@@ -515,7 +515,7 @@
     "prizes": "$35,000",
     "url": "https://redditgameofday2026.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355254+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144091+00:00"
   },
   {
     "id": "devpost_31083",
@@ -529,7 +529,7 @@
     "prizes": "$50,000",
     "url": "https://qnx.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355258+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144098+00:00"
   },
   {
     "id": "devpost_31973",
@@ -543,7 +543,7 @@
     "prizes": "$25,000",
     "url": "https://deckthepixels.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355261+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144104+00:00"
   },
   {
     "id": "devpost_32026",
@@ -557,7 +557,7 @@
     "prizes": "$10,000",
     "url": "https://cognizant-agenticweb.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355265+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144109+00:00"
   },
   {
     "id": "devpost_31571",
@@ -571,7 +571,7 @@
     "prizes": "$25,000",
     "url": "https://cloud9.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355267+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144115+00:00"
   },
   {
     "id": "devpost_30789",
@@ -585,21 +585,7 @@
     "prizes": "$7,800",
     "url": "https://arbiter-hacks-v1.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355271+00:00"
-  },
-  {
-    "id": "devpost_32024",
-    "name": "Relate by Neo4j Hackathon",
-    "platform": "Devpost",
-    "tagline": "Databases, Machine Learning/AI, Productivity",
-    "description": "Themes: Databases, Machine Learning/AI, Productivity",
-    "dates": "Nov 11 - Dec 11, 2026",
-    "location": "Online / Global",
-    "is_online": true,
-    "prizes": "$0",
-    "url": "https://relate.devpost.com/",
-    "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355277+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144121+00:00"
   },
   {
     "id": "devpost_31893",
@@ -613,6 +599,20 @@
     "prizes": "$30,000",
     "url": "https://twilio.devpost.com/",
     "source": "Devpost API",
-    "fetched_at": "2026-12-04T22:07:12.355280+00:00"
+    "fetched_at": "2026-12-05T21:59:00.144130+00:00"
+  },
+  {
+    "id": "devpost_32024",
+    "name": "Relate by Neo4j Hackathon",
+    "platform": "Devpost",
+    "tagline": "Databases, Machine Learning/AI, Productivity",
+    "description": "Themes: Databases, Machine Learning/AI, Productivity",
+    "dates": "Nov 11 - Dec 11, 2026",
+    "location": "Online / Global",
+    "is_online": true,
+    "prizes": "$0",
+    "url": "https://relate.devpost.com/",
+    "source": "Devpost API",
+    "fetched_at": "2026-12-05T21:59:00.144136+00:00"
   }
 ]
