@@ -8,12 +8,12 @@
       "location": "India (City)",
       "description": "Internship at Smaran AI",
       "skills_hint": [
-        "developer"
+        "react"
       ],
-      "deadline": "2026-12-22 (9 days left)",
+      "deadline": "2026-12-22 (8 days left)",
       "url": "https://unstop.com/internships/react-db-developer-internship-smaran-ai-1850487",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726164+00:00",
+      "fetched_at": "2026-12-13T05:42:24.862667+00:00",
       "match_score": 85,
       "matching_skills": [
         "FRONTEND",
@@ -32,7 +32,7 @@
       "deadline": "Active / Apply on Internshala",
       "url": "https://internshala.com/internship/detail/work-from-home-electronics-engineering-intern-internship-at-nexaora1796445365",
       "source": "Internshala ECE",
-      "fetched_at": "2026-12-12T07:11:24.823166+00:00",
+      "fetched_at": "2026-12-13T05:42:10.964636+00:00",
       "match_score": 70,
       "matching_skills": [
         "HARDWARE"
@@ -47,10 +47,10 @@
       "skills_hint": [
         "hardware"
       ],
-      "deadline": "2026-12-20 (7 days left)",
+      "deadline": "2026-12-20 (6 days left)",
       "url": "https://unstop.com/internships/intern-bachelors-hardware-eng-ece-honeywell-automation-india-limited-1845771",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:32.585761+00:00",
+      "fetched_at": "2026-12-13T05:42:19.231079+00:00",
       "match_score": 70,
       "matching_skills": [
         "HARDWARE"
@@ -65,10 +65,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-15 (3 days left)",
+      "deadline": "2026-12-15 (2 days left)",
       "url": "https://unstop.com/internships/junior-web-developer-internship-am-developer-1855364",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726131+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135214+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -83,10 +83,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-21 (8 days left)",
+      "deadline": "2026-12-21 (7 days left)",
       "url": "https://unstop.com/internships/web-developer-internship-sclaria-1847498",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726144+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135249+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -101,10 +101,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-18 (6 days left)",
+      "deadline": "2026-12-18 (5 days left)",
       "url": "https://unstop.com/internships/frontend-developer-internship-scalora-academy-private-limited-1856790",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726149+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135262+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -119,10 +119,28 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-25 (12 days left)",
+      "deadline": "2026-12-25 (11 days left)",
       "url": "https://unstop.com/internships/web-developer-internship-ignix-social-1856935",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726152+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135272+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "FRONTEND"
+      ]
+    },
+    {
+      "id": "unstop_1859649",
+      "title": "Frontend Developer Internship",
+      "company": "FinArc",
+      "location": "India (City)",
+      "description": "Internship at FinArc",
+      "skills_hint": [
+        "developer"
+      ],
+      "deadline": "2026-12-26 (12 days left)",
+      "url": "https://unstop.com/internships/frontend-developer-internship-finarc-1859649",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-12-13T05:42:22.135278+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -137,10 +155,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-20 (7 days left)",
+      "deadline": "2026-12-20 (6 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-flashai-technologies-1845754",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726157+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135294+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -155,10 +173,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-21 (8 days left)",
+      "deadline": "2026-12-21 (7 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-klanvision-1852912",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726159+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135299+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -173,10 +191,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-21 (8 days left)",
+      "deadline": "2026-12-21 (7 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-codeprogen-innovations-1848039",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726161+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135304+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -191,10 +209,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-23 (10 days left)",
+      "deadline": "2026-12-23 (9 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-b2world-1851648",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726163+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135310+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -209,10 +227,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-17 (4 days left)",
+      "deadline": "2026-12-17 (3 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-light-for-volunteer-1841508",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:35.726166+00:00",
+      "fetched_at": "2026-12-13T05:42:22.135315+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -227,10 +245,10 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2027-01-10 (28 days left)",
+      "deadline": "2027-01-10 (27 days left)",
       "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1853968",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:39.820844+00:00",
+      "fetched_at": "2026-12-13T05:42:27.117476+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -245,10 +263,10 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2026-12-25 (12 days left)",
+      "deadline": "2026-12-25 (11 days left)",
       "url": "https://unstop.com/internships/frontend-web-development-internship-klanvision-1856589",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:39.820860+00:00",
+      "fetched_at": "2026-12-13T05:42:27.117501+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -263,10 +281,10 @@
       "skills_hint": [
         "web"
       ],
-      "deadline": "2026-12-23 (10 days left)",
+      "deadline": "2026-12-23 (9 days left)",
       "url": "https://unstop.com/internships/full-stack-web-developer-internship-axivon-technologies-1852725",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-12T07:11:40.590425+00:00",
+      "fetched_at": "2026-12-13T05:42:27.841057+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -286,7 +304,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacknorth.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470872+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874555+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -308,7 +326,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470882+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874618+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -330,7 +348,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://techacks05.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470889+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874631+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -352,7 +370,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://haxfinity.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470898+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874658+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -374,7 +392,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://coderave-2.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:22.603916+00:00",
+      "fetched_at": "2026-12-13T05:42:08.158170+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -396,7 +414,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://eclipse.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:22.603921+00:00",
+      "fetched_at": "2026-12-13T05:42:08.158182+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -418,7 +436,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470878+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874607+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -439,7 +457,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://makeathon-9.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470895+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874650+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -460,7 +478,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://convergence2027.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:22.603912+00:00",
+      "fetched_at": "2026-12-13T05:42:08.158160+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -475,13 +493,13 @@
       "platform": "Unstop",
       "tagline": "Organized by R.V. College of Engineering (RVCE), Bangalore",
       "description": "Hackathon hosted by R.V. College of Engineering (RVCE), Bangalore",
-      "dates": "Deadline: 2026-12-18 (6 days left)",
+      "dates": "Deadline: 2026-12-18 (5 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/sherlockd-a-detective-themed-capture-the-flag-challenge-rv-college-of-engineering-rvce-bangalore-1847407",
       "source": "Unstop API",
-      "fetched_at": "2026-12-12T07:11:23.368256+00:00",
+      "fetched_at": "2026-12-13T05:42:09.462972+00:00",
       "match_score": 95,
       "matching_skills": [
         "HACK",
@@ -500,7 +518,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hackerzember.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470856+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874593+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -520,7 +538,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://chiangmai.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470876+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874603+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -540,7 +558,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://goa-buildathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470890+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874636+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -560,7 +578,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470892+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874640+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -580,7 +598,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-1736.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470893+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874645+00:00",
       "match_score": 85,
       "matching_skills": [
         "HACK",
@@ -600,11 +618,31 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://devnexus-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:22.603903+00:00",
+      "fetched_at": "2026-12-13T05:42:08.158143+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
         "HACK",
+        "INNOVAT"
+      ]
+    },
+    {
+      "id": "unstop_1858368",
+      "name": "EnCode 2027: Code To Innovate",
+      "platform": "Unstop",
+      "tagline": "Organized by Indian Institute of Technology (IIT), Guwahati",
+      "description": "Hackathon hosted by Indian Institute of Technology (IIT), Guwahati",
+      "dates": "Deadline: 2026-12-31 (17 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , ",
+      "url": "https://unstop.com/hackathons/encode-2027-code-to-innovate-udgam27-iit-guwahati-1858368",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-13T05:42:09.462906+00:00",
+      "match_score": 85,
+      "matching_skills": [
+        "HACK",
+        "CODE",
         "INNOVAT"
       ]
     },
@@ -620,7 +658,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-nexus.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470879+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874612+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -639,7 +677,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://woc6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:21.470887+00:00",
+      "fetched_at": "2026-12-13T05:42:07.874627+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -658,7 +696,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://susegad-sprint-1.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:22.603915+00:00",
+      "fetched_at": "2026-12-13T05:42:08.158165+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -677,7 +715,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://educathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-12T07:11:22.603918+00:00",
+      "fetched_at": "2026-12-13T05:42:08.158174+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -690,13 +728,13 @@
       "platform": "Unstop",
       "tagline": "Organized by AI Charge labs",
       "description": "Hackathon hosted by AI Charge labs",
-      "dates": "Deadline: 2026-12-29 (17 days left)",
+      "dates": "Deadline: 2026-12-29 (16 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": ", , ",
       "url": "https://unstop.com/hackathons/first-orbit-build-using-kepler-ai-charge-labs-1856637",
       "source": "Unstop API",
-      "fetched_at": "2026-12-12T07:11:23.368222+00:00",
+      "fetched_at": "2026-12-13T05:42:09.462918+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -705,40 +743,21 @@
     },
     {
       "id": "unstop_1854332",
-      "name": "CodeSpark India 2027 – National-Level Hackathon ",
+      "name": "CodeSpark India 2027 – National-Level Hackathon  + 3 LAPTOPS  & 3 Lakhs Cash Awards",
       "platform": "Unstop",
       "tagline": "Organized by Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
       "description": "Hackathon hosted by Kakaraparti Bhavanarayana (KBN) College, Kothapet, Vijayawada",
-      "dates": "Deadline: 2027-01-02 (20 days left)",
+      "dates": "Deadline: 2027-01-02 (19 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/codespark-india-2027-national-level-hackathon-kakaraparti-bhavanarayana-kbn-college-kothapet-vijayawada-1854332",
       "source": "Unstop API",
-      "fetched_at": "2026-12-12T07:11:23.368239+00:00",
+      "fetched_at": "2026-12-13T05:42:09.462934+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
         "CODE"
-      ]
-    },
-    {
-      "id": "unstop_1856898",
-      "name": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
-      "platform": "Unstop",
-      "tagline": "Organized by HiDevs",
-      "description": "Hackathon hosted by HiDevs",
-      "dates": "Deadline: 2027-01-19 (11 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-12T07:11:23.368241+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
       ]
     },
     {
@@ -747,13 +766,32 @@
       "platform": "Unstop",
       "tagline": "Organized by S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
       "description": "Hackathon hosted by S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool)",
-      "dates": "Deadline: 2026-12-26 (14 days left)",
+      "dates": "Deadline: 2026-12-26 (13 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": ", ",
       "url": "https://unstop.com/hackathons/we4tech-65-webiz-2027-sp-mandalis-prin-l-n-welingkar-institute-of-management-development-research-mumbai-wesc-1849632",
       "source": "Unstop API",
-      "fetched_at": "2026-12-12T07:11:23.368271+00:00",
+      "fetched_at": "2026-12-13T05:42:09.462953+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1856898",
+      "name": "Moss Inference Hackathon (Bengaluru Edition): Build Sub-200ms AI Agents.",
+      "platform": "Unstop",
+      "tagline": "Organized by HiDevs",
+      "description": "Hackathon hosted by HiDevs",
+      "dates": "Deadline: 2027-01-19 (10 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": "Prizes Available",
+      "url": "https://unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-13T05:42:09.462958+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -761,6 +799,6 @@
       ]
     }
   ],
-  "all_scored_jobs_count": 147,
+  "all_scored_jobs_count": 153,
   "all_scored_hackathons_count": 46
 }
