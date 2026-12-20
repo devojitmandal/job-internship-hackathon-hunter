@@ -2,106 +2,18 @@
   "candidate": "Devojit Mandal",
   "top_jobs": [
     {
-      "id": "qualcomm_3099142",
-      "title": "FY27 Intern - Digital Design Engineering Intern - Canada (16 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3099142",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.228513+00:00",
-      "match_score": 95,
-      "matching_skills": [
-        "RTL",
-        "Git"
-      ]
-    },
-    {
-      "id": "qualcomm_3093660",
-      "title": "Intern Hardware Engineer Digital PDTE",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3093660",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.782457+00:00",
-      "match_score": 95,
-      "matching_skills": [
-        "HARDWARE",
-        "Git"
-      ]
-    },
-    {
-      "id": "qualcomm_3093661",
-      "title": "Intern Hardware Engineer Digital PDTE",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3093661",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.782460+00:00",
-      "match_score": 95,
-      "matching_skills": [
-        "HARDWARE",
-        "Git"
-      ]
-    },
-    {
-      "id": "qualcomm_3095752",
-      "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3095752",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.782465+00:00",
-      "match_score": 95,
-      "matching_skills": [
-        "HARDWARE",
-        "Git"
-      ]
-    },
-    {
       "id": "unstop_1850487",
       "title": "React & DB Developer Internship",
       "company": "Smaran AI",
       "location": "India (City)",
       "description": "Internship at Smaran AI",
       "skills_hint": [
-        "react"
+        "developer"
       ],
-      "deadline": "2026-12-22 (1 days left)",
+      "deadline": "2026-12-22 (23 hours left)",
       "url": "https://unstop.com/internships/react-db-developer-internship-smaran-ai-1850487",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-19T18:41:32.554460+00:00",
+      "fetched_at": "2026-12-20T18:44:18.970522+00:00",
       "match_score": 85,
       "matching_skills": [
         "FRONTEND",
@@ -109,141 +21,18 @@
       ]
     },
     {
-      "id": "qualcomm_3101054",
-      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3101054",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.228485+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "EMBEDDED"
-      ]
-    },
-    {
-      "id": "qualcomm_3101095",
-      "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3101095",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.228509+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "EMBEDDED"
-      ]
-    },
-    {
-      "id": "qualcomm_3100171",
-      "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3100171",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.228525+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "EMBEDDED"
-      ]
-    },
-    {
-      "id": "qualcomm_3098439",
-      "title": "FY27 Intern - Applied AI Engineering Intern (Hardware Systems) - Canada (16 months)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3098439",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.782440+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "HARDWARE"
-      ]
-    },
-    {
-      "id": "qualcomm_3095120",
-      "title": "Intern Hardware Engineer (Electronics Engineer)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3095120",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-19T18:41:18.782462+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "HARDWARE"
-      ]
-    },
-    {
-      "id": "unstop_1847498",
-      "title": "Web Developer Internship",
-      "company": "Sclaria",
-      "location": "India (City)",
-      "description": "Internship at Sclaria",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-12-21 (23 hours left)",
-      "url": "https://unstop.com/internships/web-developer-internship-sclaria-1847498",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-19T18:41:30.749185+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1848039",
+      "id": "unstop_1851648",
       "title": "Full Stack Developer Internship",
-      "company": "Codeprogen Innovations",
-      "location": "India (City)",
-      "description": "Internship at Codeprogen Innovations",
+      "company": "B2World",
+      "location": "India (Pan_india)",
+      "description": "Internship at B2World",
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-21 (23 hours left)",
-      "url": "https://unstop.com/internships/full-stack-developer-internship-codeprogen-innovations-1848039",
+      "deadline": "2026-12-23 (1 days left)",
+      "url": "https://unstop.com/internships/full-stack-developer-internship-b2world-1851648",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-19T18:41:30.749217+00:00",
+      "fetched_at": "2026-12-20T18:44:18.970519+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -258,10 +47,10 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2027-01-10 (21 days left)",
+      "deadline": "2027-01-10 (20 days left)",
       "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1853968",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-19T18:41:35.289795+00:00",
+      "fetched_at": "2026-12-20T18:44:23.483086+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -281,7 +70,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179824+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206065+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -303,7 +92,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://techacks05.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179832+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206077+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -325,7 +114,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://haxfinity.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179863+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206100+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -347,7 +136,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://coderave-2.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.567138+00:00",
+      "fetched_at": "2026-12-20T18:44:04.346310+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -369,7 +158,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://eclipse.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.567145+00:00",
+      "fetched_at": "2026-12-20T18:44:04.346316+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -391,12 +180,33 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179818+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206057+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
         "WEB",
         "HACK",
+        "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_a95b624399c14eb8b4d51b2f5f716569",
+      "name": "hack-mas",
+      "platform": "Devfolio",
+      "tagline": "",
+      "description": "# HACKMAS\n\n### Code. Create. Celebrate.\n\n**The holiday season is here. It's time to build something extraordinary.**\n\nPresented by **jsmyn.labs**, hackmas is a two-day hackathon bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions.\n\nScheduled for **29–30 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology.\n\nOver the course of two days, participants will come together to ideate, develop, and build innovative solutions to real-world challenges. Whether you're exploring emerging technologies, developing an application, solving a complex problem, or bringing an entirely new concept to life, this is your space to make it happen.\n\nFrom first-time builders to experienced innovators, hackmas welcomes individuals and teams who are driven by curiosity, creativity, and the desire to build something that matters.\n\nAnd what's a celebration without a little reward?\n\nWith a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even more reason to bring your best ideas to the table.\n\nAs the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.\n\n### WHAT TO EXPECT\n\n- **48 Hours of Building:** Two days dedicated to ideation, development, and innovation.\n    \n- **₹1,00,000 Prize Pool:** Compete for exciting rewards and recognition.\n    \n- **A Community of Builders:** Connect, collaborate, and learn alongside talented innovators.\n    \n- **Creative Freedom:** Explore ideas, experiment with technologies, and build solutions without limits.\n    \n- **Recognition & Opportunities:** Showcase your work and get your ideas noticed.\n    \n\n### THE DETAILS\n\n**Event:** hackmas 2026  \n**Dates:** 29–30 December 2026  \n**Duration:** 48 Hours  \n**Prize Pool:** Worth ₹1,00,000  \n**Organised by:** jsmyn.labs\n\n**This holiday season, make something that matters.**\n\nBring your ideas. Bring your creativity. Bring your team.\n\nLet's close the year by building something extraordinary.\n\n**See you at hackmas.**# HACKMAS 2026\n\n### Code. Create. Celebrate.\n\n**The holiday season is here. It's time to build something extraordinary.**\n\nPresented by **jsmyn.labs**, hackmas is a two-day hackathon bringing together ambitious developers, designers, innovators, and problem-solvers to turn bold ideas into meaningful solutions.\n\nScheduled for **29–30 December 2026**, hackmas is more than just another hackathon. It is an opportunity to experiment, collaborate, challenge conventional thinking, and push the boundaries of what can be created with technology.\n\nOver the course of two days, participants will come together to ideate, develop, and build innovative solutions to real-world challenges. Whether you're exploring emerging technologies, developing an application, solving a complex problem, or bringing an entirely new concept to life, this is your space to make it happen.\n\nFrom first-time builders to experienced innovators, hackmas welcomes individuals and teams who are driven by curiosity, creativity, and the desire to build something that matters.\n\nAnd what's a celebration without a little reward?\n\nWith a **prize pool worth ₹1,00,000**, exciting opportunities, and plenty of surprises in store, there's even more reason to bring your best ideas to the table.\n\nAs the year comes to a close, we're bringing the builder community together for one final opportunity to create, compete, and celebrate innovation.\n\n### WHAT TO EXPECT\n\n- **48 Hours of Building:** Two days dedicated to ideation, development, and innovation.\n    \n- **₹1,00,000 Prize Pool:** Compete for exciting rewards and recognition.\n    \n- **A Community of Builders:** Connect, collaborate, and learn alongside talented innovators.\n    \n- **Creative Freedom:** Explore ideas, experiment with technologies, and build solutions without limits.\n    \n- **Recognition & Opportunities:** Showcase your work and get your ideas noticed.\n    \n\n### THE DETAILS\n\n**Event:** hackmas 2026  \n**Dates:** 29–30 December 2026  \n**Duration:** 48 Hours  \n**Prize Pool:** Worth ₹1,00,000  \n**Organised by:** jsmyn.labs\n\n**This holiday season, make something that matters.**\n\nBring your ideas. Bring your creativity. Bring your team.\n\nLet's close the year by building something extraordinary.\n\n**See you at hackmas.**",
+      "dates": "2026-12-29 to 2026-12-30",
+      "location": "Online",
+      "is_online": true,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://hack-mas.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-20T18:44:03.206061+00:00",
+      "match_score": 95,
+      "matching_skills": [
+        "AI",
+        "HACK",
+        "CODE",
         "INNOVAT"
       ]
     },
@@ -412,34 +222,13 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://makeathon-9.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179851+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206094+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
         "WEB",
         "HACK",
         "CODE"
-      ]
-    },
-    {
-      "id": "devfolio_263e42ae62e2417d9d14a6d8aab21328",
-      "name": "Astrathon",
-      "platform": "Devfolio",
-      "tagline": "Beyond the Bounds of Possibility",
-      "description": "Astrathon is a 24-hour physics-based hackathon at NIT Hamirpur, organised by Team Abraxas under Nimbus 2027. Pick a real-world problem rooted in physics and build something that works before the clock runs out.\n\nIt could be a quantum simulator, a low-cost sensor, an earthquake alert system or a tool that discovers planets in telescope data. Code it, solder it, train it or simulate it. Any technology goes, as long as the physics is real.\n\nExplore four tracks: Quantum and Emerging Technologies, Cosmos: Space and Astrophysics, Energy and Earth Systems, and Open Innovation in Physics. You'll have mentors to guide you, a jury of experts to impress and a targeted prize pool of upto ₹1,00,000.\n\nYou don't have to be a physics student to participate, and first-time hackers are more than welcome. Registration is free and open to undergraduate and postgraduate students from any institution.\n\n**See you in NIT Hamirpur on 30–31 January 2027.**\n\nJoin our WhatsApp community: https://chat.whatsapp.com/L6vHEnJjj3kCnzTfKrjOYZ",
-      "dates": "2027-01-30 to 2027-01-31",
-      "location": "NIT Hamirpur, NIT, Hamirpur, Himachal Pradesh, India",
-      "is_online": false,
-      "prizes": "Prize pool & perks listed on site",
-      "url": "https://astrathon.devfolio.co",
-      "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.567115+00:00",
-      "match_score": 95,
-      "matching_skills": [
-        "AI",
-        "HACK",
-        "CODE",
-        "INNOVAT"
       ]
     },
     {
@@ -454,7 +243,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://chiangmai.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179793+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206033+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -474,7 +263,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://goa-buildathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179830+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206070+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -494,27 +283,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179841+00:00",
-      "match_score": 85,
-      "matching_skills": [
-        "AI",
-        "HACK",
-        "INNOVAT"
-      ]
-    },
-    {
-      "id": "devfolio_8d5ed778177a4fd2b160cdb5000be4e7",
-      "name": "Startup Sengal 2027",
-      "platform": "Devfolio",
-      "tagline": "SRM SEAD Ramapuram's biggest hackathon yet",
-      "description": "**🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!**\n\n*Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟*\n\n**Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!**\n\n*Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.*\n***\n**Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping.\n\nParticipants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The winning teams will receive cash prizes of ₹10,000 for first place, ₹7,500 for second place, and ₹5,000 for third place. Additionally, the **top 20 teams will receive incubation support under the R. Shivakumar Research and Innovation Foundation**, the parent incubation foundation under which SRM Ramapuram e-Cell itself operates. This provides participants with an opportunity to take their ideas beyond the hackathon and explore their entrepreneurial potential.\n***\n**📌 Program Highlights**\n🔹 24 Hours of Non-Stop Innovation, Building & Teamwork!\n🔹 Kick off with an engaging bootcamp and workshop.\n🔹 Dive straight into 24 hours of continuous hacking, ideation and prototyping.\n🔹 Develop and submit a Proof of Concept (PoC) / MVP by the end of the hackathon.\n🔹 Mentorship from industry experts and faculty throughout the event.\n\n**👥 Team Rules**\n✔️ 4 members per team.\n\n**🏆 Prizes & Opportunities**\n🥇 1st Prize – ₹10,000\n🥈 2nd Prize – ₹7,500\n🥉 3rd Prize – ₹5,000\n\n**🌟 Top 20 Teams will receive Incubation Support at R Shivakumar Research and Innovation Foundation!**\n***\n**✉️ For Queries:** head.startup@srmrmp.edu.in\n**📞 +91 94268 65978** \n\n**📅 Event Date: 6th January 2027**\n\nDon't just think of an idea. Build it, pitch it, and make it happen! 🚀\n\n**Organised by SRM Chennai Ramapuram e-Cell.**",
-      "dates": "2027-01-06 to 2027-01-07",
-      "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
-      "is_online": false,
-      "prizes": "Prize pool & perks listed on site",
-      "url": "https://startup-sengal-2026.devfolio.co",
-      "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179844+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206080+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -534,11 +303,31 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-1736.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179847+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206083+00:00",
       "match_score": 85,
       "matching_skills": [
         "HACK",
         "CODE",
+        "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_8d5ed778177a4fd2b160cdb5000be4e7",
+      "name": "Startup Sengal 2027",
+      "platform": "Devfolio",
+      "tagline": "SRM SEAD Ramapuram's biggest hackathon yet",
+      "description": "**🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!**\n\n*Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟*\n\n**Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!**\n\n*Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.*\n***\n**Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping.\n\nParticipants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The winning teams will receive cash prizes of ₹10,000 for first place, ₹7,500 for second place, and ₹5,000 for third place. Additionally, the **top 20 teams will receive incubation support under the R. Shivakumar Research and Innovation Foundation**, the parent incubation foundation under which SRM Ramapuram e-Cell itself operates. This provides participants with an opportunity to take their ideas beyond the hackathon and explore their entrepreneurial potential.\n***\n**📌 Program Highlights**\n🔹 24 Hours of Non-Stop Innovation, Building & Teamwork!\n🔹 Kick off with an engaging bootcamp and workshop.\n🔹 Dive straight into 24 hours of continuous hacking, ideation and prototyping.\n🔹 Develop and submit a Proof of Concept (PoC) / MVP by the end of the hackathon.\n🔹 Mentorship from industry experts and faculty throughout the event.\n\n**👥 Team Rules**\n✔️ 4 members per team.\n\n**🏆 Prizes & Opportunities**\n🥇 1st Prize – ₹10,000\n🥈 2nd Prize – ₹7,500\n🥉 3rd Prize – ₹5,000\n\n**🌟 Top 20 Teams will receive Incubation Support at R Shivakumar Research and Innovation Foundation!**\n***\n**✉️ For Queries:** head.startup@srmrmp.edu.in\n**📞 +91 94268 65978** \n\n**📅 Event Date: 6th January 2027**\n\nDon't just think of an idea. Build it, pitch it, and make it happen! 🚀\n\n**Organised by SRM Chennai Ramapuram e-Cell.**",
+      "dates": "2027-01-06 to 2027-01-07",
+      "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
+      "is_online": false,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://startup-sengal-2026.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-20T18:44:03.206085+00:00",
+      "match_score": 85,
+      "matching_skills": [
+        "AI",
+        "HACK",
         "INNOVAT"
       ]
     },
@@ -554,7 +343,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://skyvex.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179855+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206097+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -574,32 +363,12 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hackpulse-the-heist.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179857+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206098+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
         "HACK",
         "INNOVAT"
-      ]
-    },
-    {
-      "id": "unstop_1870723",
-      "name": "WEFARO AI Creator Challenge 2027 — Win a Custom Website & Brand Identity",
-      "platform": "Unstop",
-      "tagline": "Organized by WEFARO",
-      "description": "Hackathon hosted by WEFARO",
-      "dates": "Deadline: 2027-01-04 (14 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , ",
-      "url": "https://unstop.com/hackathons/wefaro-ai-creator-challenge-2027-win-a-custom-website-brand-identity-wefaro-1870723",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-19T18:41:17.627945+00:00",
-      "match_score": 85,
-      "matching_skills": [
-        "AI",
-        "WEB",
-        "HACK"
       ]
     },
     {
@@ -614,7 +383,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-nexus.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179822+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206063+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -633,7 +402,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://woc6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.179827+00:00",
+      "fetched_at": "2026-12-20T18:44:03.206068+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -652,7 +421,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacktonix-27.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.567131+00:00",
+      "fetched_at": "2026-12-20T18:44:04.346291+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -671,7 +440,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://susegad-sprint-1.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.567134+00:00",
+      "fetched_at": "2026-12-20T18:44:04.346306+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -690,7 +459,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://educathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-19T18:41:16.567140+00:00",
+      "fetched_at": "2026-12-20T18:44:04.346312+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -698,18 +467,56 @@
       ]
     },
     {
-      "id": "unstop_1874821",
-      "name": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "id": "unstop_1874969",
+      "name": "Codestorm | Enyugma '27-IIIT Bhagalpur",
       "platform": "Unstop",
-      "tagline": "Organized by Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-      "description": "Hackathon hosted by Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
-      "dates": "Deadline: 2027-01-06 (16 days left)",
+      "tagline": "Organized by Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "description": "Hackathon hosted by Indian Institute of Information Technology (IIIT), Bhagalpur",
+      "dates": "Deadline: 2027-02-10 (1 month left)",
       "location": "Online / Campus",
       "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+      "prizes": ", , ",
+      "url": "https://unstop.com/hackathons/codestorm-enyugma-27-iiit-bhagalpur-enyugma-27-indian-institute-of-information-technology-iiit-bhagalpur-1874969",
       "source": "Unstop API",
-      "fetched_at": "2026-12-19T18:41:17.627901+00:00",
+      "fetched_at": "2026-12-20T18:44:05.324471+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "HACK",
+        "CODE"
+      ]
+    },
+    {
+      "id": "unstop_1875729",
+      "name": "Bharat AI Launchpad 2027 - National-level AI hackathon",
+      "platform": "Unstop",
+      "tagline": "Organized by K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
+      "description": "Hackathon hosted by K. J. Somaiya College of Engineering (KJSCE), Vidyavihar",
+      "dates": "Deadline: 2026-12-25 (4 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , , , ",
+      "url": "https://unstop.com/hackathons/bharat-ai-launchpad-2027-national-level-ai-hackathon-k-j-somaiya-college-of-engineering-kjsce-vidyavihar-1875729",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-20T18:44:05.324484+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1874736",
+      "name": "HackWithUs India 2026 – National Hackathon",
+      "platform": "Unstop",
+      "tagline": "Organized by WeCodeCoders",
+      "description": "Hackathon hosted by WeCodeCoders",
+      "dates": "Deadline: 2027-01-21 (1 month left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , , ",
+      "url": "https://unstop.com/hackathons/hackwithus-india-2026-national-hackathon-wecodecoders-1874736",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-20T18:44:05.324490+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -722,13 +529,13 @@
       "platform": "Unstop",
       "tagline": "Organized by Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
       "description": "Hackathon hosted by Sardar Vallabhbhai National Institute of Technology (SVNIT), Surat",
-      "dates": "Deadline: 2027-01-31 (1 month left)",
+      "dates": "Deadline: 2026-12-20 (Ended)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": ", , ",
       "url": "https://unstop.com/hackathons/dotslash-100-beyond-the-binary-svnit-surat-1872338",
       "source": "Unstop API",
-      "fetched_at": "2026-12-19T18:41:17.627941+00:00",
+      "fetched_at": "2026-12-20T18:44:05.324504+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -736,56 +543,18 @@
       ]
     },
     {
-      "id": "unstop_1855669",
-      "name": "AI-Agentathon",
+      "id": "unstop_1874821",
+      "name": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
       "platform": "Unstop",
-      "tagline": "Organized by Sri Eshwar College of Engineering (SECE)",
-      "description": "Hackathon hosted by Sri Eshwar College of Engineering (SECE)",
-      "dates": "Deadline: 2027-01-18 (29 days left)",
+      "tagline": "Organized by Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "description": "Hackathon hosted by Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra",
+      "dates": "Deadline: 2027-01-06 (15 days left)",
       "location": "Online / Campus",
       "is_online": true,
-      "prizes": ", , , , , ",
-      "url": "https://unstop.com/hackathons/ai-agentathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1855669",
+      "prizes": "Prizes Available",
+      "url": "https://unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
       "source": "Unstop API",
-      "fetched_at": "2026-12-19T18:41:17.627960+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1844684",
-      "name": "CodeStorm",
-      "platform": "Unstop",
-      "tagline": "Organized by Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-      "description": "Hackathon hosted by Indira Gandhi Delhi Technical University for Women (IGDTUW), Delhi",
-      "dates": "Deadline: 2026-12-15 (Ended)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , , , ",
-      "url": "https://unstop.com/hackathons/codestorm-igdtuw-delhi-1844684",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-19T18:41:17.627968+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
-        "CODE"
-      ]
-    },
-    {
-      "id": "unstop_1872189",
-      "name": "CodeDreamer Hackathon",
-      "platform": "Unstop",
-      "tagline": "Organized by JustCode",
-      "description": "Hackathon hosted by JustCode",
-      "dates": "Deadline: 2027-01-14 (24 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , , ",
-      "url": "https://unstop.com/hackathons/codedreamer-hackathon-justcode-1872189",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-19T18:41:17.627983+00:00",
+      "fetched_at": "2026-12-20T18:44:05.324511+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -793,6 +562,6 @@
       ]
     }
   ],
-  "all_scored_jobs_count": 161,
-  "all_scored_hackathons_count": 46
+  "all_scored_jobs_count": 131,
+  "all_scored_hackathons_count": 45
 }
