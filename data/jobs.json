@@ -1,17 +1,343 @@
 [
   {
-    "id": "internshala_cd1a80244403",
-    "title": "Embedded Systems",
-    "company": "Zenith",
-    "location": "Jaipur(Hybrid)",
-    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "id": "qualcomm_3098880",
+    "title": "FY27 Intern - ML Compiler Research Intern - 6 months, Strasbourg",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
     "skills_hint": [
-      "embedded systems"
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
     ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-jaipur-at-zenith1794382458",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.380646+00:00"
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3098880",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088832+00:00"
+  },
+  {
+    "id": "qualcomm_3098738",
+    "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3098738",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088848+00:00"
+  },
+  {
+    "id": "qualcomm_3100171",
+    "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3100171",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088872+00:00"
+  },
+  {
+    "id": "qualcomm_3099142",
+    "title": "FY27 Intern - Digital Design Engineering Intern - Canada (16 months)",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3099142",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088876+00:00"
+  },
+  {
+    "id": "qualcomm_3099626",
+    "title": "FY27 Intern - Radio Unit System Design and Verification Intern - 6 months, Espoo",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3099626",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088880+00:00"
+  },
+  {
+    "id": "qualcomm_3092697",
+    "title": "FY27 Intern - Software Intern (Data Center, Cloud-AI Engineering) - Cork",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3092697",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088883+00:00"
+  },
+  {
+    "id": "qualcomm_3098440",
+    "title": "FY27 Intern - Camera Design Implementation Intern - Canada (16 months)",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3098440",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088888+00:00"
+  },
+  {
+    "id": "qualcomm_3099262",
+    "title": "FY27 Intern - Radio Interface Design Engineer Intern – 5G/6G Systems - 6 months, Italy",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3099262",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088895+00:00"
+  },
+  {
+    "id": "qualcomm_3101095",
+    "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3101095",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088898+00:00"
+  },
+  {
+    "id": "qualcomm_3101054",
+    "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3101054",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.088900+00:00"
+  },
+  {
+    "id": "qualcomm_3094027",
+    "title": "Interim Engineering Intern_2027_HW",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3094027",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.361061+00:00"
+  },
+  {
+    "id": "qualcomm_3097525",
+    "title": "Interim Patent Intern",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3097525",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.361078+00:00"
+  },
+  {
+    "id": "qualcomm_3094028",
+    "title": "Interim Engineering Intern_2027_SW",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3094028",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.361082+00:00"
+  },
+  {
+    "id": "qualcomm_3100669",
+    "title": "Senior Project Analyst",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3100669",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.361084+00:00"
+  },
+  {
+    "id": "qualcomm_3095120",
+    "title": "Intern Hardware Engineer (Electronics Engineer)",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3095120",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.600059+00:00"
+  },
+  {
+    "id": "qualcomm_3093660",
+    "title": "Intern Hardware Engineer Digital PDTE",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3093660",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.600076+00:00"
+  },
+  {
+    "id": "qualcomm_3093661",
+    "title": "Intern Hardware Engineer Digital PDTE",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3093661",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.600079+00:00"
+  },
+  {
+    "id": "qualcomm_3095752",
+    "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3095752",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.600081+00:00"
+  },
+  {
+    "id": "qualcomm_3100906",
+    "title": "FY27 Intern - Qualcomm SoC Engineering Internship",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3100906",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.600085+00:00"
+  },
+  {
+    "id": "qualcomm_3098776",
+    "title": "FY27 Intern - V&M HW  - 3 - 6  months, Cambridge",
+    "company": "Qualcomm",
+    "location": "Bengaluru / Hyderabad, India",
+    "description": "Qualcomm student/interim engineering internship opportunity.",
+    "skills_hint": [
+      "Hardware",
+      "RTL",
+      "Embedded",
+      "Qualcomm"
+    ],
+    "deadline": "Open / Apply on Qualcomm Careers",
+    "url": "https://careers.qualcomm.com/careers/job/3098776",
+    "source": "Qualcomm Careers Direct",
+    "fetched_at": "2026-12-24T20:10:37.600087+00:00"
   },
   {
     "id": "internshala_60e1c543b8ac",
@@ -25,35 +351,7 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-navi-mumbai-at-utopiatech1797671000",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.380853+00:00"
-  },
-  {
-    "id": "internshala_75cb46a474a1",
-    "title": "Embedded Systems",
-    "company": "GenElek Technologies Private Limited",
-    "location": "Delhi, Gurgaon, Noida, Ghaziabad",
-    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
-    "skills_hint": [
-      "embedded systems"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-multiple-locations-at-genelek-technologies-private-limited1797341630",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.381043+00:00"
-  },
-  {
-    "id": "internshala_82077e79892b",
-    "title": "Embedded Systems",
-    "company": "Flora Carbon AI Private Limited",
-    "location": "Kolkata(Hybrid)",
-    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
-    "skills_hint": [
-      "embedded systems"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-kolkata-at-flora-carbon-ai-private-limited1798030000",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.381257+00:00"
+    "fetched_at": "2026-12-24T20:10:38.347972+00:00"
   },
   {
     "id": "internshala_ae7e38ff6ee6",
@@ -67,7 +365,35 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-navi-mumbai-at-edith-defence-systems-private-limited1795710177",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.381451+00:00"
+    "fetched_at": "2026-12-24T20:10:38.348167+00:00"
+  },
+  {
+    "id": "internshala_cd1a80244403",
+    "title": "Embedded Systems",
+    "company": "Zenith",
+    "location": "Jaipur(Hybrid)",
+    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "skills_hint": [
+      "embedded systems"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-jaipur-at-zenith1794382458",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:38.348333+00:00"
+  },
+  {
+    "id": "internshala_63d4bb712826",
+    "title": "Embedded Systems",
+    "company": "Qatapultt Learning Solutions Private Limited",
+    "location": "Bangalore",
+    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "skills_hint": [
+      "embedded systems"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-bangalore-at-qatapultt-learning-solutions-private-limited1798112953",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:38.348477+00:00"
   },
   {
     "id": "internshala_45ed6b907a2a",
@@ -81,63 +407,35 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-bangalore-at-havai-aerial-systems1797923260",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.381619+00:00"
+    "fetched_at": "2026-12-24T20:10:38.348618+00:00"
   },
   {
-    "id": "internshala_42d9e3079db3",
+    "id": "internshala_75cb46a474a1",
     "title": "Embedded Systems",
-    "company": "Emoolar Technology Private Limited",
-    "location": "Work from home",
+    "company": "GenElek Technologies Private Limited",
+    "location": "Delhi, Gurgaon, Noida, Ghaziabad",
     "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
     "skills_hint": [
       "embedded systems"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/work-from-home-embedded-systems-internship-at-emoolar-technology-private-limited1796966646",
+    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-multiple-locations-at-genelek-technologies-private-limited1797341630",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.381795+00:00"
+    "fetched_at": "2026-12-24T20:10:38.348766+00:00"
   },
   {
-    "id": "internshala_98e53dce1f9d",
+    "id": "internshala_82077e79892b",
     "title": "Embedded Systems",
-    "company": "Unmannd Autonomy",
-    "location": "Bangalore",
+    "company": "Flora Carbon AI Private Limited",
+    "location": "Kolkata(Hybrid)",
     "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
     "skills_hint": [
       "embedded systems"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-bangalore-at-unmannd-autonomy1797562289",
+    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-kolkata-at-flora-carbon-ai-private-limited1798030000",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.381980+00:00"
-  },
-  {
-    "id": "internshala_b0e9e4bfb9df",
-    "title": "Electronics Engineering",
-    "company": "ESSI Integrated Technologies",
-    "location": "Delhi",
-    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
-    "skills_hint": [
-      "embedded systems"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-delhi-at-essi-integrated-technologies1797932572",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.382187+00:00"
-  },
-  {
-    "id": "internshala_f67ef815c0f7",
-    "title": "PCB Designer (B.Tech ECE)",
-    "company": "Innow8",
-    "location": "Mohali",
-    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
-    "skills_hint": [
-      "embedded systems"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/pcb-designer-btech-ece-internship-in-mohali-at-innow81798009460",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.382369+00:00"
+    "fetched_at": "2026-12-24T20:10:38.348930+00:00"
   },
   {
     "id": "internshala_736fe6fe08f3",
@@ -151,49 +449,35 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/internet-of-things-iot-internship-in-multiple-locations-at-krishtec1797595142",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.382555+00:00"
+    "fetched_at": "2026-12-24T20:10:38.349090+00:00"
   },
   {
-    "id": "internshala_ceb8730ac600",
-    "title": "Instrumentation and Control Engineering",
-    "company": "Material Intelligence Lab",
-    "location": "Vadodara",
+    "id": "internshala_98e53dce1f9d",
+    "title": "Embedded Systems",
+    "company": "Unmannd Autonomy",
+    "location": "Bangalore",
     "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
     "skills_hint": [
       "embedded systems"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/instrumentation-and-control-engineering-internship-in-vadodara-at-material-intelligence-lab1795753303",
+    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-bangalore-at-unmannd-autonomy1797562289",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.382724+00:00"
+    "fetched_at": "2026-12-24T20:10:38.349240+00:00"
   },
   {
-    "id": "internshala_096637d89d76",
-    "title": "Biotechnology Engineering",
-    "company": "Micro Factor",
-    "location": "Ahmedabad, Vadodara",
+    "id": "internshala_42d9e3079db3",
+    "title": "Embedded Systems",
+    "company": "Emoolar Technology Private Limited",
+    "location": "Work from home",
     "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
     "skills_hint": [
       "embedded systems"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/biotechnology-engineering-internship-in-multiple-locations-at-micro-factor1798020490",
+    "url": "https://internshala.com/internship/detail/work-from-home-embedded-systems-internship-at-emoolar-technology-private-limited1796966646",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.382916+00:00"
-  },
-  {
-    "id": "internshala_e672bae69c47",
-    "title": "Electronics Engineering",
-    "company": "OneAccord",
-    "location": "Mumbai",
-    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
-    "skills_hint": [
-      "embedded systems"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-mumbai-at-oneaccord1797846779",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.383106+00:00"
+    "fetched_at": "2026-12-24T20:10:38.349388+00:00"
   },
   {
     "id": "internshala_3f64941b4ddc",
@@ -207,7 +491,63 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/mechatronics-technical-business-development-internship-in-multiple-locations-at-vineeta-jain1797421318",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:56.383302+00:00"
+    "fetched_at": "2026-12-24T20:10:38.349536+00:00"
+  },
+  {
+    "id": "internshala_ab381b30502f",
+    "title": "Electronics Engineering",
+    "company": "Savitra Creation",
+    "location": "Vapi",
+    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "skills_hint": [
+      "embedded systems"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-vapi-at-savitra-creation1796442756",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:38.349673+00:00"
+  },
+  {
+    "id": "internshala_4da546f53167",
+    "title": "Mechatronics",
+    "company": "Divyastra Dynamics Private Limited",
+    "location": "Gurgaon, Delhi, Noida(Hybrid)",
+    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "skills_hint": [
+      "embedded systems"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/mechatronics-internship-in-multiple-locations-at-divyastra-dynamics-private-limited1798103682",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:38.349818+00:00"
+  },
+  {
+    "id": "internshala_096637d89d76",
+    "title": "Biotechnology Engineering",
+    "company": "Micro Factor",
+    "location": "Ahmedabad, Vadodara",
+    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "skills_hint": [
+      "embedded systems"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/biotechnology-engineering-internship-in-multiple-locations-at-micro-factor1798020490",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:38.349988+00:00"
+  },
+  {
+    "id": "internshala_f67ef815c0f7",
+    "title": "PCB Designer (B.Tech ECE)",
+    "company": "Innow8",
+    "location": "Mohali",
+    "description": "Core ECE opportunity in Embedded Systems listed on Internshala",
+    "skills_hint": [
+      "embedded systems"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/pcb-designer-btech-ece-internship-in-mohali-at-innow81798009460",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:38.350134+00:00"
   },
   {
     "id": "internshala_58c76a9e8bf7",
@@ -221,7 +561,21 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/work-from-home-part-time-vlsi-design-internship-at-emoolar-technology-private-limited1797164591",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.202949+00:00"
+    "fetched_at": "2026-12-24T20:10:39.092919+00:00"
+  },
+  {
+    "id": "internshala_bf279bc648bd",
+    "title": "Electrical Engineering",
+    "company": "DEUTERIUM AUTOMOBILES PRIVATE LIMITED",
+    "location": "Pune",
+    "description": "Core ECE opportunity in Vlsi listed on Internshala",
+    "skills_hint": [
+      "vlsi"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/electrical-engineering-internship-in-pune-at-deuterium-automobiles-private-limited1796792519",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:39.093061+00:00"
   },
   {
     "id": "internshala_e05c440f3565",
@@ -235,21 +589,21 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-multiple-locations-at-new-qbitronics1797141548",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.203157+00:00"
+    "fetched_at": "2026-12-24T20:10:39.093202+00:00"
   },
   {
-    "id": "internshala_342b2dcd659b",
-    "title": "Internet Of Things (IoT)",
-    "company": "Mobirapid Private Limited",
-    "location": "Jaipur",
+    "id": "internshala_a23c7d3893d0",
+    "title": "Electrical Engineering",
+    "company": "Banflex Cables Private Limited",
+    "location": "Delhi",
     "description": "Core ECE opportunity in Vlsi listed on Internshala",
     "skills_hint": [
       "vlsi"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/internet-of-things-iot-internship-in-jaipur-at-mobirapid-private-limited1796204613",
+    "url": "https://internshala.com/internship/detail/electrical-engineering-internship-in-delhi-at-banflex-cables-private-limited1795763986",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.203341+00:00"
+    "fetched_at": "2026-12-24T20:10:39.093321+00:00"
   },
   {
     "id": "internshala_2efa4599335f",
@@ -263,133 +617,77 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/electronic-testing-assistant-internship-in-delhi-at-velmenni1796555218",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.203506+00:00"
+    "fetched_at": "2026-12-24T20:10:39.093458+00:00"
   },
   {
-    "id": "internshala_b7f8d348565e",
-    "title": "Embedded Systems",
-    "company": "Embedded Tech and Systems",
-    "location": "Bangalore(Hybrid)",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-bangalore-at-embedded-tech-and-systems1796621180",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.203678+00:00"
-  },
-  {
-    "id": "internshala_fd46db3132c7",
-    "title": "Embedded Systems",
-    "company": "XiLiR Technologies LLP",
-    "location": "Delhi",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/embedded-systems-internship-in-delhi-at-xilir-technologies-llp1797315639",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.203843+00:00"
-  },
-  {
-    "id": "internshala_062a00ae39de",
-    "title": "Drone Systems Integration Engineer",
-    "company": "Stealth aerospace startup",
-    "location": "Work from home",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/work-from-home-drone-systems-integration-engineer-internship-at-stealth-aerospace-startup1797332283",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204015+00:00"
-  },
-  {
-    "id": "internshala_62d80b0a34d8",
-    "title": "Diploma Engineer Trainee",
-    "company": "Reliance Jio",
-    "location": "Bangalore",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/diploma-engineer-trainee-internship-in-bangalore-at-reliance-jio1797837455",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204187+00:00"
-  },
-  {
-    "id": "internshala_5574413a0a64",
-    "title": "Robotics",
-    "company": "Lila Robot",
-    "location": "Bangalore",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/robotics-internship-in-bangalore-at-lila-robot1795674410",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204355+00:00"
-  },
-  {
-    "id": "internshala_be0bad25f117",
-    "title": "Implementation Engineer",
-    "company": "Profimax Digiconnect Private Limited",
-    "location": "Coimbatore",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/implementation-engineer-internship-in-coimbatore-at-profimax-digiconnect-private-limited1795669903",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204514+00:00"
-  },
-  {
-    "id": "internshala_b6d21cc03956",
+    "id": "internshala_e383665330f3",
     "title": "Electronics Engineering",
-    "company": "Code Your Electronics",
-    "location": "Jaipur",
+    "company": "Trish I R&D Private Limited",
+    "location": "Faridabad, Delhi, Gurgaon, Noida",
     "description": "Core ECE opportunity in Vlsi listed on Internshala",
     "skills_hint": [
       "vlsi"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-jaipur-at-code-your-electronics1795164825",
+    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-multiple-locations-at-trish-i-r-d-private-limited1796805287",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204673+00:00"
+    "fetched_at": "2026-12-24T20:10:39.093596+00:00"
   },
   {
-    "id": "internshala_a81af8b01e8d",
-    "title": "Internet Of Things (IoT)",
-    "company": "NutanTek Solutions LLP",
-    "location": "Ghaziabad(Hybrid)",
+    "id": "internshala_fd488558682e",
+    "title": "Electronic Device Assembly & QC Testing",
+    "company": "Ayu Devices",
+    "location": "Bangalore",
     "description": "Core ECE opportunity in Vlsi listed on Internshala",
     "skills_hint": [
       "vlsi"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/internet-of-things-iot-internship-in-ghaziabad-at-nutantek-solutions-llp1794939068",
+    "url": "https://internshala.com/internship/detail/electronic-device-assembly-qc-testing-internship-in-bangalore-at-ayu-devices1797588681",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204836+00:00"
+    "fetched_at": "2026-12-24T20:10:39.093728+00:00"
   },
   {
-    "id": "internshala_4da51aba1f18",
-    "title": "Makers Lab",
-    "company": "Masters' Union",
-    "location": "Delhi, Gurgaon, Noida",
+    "id": "internshala_fe8bd2f41f72",
+    "title": "Production/Electronic Technician (QC)",
+    "company": "Ayu Devices",
+    "location": "Bangalore",
     "description": "Core ECE opportunity in Vlsi listed on Internshala",
     "skills_hint": [
       "vlsi"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/makers-lab-internship-in-multiple-locations-at-masters-union1796193567",
+    "url": "https://internshala.com/internship/detail/production-electronic-technician-qc-internship-in-bangalore-at-ayu-devices1797841065",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.204997+00:00"
+    "fetched_at": "2026-12-24T20:10:39.093849+00:00"
+  },
+  {
+    "id": "internshala_aebd05ba5ef7",
+    "title": "Electronics Engineering Trainer",
+    "company": "MakerVerse",
+    "location": "Hyderabad",
+    "description": "Core ECE opportunity in Vlsi listed on Internshala",
+    "skills_hint": [
+      "vlsi"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/electronics-engineering-trainer-internship-in-hyderabad-at-makerverse1797502481",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:39.093987+00:00"
+  },
+  {
+    "id": "internshala_1798e48aee76",
+    "title": "Engineer Electrical",
+    "company": "Jay switches India Pvt limited",
+    "location": "Gurgaon",
+    "description": "Core ECE opportunity in Vlsi listed on Internshala",
+    "skills_hint": [
+      "vlsi"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/engineer-electrical-internship-in-gurgaon-at-jay-switches-india-pvt-limited1796798571",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:39.094118+00:00"
   },
   {
     "id": "internshala_cbdb97bc2280",
@@ -403,49 +701,7 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-delhi-at-identium-tech-solutions1796816159",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.205175+00:00"
-  },
-  {
-    "id": "internshala_07b75169ea64",
-    "title": "Electronics Engineering",
-    "company": "Naxatra Labs",
-    "location": "Ahmedabad",
-    "description": "Core ECE opportunity in Vlsi listed on Internshala",
-    "skills_hint": [
-      "vlsi"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-ahmedabad-at-naxatra-labs1796183640",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:57.205342+00:00"
-  },
-  {
-    "id": "internshala_a4878bf7f0d3",
-    "title": "Electronics Engineering",
-    "company": "Toyart DIY Enterprises",
-    "location": "Bhopal",
-    "description": "Core ECE opportunity in Electronics listed on Internshala",
-    "skills_hint": [
-      "electronics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/part-time-electronics-engineering-internship-in-bhopal-at-toyart-diy-enterprises1797848485",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:58.235272+00:00"
-  },
-  {
-    "id": "internshala_ab381b30502f",
-    "title": "Electronics Engineering",
-    "company": "Savitra Creation",
-    "location": "Vapi",
-    "description": "Core ECE opportunity in Electronics listed on Internshala",
-    "skills_hint": [
-      "electronics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/electronics-engineering-internship-in-vapi-at-savitra-creation1796442756",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:58.235468+00:00"
+    "fetched_at": "2026-12-24T20:10:39.094236+00:00"
   },
   {
     "id": "internshala_c1eec67a5c8b",
@@ -459,7 +715,35 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/compliance-engineer-internship-in-bangalore-at-c-prav-certification-services-private-limited1797246584",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:58.235711+00:00"
+    "fetched_at": "2026-12-24T20:10:39.911848+00:00"
+  },
+  {
+    "id": "internshala_c41052049c30",
+    "title": "Graduate Engineer (Electrical/Instrumentation)",
+    "company": "Indfurr Superheat Furnaces",
+    "location": "Chennai",
+    "description": "Core ECE opportunity in Electronics listed on Internshala",
+    "skills_hint": [
+      "electronics"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/graduate-engineer-electrical-instrumentation-internship-in-chennai-at-indfurr-superheat-furnaces1797580683",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:39.912015+00:00"
+  },
+  {
+    "id": "internshala_a4878bf7f0d3",
+    "title": "Electronics Engineering",
+    "company": "Toyart DIY Enterprises",
+    "location": "Bhopal",
+    "description": "Core ECE opportunity in Electronics listed on Internshala",
+    "skills_hint": [
+      "electronics"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/part-time-electronics-engineering-internship-in-bhopal-at-toyart-diy-enterprises1797848485",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:39.912215+00:00"
   },
   {
     "id": "internshala_c4c000100d68",
@@ -473,7 +757,21 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/electrical-engineering-internship-in-multiple-locations-at-integrated-project-design1797931953",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:58.235895+00:00"
+    "fetched_at": "2026-12-24T20:10:39.912344+00:00"
+  },
+  {
+    "id": "internshala_e2abbda60021",
+    "title": "Robotics",
+    "company": "AIGNOTICS LABS LLP",
+    "location": "Pune",
+    "description": "Core ECE opportunity in Electronics listed on Internshala",
+    "skills_hint": [
+      "electronics"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/robotics-internship-in-pune-at-aignotics-labs-llp1798083686",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:39.912484+00:00"
   },
   {
     "id": "internshala_7071c93d20d1",
@@ -487,63 +785,7 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/ai-stem-engineer-internship-in-multiple-locations-at-stemx1797939916",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:58.236330+00:00"
-  },
-  {
-    "id": "internshala_340fc8cc7e83",
-    "title": "Robotics",
-    "company": "Agrograde Robotics",
-    "location": "Pune",
-    "description": "Core ECE opportunity in Electronics listed on Internshala",
-    "skills_hint": [
-      "electronics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/robotics-internship-in-pune-at-agrograde-robotics1797933075",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:58.236523+00:00"
-  },
-  {
-    "id": "internshala_f6b9082c9d51",
-    "title": "Business Development (Sales)",
-    "company": "Sasta Europe ( DMC Of Europe )",
-    "location": "Ahmedabad(Hybrid)",
-    "description": "Core ECE opportunity in Iot listed on Internshala",
-    "skills_hint": [
-      "iot"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-ahmedabad-at-sasta-europe--dmc-of-europe-1797849663",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.907452+00:00"
-  },
-  {
-    "id": "internshala_098c6f6ae5cc",
-    "title": "Business Development (Sales)",
-    "company": "Sasta Europe ( DMC Of Europe )",
-    "location": "Hyderabad(Hybrid)",
-    "description": "Core ECE opportunity in Iot listed on Internshala",
-    "skills_hint": [
-      "iot"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-hyderabad-at-sasta-europe--dmc-of-europe-1797853835",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.907641+00:00"
-  },
-  {
-    "id": "internshala_bb014f326fd7",
-    "title": "Business Development (Sales)",
-    "company": "Sasta Europe ( DMC Of Europe )",
-    "location": "Bangalore(Hybrid)",
-    "description": "Core ECE opportunity in Iot listed on Internshala",
-    "skills_hint": [
-      "iot"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-bangalore-at-sasta-europe--dmc-of-europe-1797852536",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.907816+00:00"
+    "fetched_at": "2026-12-24T20:10:39.912695+00:00"
   },
   {
     "id": "internshala_5bb255d95b48",
@@ -557,63 +799,105 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/telecalling-internship-in-lucknow-at-institute-of-event-management1797914985",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.907984+00:00"
+    "fetched_at": "2026-12-24T20:10:40.896647+00:00"
   },
   {
-    "id": "internshala_2e48732f4314",
-    "title": "Content Creator",
-    "company": "TRISKN",
+    "id": "internshala_60d0d5e0a052",
+    "title": "Telecalling",
+    "company": "Panthor Sports India Private Limited",
+    "location": "Patna",
+    "description": "Core ECE opportunity in Iot listed on Internshala",
+    "skills_hint": [
+      "iot"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/telecalling-internship-in-patna-at-panthor-sports-india-private-limited1796894885",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:40.896780+00:00"
+  },
+  {
+    "id": "internshala_bb014f326fd7",
+    "title": "Business Development (Sales)",
+    "company": "Sasta Europe ( DMC Of Europe )",
+    "location": "Bangalore(Hybrid)",
+    "description": "Core ECE opportunity in Iot listed on Internshala",
+    "skills_hint": [
+      "iot"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-bangalore-at-sasta-europe--dmc-of-europe-1797852536",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:40.896915+00:00"
+  },
+  {
+    "id": "internshala_64e2bbaf68e8",
+    "title": "Digital Marketing",
+    "company": "Alphanumeric Ideas Private Limited",
+    "location": "Kharar, Mohali, Chandigarh",
+    "description": "Core ECE opportunity in Iot listed on Internshala",
+    "skills_hint": [
+      "iot"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/digital-marketing-internship-in-multiple-locations-at-alphanumeric-ideas-private-limited1797855771",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:40.897039+00:00"
+  },
+  {
+    "id": "internshala_fb22acff56b1",
+    "title": "Video Editing/Making",
+    "company": "TeamSamir",
+    "location": "Pune(Hybrid)",
+    "description": "Core ECE opportunity in Iot listed on Internshala",
+    "skills_hint": [
+      "iot"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/video-editing-making-internship-in-pune-at-teamsamir1798031625",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:40.897165+00:00"
+  },
+  {
+    "id": "internshala_e1cfd659c685",
+    "title": "Full Stack Development",
+    "company": "Alphanumeric Ideas Private Limited",
+    "location": "Mohali",
+    "description": "Core ECE opportunity in Iot listed on Internshala",
+    "skills_hint": [
+      "iot"
+    ],
+    "deadline": "Active / Apply on Internshala",
+    "url": "https://internshala.com/internship/detail/full-stack-development-internship-in-mohali-at-alphanumeric-ideas-private-limited1797855796",
+    "source": "Internshala ECE",
+    "fetched_at": "2026-12-24T20:10:40.897289+00:00"
+  },
+  {
+    "id": "internshala_8c3e30e71edf",
+    "title": "Business Development (Sales)",
+    "company": "Beyondmatrix Capital Private Limited",
     "location": "Mumbai",
     "description": "Core ECE opportunity in Iot listed on Internshala",
     "skills_hint": [
       "iot"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/content-creator-internship-in-mumbai-at-triskn1797915243",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-beyondmatrix-capital-private-limited1797942958",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.908175+00:00"
+    "fetched_at": "2026-12-24T20:10:40.897412+00:00"
   },
   {
-    "id": "internshala_44698e6f5c1c",
-    "title": "Company Secretary  CS(Legal & Compliance)",
-    "company": "RAJENDRA TRIPATHI",
-    "location": "Delhi",
+    "id": "internshala_ac98bd05c1e0",
+    "title": "Executive Assistant (Founders Office)",
+    "company": "StoryMirror Infotech Private Limited",
+    "location": "Mumbai",
     "description": "Core ECE opportunity in Iot listed on Internshala",
     "skills_hint": [
       "iot"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/company-secretary-cs-internship-in-delhi-at-rajendra-tripathi1797512672",
+    "url": "https://internshala.com/internship/detail/executive-assistant-founders-office-internship-in-mumbai-at-storymirror-infotech-private-limited1798017295",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.908351+00:00"
-  },
-  {
-    "id": "internshala_916b743ed175",
-    "title": "CA Articleship",
-    "company": "VSV & Co",
-    "location": "Mumbai(Hybrid)",
-    "description": "Core ECE opportunity in Iot listed on Internshala",
-    "skills_hint": [
-      "iot"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/ca-articleship-internship-in-mumbai-at-vsv-co1797852851",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.908525+00:00"
-  },
-  {
-    "id": "internshala_a6317fc19a41",
-    "title": "Business Development (Sales)",
-    "company": "Sasta Europe ( DMC Of Europe )",
-    "location": "Kochi(Hybrid)",
-    "description": "Core ECE opportunity in Iot listed on Internshala",
-    "skills_hint": [
-      "iot"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-kochi-at-sasta-europe--dmc-of-europe-1797852063",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.908703+00:00"
+    "fetched_at": "2026-12-24T20:10:40.897532+00:00"
   },
   {
     "id": "internshala_146a85eccfc6",
@@ -627,49 +911,35 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-mumbai-at-sasta-europe--dmc-of-europe-1797852295",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.908878+00:00"
+    "fetched_at": "2026-12-24T20:10:40.897649+00:00"
   },
   {
-    "id": "internshala_4510630aad13",
-    "title": "Videography",
-    "company": "TRISKN",
-    "location": "Mumbai",
+    "id": "internshala_098c6f6ae5cc",
+    "title": "Business Development (Sales)",
+    "company": "Sasta Europe ( DMC Of Europe )",
+    "location": "Hyderabad(Hybrid)",
     "description": "Core ECE opportunity in Iot listed on Internshala",
     "skills_hint": [
       "iot"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/videography-internship-in-mumbai-at-triskn1797857849",
+    "url": "https://internshala.com/internship/detail/business-development-sales-internship-in-hyderabad-at-sasta-europe--dmc-of-europe-1797853835",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.909068+00:00"
+    "fetched_at": "2026-12-24T20:10:40.897769+00:00"
   },
   {
-    "id": "internshala_13f038ef9e68",
-    "title": "Human Resources (HR)",
-    "company": "Team Computers Private Limited",
-    "location": "Delhi",
+    "id": "internshala_5aebccfafbd9",
+    "title": "Trainee Mechanical Designer",
+    "company": "Worley",
+    "location": "Navi Mumbai, Mumbai",
     "description": "Core ECE opportunity in Iot listed on Internshala",
     "skills_hint": [
       "iot"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/human-resources-hr-internship-in-delhi-at-team-computers-private-limited1798025589",
+    "url": "https://internshala.com/internship/detail/trainee-mechanical-designer-internship-in-multiple-locations-at-worley1798102759",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.909249+00:00"
-  },
-  {
-    "id": "internshala_babbd646502d",
-    "title": "Customer Service/Customer Support",
-    "company": "Blue Tokai Coffee Roasters",
-    "location": "Mumbai",
-    "description": "Core ECE opportunity in Iot listed on Internshala",
-    "skills_hint": [
-      "iot"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/customer-service-customer-support-internship-in-mumbai-at-blue-tokai-coffee-roasters1797838926",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.909413+00:00"
+    "fetched_at": "2026-12-24T20:10:40.897893+00:00"
   },
   {
     "id": "internshala_1e294152fd39",
@@ -683,7 +953,7 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/procurement-internship-in-navi-mumbai-at-rpg-life-sciences1797838838",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.909575+00:00"
+    "fetched_at": "2026-12-24T20:10:40.898001+00:00"
   },
   {
     "id": "internshala_91c0d4c16832",
@@ -697,7 +967,7 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/company-secretary-cs-internship-in-mumbai-at-rhenus-logistis-india-private-limited1797836720",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.909736+00:00"
+    "fetched_at": "2026-12-24T20:10:40.898113+00:00"
   },
   {
     "id": "internshala_b4c9e422aaa5",
@@ -711,21 +981,21 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/law-legal-internship-in-delhi-at-horiba-india1798024990",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:06:59.909893+00:00"
+    "fetched_at": "2026-12-24T20:10:40.898222+00:00"
   },
   {
-    "id": "internshala_dbf0a341998a",
-    "title": "Robotics",
-    "company": "Countai Private Limited",
-    "location": "Coimbatore",
-    "description": "Core ECE opportunity in Robotics listed on Internshala",
+    "id": "internshala_839ad76b164d",
+    "title": "Market Development",
+    "company": "Reliance Consumer Products  Limited (Mumbai, India)",
+    "location": "Delhi, Surat, Mumbai, Keralapuram, Bangalore, Gujrat (Pakistan), Maharashtra, Tamil Nadu, Madhya Pradesh",
+    "description": "Core ECE opportunity in Iot listed on Internshala",
     "skills_hint": [
-      "robotics"
+      "iot"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/robotics-internship-in-coimbatore-at-countai-private-limited1796012680",
+    "url": "https://internshala.com/internship/detail/market-development-internship-in-multiple-locations-at-reliance-consumer-products-limited1797928453",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.729376+00:00"
+    "fetched_at": "2026-12-24T20:10:40.898333+00:00"
   },
   {
     "id": "internshala_9e6e74afdd0c",
@@ -739,119 +1009,63 @@
     "deadline": "Active / Apply on Internshala",
     "url": "https://internshala.com/internship/detail/robotics-internship-in-multiple-locations-at-megaminds-it-services1797852375",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.729607+00:00"
+    "fetched_at": "2026-12-24T20:10:41.479240+00:00"
   },
   {
-    "id": "internshala_93d92d34210f",
-    "title": "Mechanical Engineering",
-    "company": "Gray Sim Learning Foundation",
-    "location": "Chennai",
-    "description": "Core ECE opportunity in Robotics listed on Internshala",
-    "skills_hint": [
-      "robotics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/mechanical-engineering-internship-in-chennai-at-gray-sim-learning-foundation1796110724",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.729829+00:00"
-  },
-  {
-    "id": "internshala_d80469c73cd4",
-    "title": "Green Building Consultant (Intern)",
-    "company": "BEE Incorporations",
+    "id": "internshala_340fc8cc7e83",
+    "title": "Robotics",
+    "company": "Agrograde Robotics",
     "location": "Pune",
     "description": "Core ECE opportunity in Robotics listed on Internshala",
     "skills_hint": [
       "robotics"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/green-building-consultant-intern-internship-in-pune-at-bee-incorporations1795756940",
+    "url": "https://internshala.com/internship/detail/robotics-internship-in-pune-at-agrograde-robotics1797933075",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.729985+00:00"
+    "fetched_at": "2026-12-24T20:10:41.479396+00:00"
   },
   {
-    "id": "internshala_5c791f91b260",
-    "title": "Manufacturing Engineering",
-    "company": "SS PLACEMENT AND ALLIED ENTERPRISES",
-    "location": "Pune",
+    "id": "internshala_dbf0a341998a",
+    "title": "Robotics",
+    "company": "Countai Private Limited",
+    "location": "Coimbatore",
     "description": "Core ECE opportunity in Robotics listed on Internshala",
     "skills_hint": [
       "robotics"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/manufacturing-engineering-internship-in-pune-at-ss-placement-and-allied-enterprises1795769176",
+    "url": "https://internshala.com/internship/detail/robotics-internship-in-coimbatore-at-countai-private-limited1796012680",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.730172+00:00"
+    "fetched_at": "2026-12-24T20:10:41.479539+00:00"
   },
   {
-    "id": "internshala_83832e739ed7",
-    "title": "Automation Testing",
-    "company": "Apidor Abrasive Products Private Limited",
-    "location": "Work from home",
+    "id": "internshala_efcbcf26702c",
+    "title": "UAV Hardware & Field Operations",
+    "company": "Vymanika Aerospace",
+    "location": "Surat",
     "description": "Core ECE opportunity in Robotics listed on Internshala",
     "skills_hint": [
       "robotics"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/work-from-home-part-time-automation-testing-internship-at-apidor-abrasive-products-private-limited1796037015",
+    "url": "https://internshala.com/internship/detail/uav-hardware-field-operations-internship-in-surat-at-vymanika-aerospace1798118423",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.730335+00:00"
+    "fetched_at": "2026-12-24T20:10:41.479661+00:00"
   },
   {
-    "id": "internshala_1f8508ec718f",
-    "title": "CAD Design",
-    "company": "Embedsense Solutions",
-    "location": "Bangalore",
+    "id": "internshala_4da51aba1f18",
+    "title": "Makers Lab",
+    "company": "Masters' Union",
+    "location": "Delhi, Gurgaon, Noida",
     "description": "Core ECE opportunity in Robotics listed on Internshala",
     "skills_hint": [
       "robotics"
     ],
     "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/cad-design-internship-in-bangalore-at-embedsense-solutions1796024336",
+    "url": "https://internshala.com/internship/detail/makers-lab-internship-in-multiple-locations-at-masters-union1796193567",
     "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.730496+00:00"
-  },
-  {
-    "id": "internshala_b662216c71c6",
-    "title": "Architecture",
-    "company": "Studio AsA",
-    "location": "Pune",
-    "description": "Core ECE opportunity in Robotics listed on Internshala",
-    "skills_hint": [
-      "robotics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/architecture-internship-in-pune-at-studio-asa1796389670",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.730661+00:00"
-  },
-  {
-    "id": "internshala_1fc63f5f17e9",
-    "title": "Mechanical Engineering",
-    "company": "Resonating Mindz Pvt Ltd",
-    "location": "Pune",
-    "description": "Core ECE opportunity in Robotics listed on Internshala",
-    "skills_hint": [
-      "robotics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/mechanical-engineering-internship-in-pune-at-resonating-mindz-pvt-ltd1796370444",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.730874+00:00"
-  },
-  {
-    "id": "internshala_fbe473b1236f",
-    "title": "Automobile Engineering",
-    "company": "CapGrid Solutions",
-    "location": "Gurgaon",
-    "description": "Core ECE opportunity in Robotics listed on Internshala",
-    "skills_hint": [
-      "robotics"
-    ],
-    "deadline": "Active / Apply on Internshala",
-    "url": "https://internshala.com/internship/detail/automobile-engineering-internship-in-gurgaon-at-capgrid-solutions1796732698",
-    "source": "Internshala ECE",
-    "fetched_at": "2026-12-23T20:07:00.731031+00:00"
+    "fetched_at": "2026-12-24T20:10:41.479819+00:00"
   },
   {
     "id": "unstop_1869819",
@@ -862,10 +1076,10 @@
     "skills_hint": [
       "hardware"
     ],
-    "deadline": "2027-01-03 (10 days left)",
+    "deadline": "2027-01-03 (9 days left)",
     "url": "https://unstop.com/internships/hardware-internship-thales-group-1869819",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:05.714081+00:00"
+    "fetched_at": "2026-12-24T20:10:44.444246+00:00"
   },
   {
     "id": "unstop_1877448",
@@ -876,10 +1090,10 @@
     "skills_hint": [
       "robotics"
     ],
-    "deadline": "2027-01-04 (10 days left)",
+    "deadline": "2027-01-04 (9 days left)",
     "url": "https://unstop.com/internships/fabrication-engineering-internship-dtown-robotics-1877448",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:08.263203+00:00"
+    "fetched_at": "2026-12-24T20:10:46.030595+00:00"
   },
   {
     "id": "unstop_1870820",
@@ -890,10 +1104,10 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2026-12-31 (6 days left)",
+    "deadline": "2026-12-31 (5 days left)",
     "url": "https://unstop.com/internships/android-developer-btow-pvt-ltd-1870820",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138439+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807328+00:00"
   },
   {
     "id": "unstop_1870603",
@@ -904,10 +1118,10 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2026-12-31 (6 days left)",
+    "deadline": "2026-12-31 (5 days left)",
     "url": "https://unstop.com/internships/developer-internship-ideas-cloud-llp-1870603",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138459+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807348+00:00"
   },
   {
     "id": "unstop_1867888",
@@ -918,10 +1132,10 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2026-12-30 (6 days left)",
+    "deadline": "2026-12-30 (5 days left)",
     "url": "https://unstop.com/internships/rpa-developer-intern-automation-360-1867888",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138466+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807356+00:00"
   },
   {
     "id": "unstop_1869000",
@@ -932,10 +1146,10 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2026-12-31 (6 days left)",
+    "deadline": "2026-12-31 (5 days left)",
     "url": "https://unstop.com/internships/software-developer-internship-pulse-grid-1869000",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138470+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807366+00:00"
   },
   {
     "id": "unstop_1871975",
@@ -946,24 +1160,24 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2027-01-01 (7 days left)",
+    "deadline": "2027-01-01 (6 days left)",
     "url": "https://unstop.com/internships/software-developer-internship-boatigo-1871975",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138474+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807371+00:00"
   },
   {
     "id": "unstop_1873034",
     "title": "Python Developer Internship",
-    "company": "Zenotalent",
+    "company": "ZenoTalent",
     "location": "India (City)",
-    "description": "Internship at Zenotalent",
+    "description": "Internship at ZenoTalent",
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2027-01-01 (7 days left)",
+    "deadline": "2027-01-01 (6 days left)",
     "url": "https://unstop.com/internships/python-developer-internship-zenotalent-1873034",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138477+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807376+00:00"
   },
   {
     "id": "unstop_1874326",
@@ -974,24 +1188,10 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2027-01-02 (8 days left)",
+    "deadline": "2027-01-02 (7 days left)",
     "url": "https://unstop.com/internships/ai-developer-internship-singularis-software-technologies-1874326",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138481+00:00"
-  },
-  {
-    "id": "unstop_1875902",
-    "title": "App Developer Internship",
-    "company": "Zyoris Technologies",
-    "location": "India (City)",
-    "description": "Internship at Zyoris Technologies",
-    "skills_hint": [
-      "developer"
-    ],
-    "deadline": "2027-01-03 (9 days left)",
-    "url": "https://unstop.com/internships/app-developer-internship-zyoris-technologies-1875902",
-    "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138484+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807380+00:00"
   },
   {
     "id": "unstop_1854015",
@@ -1002,10 +1202,10 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2027-01-09 (16 days left)",
+    "deadline": "2027-01-09 (15 days left)",
     "url": "https://unstop.com/internships/java-developer-internship-codeatrix-1854015",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138487+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807386+00:00"
   },
   {
     "id": "unstop_1856929",
@@ -1016,24 +1216,52 @@
     "skills_hint": [
       "developer"
     ],
-    "deadline": "2027-01-11 (18 days left)",
+    "deadline": "2027-01-11 (17 days left)",
     "url": "https://unstop.com/internships/ai-developer-internship-codeatrix-1856929",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.138491+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807390+00:00"
   },
   {
-    "id": "unstop_1856548",
-    "title": "AI Engineer Internship ",
-    "company": "TalentCV",
+    "id": "unstop_1875902",
+    "title": "App Developer Internship",
+    "company": "Zyoris Technologies",
     "location": "India (City)",
-    "description": "Internship at TalentCV",
+    "description": "Internship at Zyoris Technologies",
     "skills_hint": [
-      "engineer"
+      "developer"
     ],
-    "deadline": "2026-12-25 (22 hours left)",
-    "url": "https://unstop.com/internships/ai-engineer-internship-talentcv-1856548",
+    "deadline": "2027-01-03 (8 days left)",
+    "url": "https://unstop.com/internships/app-developer-internship-zyoris-technologies-1875902",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910498+00:00"
+    "fetched_at": "2026-12-24T20:10:46.807396+00:00"
+  },
+  {
+    "id": "unstop_1886270",
+    "title": "Frontend Developer Internship",
+    "company": "Fasal Vimaan",
+    "location": "India (City)",
+    "description": "Internship at Fasal Vimaan",
+    "skills_hint": [
+      "developer"
+    ],
+    "deadline": "2027-01-04 (10 days left)",
+    "url": "https://unstop.com/internships/frontend-developer-internship-fasal-vimaan-1886270",
+    "source": "Unstop Internships",
+    "fetched_at": "2026-12-24T20:10:46.807400+00:00"
+  },
+  {
+    "id": "unstop_1869794",
+    "title": "Full Stack Developer Internship",
+    "company": "Open MNC LLP",
+    "location": "India (City)",
+    "description": "Internship at Open MNC LLP",
+    "skills_hint": [
+      "developer"
+    ],
+    "deadline": "2026-12-31 (6 days left)",
+    "url": "https://unstop.com/internships/full-stack-developer-internship-open-mnc-llp-1869794",
+    "source": "Unstop Internships",
+    "fetched_at": "2026-12-24T20:10:46.807405+00:00"
   },
   {
     "id": "unstop_1872001",
@@ -1044,10 +1272,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2027-01-01 (7 days left)",
+    "deadline": "2027-01-01 (6 days left)",
     "url": "https://unstop.com/internships/ai-engineer-internship-solvusai-technologies-1872001",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910516+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423461+00:00"
   },
   {
     "id": "unstop_1877960",
@@ -1058,38 +1286,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2027-01-04 (10 days left)",
+    "deadline": "2027-01-04 (9 days left)",
     "url": "https://unstop.com/internships/ai-engineer-internship-havetai-1877960",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910521+00:00"
-  },
-  {
-    "id": "unstop_1862533",
-    "title": "IT Support Engineer Internship",
-    "company": "Care Infotech",
-    "location": "India (City)",
-    "description": "Internship at Care Infotech",
-    "skills_hint": [
-      "engineer"
-    ],
-    "deadline": "2026-12-28 (3 days left)",
-    "url": "https://unstop.com/internships/it-support-engineer-internship-care-infotech-1862533",
-    "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910524+00:00"
-  },
-  {
-    "id": "unstop_1843162",
-    "title": "Data Engineer Internship",
-    "company": "FlatUIUX",
-    "location": "India (City)",
-    "description": "Internship at FlatUIUX",
-    "skills_hint": [
-      "engineer"
-    ],
-    "deadline": "2027-01-02 (9 days left)",
-    "url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
-    "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910528+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423481+00:00"
   },
   {
     "id": "unstop_1868608",
@@ -1100,10 +1300,24 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2026-12-30 (5 days left)",
+    "deadline": "2026-12-30 (4 days left)",
     "url": "https://unstop.com/internships/ai-engineer-internship-prexora-media-1868608",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910531+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423485+00:00"
+  },
+  {
+    "id": "unstop_1862533",
+    "title": "IT Support Engineer Internship",
+    "company": "Care Infotech",
+    "location": "India (City)",
+    "description": "Internship at Care Infotech",
+    "skills_hint": [
+      "engineer"
+    ],
+    "deadline": "2026-12-28 (2 days left)",
+    "url": "https://unstop.com/internships/it-support-engineer-internship-care-infotech-1862533",
+    "source": "Unstop Internships",
+    "fetched_at": "2026-12-24T20:10:47.423489+00:00"
   },
   {
     "id": "unstop_1874045",
@@ -1114,10 +1328,24 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2027-01-02 (8 days left)",
+    "deadline": "2027-01-02 (7 days left)",
     "url": "https://unstop.com/internships/software-engineer-internship-pandasdroid-1874045",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910536+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423494+00:00"
+  },
+  {
+    "id": "unstop_1843162",
+    "title": "Data Engineer Internship",
+    "company": "FlatUIUX",
+    "location": "India (City)",
+    "description": "Internship at FlatUIUX",
+    "skills_hint": [
+      "engineer"
+    ],
+    "deadline": "2027-01-02 (8 days left)",
+    "url": "https://unstop.com/internships/data-engineer-internship-flatuiux-1843162",
+    "source": "Unstop Internships",
+    "fetched_at": "2026-12-24T20:10:47.423497+00:00"
   },
   {
     "id": "unstop_1860675",
@@ -1128,10 +1356,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2026-12-27 (2 days left)",
+    "deadline": "2026-12-27 (1 days left)",
     "url": "https://unstop.com/internships/ai-agent-engineer-internship-goaified-1860675",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910539+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423500+00:00"
   },
   {
     "id": "unstop_1870932",
@@ -1142,10 +1370,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2026-12-31 (6 days left)",
+    "deadline": "2026-12-31 (5 days left)",
     "url": "https://unstop.com/internships/machine-learning-engineer-internship-fortune-analytics-1870932",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910542+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423502+00:00"
   },
   {
     "id": "unstop_1880408",
@@ -1156,10 +1384,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2026-12-31 (7 days left)",
+    "deadline": "2026-12-31 (6 days left)",
     "url": "https://unstop.com/internships/agentic-ai-rd-engineer-devtechaiorg-1880408",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910546+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423506+00:00"
   },
   {
     "id": "unstop_1885156",
@@ -1170,10 +1398,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2027-01-06 (12 days left)",
+    "deadline": "2027-01-06 (11 days left)",
     "url": "https://unstop.com/internships/forward-deployed-ai-engineer-intern-ai-agents-full-stack-automation-tecavy-1885156",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910549+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423508+00:00"
   },
   {
     "id": "unstop_1883451",
@@ -1184,10 +1412,10 @@
     "skills_hint": [
       "engineer"
     ],
-    "deadline": "2027-01-06 (12 days left)",
+    "deadline": "2027-01-06 (11 days left)",
     "url": "https://unstop.com/internships/institutional-research-internship-kanekar-consulting-engineers-pvt-ltd-1883451",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:09.910552+00:00"
+    "fetched_at": "2026-12-24T20:10:47.423511+00:00"
   },
   {
     "id": "unstop_1876781",
@@ -1198,10 +1426,10 @@
     "skills_hint": [
       "python"
     ],
-    "deadline": "2027-01-18 (24 days left)",
+    "deadline": "2027-01-18 (23 days left)",
     "url": "https://unstop.com/internships/python-development-intern-intelleqacademy-1876781",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:12.300844+00:00"
+    "fetched_at": "2026-12-24T20:10:49.243880+00:00"
   },
   {
     "id": "unstop_1853968",
@@ -1212,10 +1440,10 @@
     "skills_hint": [
       "frontend"
     ],
-    "deadline": "2027-01-10 (17 days left)",
+    "deadline": "2027-01-10 (16 days left)",
     "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1853968",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:13.299598+00:00"
+    "fetched_at": "2026-12-24T20:10:50.140231+00:00"
   },
   {
     "id": "unstop_1872635",
@@ -1226,10 +1454,10 @@
     "skills_hint": [
       "web"
     ],
-    "deadline": "2027-01-01 (7 days left)",
+    "deadline": "2027-01-01 (6 days left)",
     "url": "https://unstop.com/internships/web-development-intern-sahyovira-foundation-1872635",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:14.041650+00:00"
+    "fetched_at": "2026-12-24T20:10:51.332656+00:00"
   },
   {
     "id": "unstop_1884673",
@@ -1240,10 +1468,10 @@
     "skills_hint": [
       "web"
     ],
-    "deadline": "2027-01-06 (12 days left)",
+    "deadline": "2027-01-06 (11 days left)",
     "url": "https://unstop.com/internships/web-development-internship-logicveda-technologies-1884673",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:14.041669+00:00"
+    "fetched_at": "2026-12-24T20:10:51.332676+00:00"
   },
   {
     "id": "unstop_1853970",
@@ -1254,10 +1482,10 @@
     "skills_hint": [
       "web"
     ],
-    "deadline": "2027-01-10 (17 days left)",
+    "deadline": "2027-01-10 (16 days left)",
     "url": "https://unstop.com/internships/web-development-internship-codeatrix-1853970",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:14.041675+00:00"
+    "fetched_at": "2026-12-24T20:10:51.332682+00:00"
   },
   {
     "id": "unstop_1862071",
@@ -1268,10 +1496,10 @@
     "skills_hint": [
       "web"
     ],
-    "deadline": "2027-01-12 (19 days left)",
+    "deadline": "2027-01-12 (18 days left)",
     "url": "https://unstop.com/internships/web-development-internship-confluent-solutions-1862071",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:14.041679+00:00"
+    "fetched_at": "2026-12-24T20:10:51.332685+00:00"
   },
   {
     "id": "unstop_1876811",
@@ -1282,10 +1510,10 @@
     "skills_hint": [
       "web"
     ],
-    "deadline": "2027-01-18 (24 days left)",
+    "deadline": "2027-01-18 (23 days left)",
     "url": "https://unstop.com/internships/web-development-internship-intelleqacademy-1876811",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:14.041683+00:00"
+    "fetched_at": "2026-12-24T20:10:51.332688+00:00"
   },
   {
     "id": "unstop_1865327",
@@ -1296,621 +1524,555 @@
     "skills_hint": [
       "web"
     ],
-    "deadline": "2026-12-29 (4 days left)",
+    "deadline": "2026-12-29 (3 days left)",
     "url": "https://unstop.com/internships/geospatial-web-mapping-internssship-heuro-platform-pvt-ltd-1865327",
     "source": "Unstop Internships",
-    "fetched_at": "2026-12-23T20:07:14.041686+00:00"
+    "fetched_at": "2026-12-24T20:10:51.332691+00:00"
   },
   {
-    "id": "remoteok_1139387",
-    "title": "Senior UX Researcher",
-    "company": "Blink UX",
-    "location": "All Locations",
-    "description": "design, amazon, embedded, consulting, customer support, microsoft, exec, senior, recruiter, digital nomad",
-    "skills_hint": [
-      "design",
-      "amazon",
-      "embedded",
-      "consulting",
-      "customer support",
-      "microsoft",
-      "exec",
-      "senior",
-      "recruiter",
-      "digital nomad"
-    ],
-    "deadline": "Active",
-    "url": "https://remoteOK.com/remote-jobs/remote-senior-ux-researcher-blink-ux-1139387",
-    "source": "RemoteOK",
-    "fetched_at": "2026-12-23T20:07:14.828789+00:00"
-  },
-  {
-    "id": "remoteok_1139386",
-    "title": "Salesforce Administrator",
-    "company": "Absorb",
-    "location": "Calgary",
-    "description": "salesforce, design, embedded, infosec, technical, customer support, dev, testing, marketing, exec, admin, senior, ops, legal, medical, recruiter, digital nomad",
-    "skills_hint": [
-      "salesforce",
-      "design",
-      "embedded",
-      "infosec",
-      "technical",
-      "customer support",
-      "dev",
-      "testing",
-      "marketing",
-      "exec",
-      "admin",
-      "senior",
-      "ops",
-      "legal",
-      "medical",
-      "recruiter",
-      "digital nomad"
-    ],
-    "deadline": "Active",
-    "url": "https://remoteOK.com/remote-jobs/remote-salesforce-administrator-absorb-1139386",
-    "source": "RemoteOK",
-    "fetched_at": "2026-12-23T20:07:14.828812+00:00"
-  },
-  {
-    "id": "jobicy_170884",
-    "title": "Staff Software Engineer, Builder Platform",
-    "company": "Temporal Technologies",
+    "id": "jobicy_171227",
+    "title": "Staff Software Engineer (Developer Experience)",
+    "company": "Amplitude",
     "location": "Canada,  USA",
-    "description": "Role Summary Join our Builder Platform Team as a Staff Software Engineer. Our mission is to empower a company of builders by delivering a frictionless, standardized, and governed platform for agents, workflows, and core engineering tools. We operate Temporal as customer zero: we partner directly with teams across the company to run their real work&hellip;",
+    "description": "Amplitude is the leading AI analytics platform, helping over 5,200 customers—including Atlassian, Burger King, NBCUniversal, and Square—build better products and digital experiences. With powerful AI Agents embedded across our platform, teams can analyze, test, and optimize user experiences faster than ever. Ranked #1 across multiple categories in G2’s Winter 2026 Report, Amplitude is the best-in-class&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170884-staff-software-engineer-builder-platform",
+    "url": "https://jobicy.com/jobs/171227-staff-software-engineer-developer-experience-2",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161083+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965634+00:00"
   },
   {
-    "id": "jobicy_170880",
-    "title": "Senior Staff Software Engineer, Builder Platform",
-    "company": "Temporal Technologies",
-    "location": "Canada,  USA",
-    "description": "Role Summary Join our Builder Platform Team as a Senior Staff Software Engineer. Our mission is to empower a company of builders by delivering a frictionless, standardized, and governed platform for agents, workflows, and core engineering tools. We operate Temporal as customer zero: we partner directly with teams across the company to run their real&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170880-senior-staff-software-engineer-builder-platform",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161119+00:00"
-  },
-  {
-    "id": "jobicy_170821",
-    "title": "Senior Full Stack Engineer, Lending",
-    "company": "Clasp",
+    "id": "jobicy_171222",
+    "title": "Software Engineer",
+    "company": "Modern Treasury",
     "location": "USA",
-    "description": "Senior Fullstack Engineer, Lending (Clasp Finance) Remote (ET &amp; CT time zones only – some travel required) About Us Clasp is a venture-backed, mission-driven startup transforming access to education and career pathways. We are revolutionizing the way employers attract and retain critical talent and the way colleges and universities support their students through education financing&hellip;",
+    "description": "OVERVIEW This position can be based out of San Francisco, New York, or remote (we accept candidates from the following states: AZ, CA, CO, CT, FL, GA, HI, IL, MA, MI, MN, MT, NC, NJ, NV, NY, OH, OK, OR, PA, TN, TX, UT, WA, WI). We're looking for Full-Stack Software Engineers who want to&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170821-senior-full-stack-engineer-lending",
+    "url": "https://jobicy.com/jobs/171222-software-engineer-20",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161127+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965655+00:00"
   },
   {
-    "id": "jobicy_170820",
-    "title": "Software Engineer (Engineer III to Principal) - Formal Methods",
-    "company": "CertiK",
+    "id": "jobicy_171214",
+    "title": "Engineering Manager (Frontend)",
+    "company": "ClickUp",
     "location": "USA",
-    "description": "Why us? Blockchain technology is enabling a rapidly-growing era of innovation for the digital world. It is crucial that blockchain code such as protocols and smart contracts are provably secure and correct. Once deployed, they are public and cannot be changed. Vulnerabilities and bugs in such programs regularly put millions of dollars at stake. This&hellip;",
+    "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170820-software-engineer-engineer-iii-to-principal-formal-methods-2",
+    "url": "https://jobicy.com/jobs/171214-engineering-manager-frontend-2",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161134+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965662+00:00"
   },
   {
-    "id": "jobicy_170804",
-    "title": "Lead Software Engineer (YDB Team)",
-    "company": "Nebius",
-    "location": "Europe",
-    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170804-lead-software-engineer-ydb-team",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161140+00:00"
-  },
-  {
-    "id": "jobicy_170799",
-    "title": "Senior Engineer (Product)",
-    "company": "Later",
-    "location": "Canada,  USA",
-    "description": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible investments. Built on a native, AI-powered platform and more than a decade of proprietary data—including&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170799-senior-engineer-product",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161150+00:00"
-  },
-  {
-    "id": "jobicy_170795",
-    "title": "Senior Engineer (Platform)",
-    "company": "Later",
-    "location": "Canada,  USA",
-    "description": "Later is the world’s most intelligent influencer marketing company, built to give brands the confidence to create unforgettable campaigns. By combining real creator relationships, trusted intelligence, and expert guidance, Later removes fear and guesswork from one of marketing’s most visible investments. Built on a native, AI-powered platform and more than a decade of proprietary data—including&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170795-senior-engineer-platform",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161156+00:00"
-  },
-  {
-    "id": "jobicy_170788",
-    "title": "Integrations Developer",
-    "company": "StackAdapt",
-    "location": "Canada,  USA",
-    "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170788-integrations-developer",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161162+00:00"
-  },
-  {
-    "id": "jobicy_170786",
-    "title": "Application Integration Developer",
-    "company": "Nebius",
-    "location": "Europe",
-    "description": "About Nebius: Nebius is leading a new era in cloud infrastructure for the global AI economy. We are building a full-stack AI cloud platform that supports developers and enterprises from data and model training through to production deployment, without the cost and complexity of building large in-house AI/ML infrastructure. Built by engineers, for engineers. From&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170786-application-integration-developer-3",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161167+00:00"
-  },
-  {
-    "id": "jobicy_170781",
-    "title": "Engineering Manager I, Creatives AI",
-    "company": "StackAdapt",
-    "location": "Canada,  USA",
-    "description": "StackAdapt is the leading technology company that empowers marketers to reach, engage, and convert audiences with precision. With 465 billion automated optimizations per second, the AI-powered StackAdapt Marketing Platform seamlessly connects brand and performance marketing to drive measurable results across the entire customer journey. The most forward-thinking marketers choose StackAdapt to orchestrate high-impact campaigns across&hellip;",
-    "skills_hint": [],
-    "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170781-engineering-manager-i-creatives-ai",
-    "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161173+00:00"
-  },
-  {
-    "id": "jobicy_170731",
-    "title": "Salesforce Technical Lead Engineer",
-    "company": "Tekion",
+    "id": "jobicy_171208",
+    "title": "Staff Backend Engineer, Hierarchy",
+    "company": "ClickUp",
     "location": "USA",
-    "description": "About Tekion: Positively disrupting an industry that has not seen any innovation in over 50 years, Tekion has challenged the paradigm with the first and fastest cloud-native automotive platform that includes the revolutionary Automotive Retail Cloud (ARC) for retailers, Automotive Enterprise Cloud (AEC) for manufacturers and other large automotive enterprises and Automotive Partner Cloud (APC)&hellip;",
+    "description": "At ClickUp, we're building the future of work: the first truly converged AI workspace unifying tasks, docs, chat, calendar, and enterprise search, all supercharged by context-driven AI. We are an AI-native company. Every team member is expected to leverage AI daily, and we evaluate AI fluency as part of our hiring process. Join us and&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170731-salesforce-technical-lead-engineer",
+    "url": "https://jobicy.com/jobs/171208-staff-backend-engineer-hierarchy-2",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161178+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965668+00:00"
   },
   {
-    "id": "jobicy_170728",
-    "title": "Senior Software Engineer II, Mobile - On App Ads (AI Native)",
+    "id": "jobicy_171167",
+    "title": "Staff Software Engineer - Data Platform & Entity Resolution",
+    "company": "6sense",
+    "location": "USA",
+    "description": "Our Mission: 6sense's mission is to multiply what matters: growth, retention, and efficiency. We envision a future where companies, teams and people reach their full potential. Our People: People are the heart and soul of 6sense. We serve with passion and purpose. We live by our Being 6sense values of Win as One Team, Stay&hellip;",
+    "skills_hint": [],
+    "deadline": "Rolling / Active",
+    "url": "https://jobicy.com/jobs/171167-staff-software-engineer-data-platform-entity-resolution",
+    "source": "Jobicy Remote",
+    "fetched_at": "2026-12-24T20:10:51.965677+00:00"
+  },
+  {
+    "id": "jobicy_171164",
+    "title": "Senior Software Engineer | Framework",
+    "company": "ExtraHop",
+    "location": "USA",
+    "description": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visibility into the cyber threats, vulnerabilities, and network performance issues that&hellip;",
+    "skills_hint": [],
+    "deadline": "Rolling / Active",
+    "url": "https://jobicy.com/jobs/171164-senior-software-engineer-framework",
+    "source": "Jobicy Remote",
+    "fetched_at": "2026-12-24T20:10:51.965686+00:00"
+  },
+  {
+    "id": "jobicy_171154",
+    "title": "Principal Engineer, Enterprise Scalability",
+    "company": "Klaviyo",
+    "location": "USA",
+    "description": "At Klaviyo, we value the unique backgrounds, experiences and perspectives each Klaviyo (we call ourselves Klaviyos) brings to our workplace each and every day. We believe everyone deserves a fair shot at success and appreciate the experiences each person brings beyond the traditional job requirements. If you’re a close but not exact match with the&hellip;",
+    "skills_hint": [],
+    "deadline": "Rolling / Active",
+    "url": "https://jobicy.com/jobs/171154-principal-engineer-enterprise-scalability",
+    "source": "Jobicy Remote",
+    "fetched_at": "2026-12-24T20:10:51.965692+00:00"
+  },
+  {
+    "id": "jobicy_171144",
+    "title": "Principal Agentic Engineer, AI Ecosystem",
     "company": "Life360",
-    "location": "Canada,  USA",
+    "location": "USA",
     "description": "About Life360 Life360’s mission is to keep people close to the ones they love. Our category-leading mobile app, Tile tracking devices, and Pet GPS tracker empower members to protect the people, pets, and things they care about most with a range of services, including location sharing, safe driver reports, and crash detection with emergency dispatch.&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170728-senior-software-engineer-ii-mobile-on-app-ads-ai-native",
+    "url": "https://jobicy.com/jobs/171144-principal-agentic-engineer-ai-ecosystem-2",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161184+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965698+00:00"
   },
   {
-    "id": "jobicy_170712",
-    "title": "Database Developer, PL/SQL",
-    "company": "Banyan Software",
-    "location": "Canada",
-    "description": "Banyan Software is the best permanent home for software businesses that serve specialized industries, their employees, and their customers. With a buy-grow-and-hold-for-life approach and a permanent capital base, Banyan acquires and grows companies worldwide, honoring founder legacies and helping portfolio companies modernize through shared AI expertise and operational discipline. Founded in 2016, Banyan operates more&hellip;",
+    "id": "jobicy_171138",
+    "title": "Forward Deployed Engineer, Payments",
+    "company": "Polygon Labs",
+    "location": "USA",
+    "description": "About Polygon Labs Polygon Labs is a global blockchain payments company building and operating infrastructure to move money instantly, reliably, and at internet scale, with the mission to move all money onchain. It is building the Polygon Open Money Stack, an open and integrated stack of services and technologies to instantly and reliably move money&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170712-database-developer-pl-sql",
+    "url": "https://jobicy.com/jobs/171138-forward-deployed-engineer-payments",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161188+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965703+00:00"
   },
   {
-    "id": "jobicy_170652",
-    "title": "Staff Software Engineer, Developer Experience",
-    "company": "Instacart",
-    "location": "Canada",
-    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied&hellip;",
+    "id": "jobicy_171137",
+    "title": "Senior Mechanical Design Engineer – Liquid Cooling Systems",
+    "company": "Armada",
+    "location": "USA",
+    "description": "About Armada Armada is the Sovereign AI Infrastructure company. AI is the fastest-moving technology in human history, yet it still runs on a centralized infrastructure model built for a different era: a few massive campuses that take years to build and are rented from providers, networks and jurisdictions you don't control. The Armada Sovereign AI&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170652-staff-software-engineer-developer-experience",
+    "url": "https://jobicy.com/jobs/171137-senior-mechanical-design-engineer-liquid-cooling-systems",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161193+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965713+00:00"
   },
   {
-    "id": "jobicy_170649",
-    "title": "Staff Software Engineer, Ads Data Platform",
-    "company": "Instacart",
-    "location": "Canada",
-    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied&hellip;",
+    "id": "jobicy_171107",
+    "title": "Director of Engineering (Law Firm Software)",
+    "company": "Litify",
+    "location": "USA",
+    "description": "About UsAt Litify, we're powering a new era for the legal industry. Since its founding in 2016, Litify has helped law firms and corporate legal departments turn operations into impact through its leading AI-native Platform of Action. Over 55K legal professionals and 450+ enterprise clients across plaintiff, insurance defense, immigration, and the Fortune 500 trust&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170649-staff-software-engineer-ads-data-platform",
+    "url": "https://jobicy.com/jobs/171107-director-of-engineering-law-firm-software",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161198+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965718+00:00"
   },
   {
-    "id": "jobicy_170643",
-    "title": "Senior Software Engineer II, Marketing Enablement & Technology",
-    "company": "Instacart",
-    "location": "Canada",
-    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied&hellip;",
+    "id": "jobicy_171105",
+    "title": "Senior Software Engineer - Javascript- AD TECH EXPERIENCE REQUIRED (Remote- US only)",
+    "company": "Freestar",
+    "location": "USA",
+    "description": "About Freestar Freestar is a pioneering company that engineers best-in-class, cutting-edge solutions for website monetization. We achieve this by leveraging our industry-leading technology, vast data resources, and remarkable scale. Our mission is to empower Publishers to maximize their revenue potential seamlessly while freeing themselves from the burden of ad operations. This allows publishers to focus&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170643-senior-software-engineer-ii-marketing-enablement-technology",
+    "url": "https://jobicy.com/jobs/171105-senior-software-engineer-javascript-ad-tech-experience-required-remote-us-only-2",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161204+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965724+00:00"
   },
   {
-    "id": "jobicy_170640",
-    "title": "Senior Software Engineer II - Ads Data Solutions Engineering",
-    "company": "Instacart",
-    "location": "Canada",
-    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied&hellip;",
+    "id": "jobicy_171104",
+    "title": "Associate Technical Architect (AI Agents)",
+    "company": "Litify",
+    "location": "USA",
+    "description": "About UsAt Litify, we're powering a new era for the legal industry. Since its founding in 2016, Litify has helped law firms and corporate legal departments turn operations into impact through its leading AI-native Platform of Action. Over 55K legal professionals and 450+ enterprise clients across plaintiff, insurance defense, immigration, and the Fortune 500 trust&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170640-senior-software-engineer-ii-ads-data-solutions-engineering",
+    "url": "https://jobicy.com/jobs/171104-associate-technical-architect-ai-agents",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161209+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965728+00:00"
   },
   {
-    "id": "jobicy_170637",
-    "title": "Senior Software Engineer, Enterprise AI",
-    "company": "Instacart",
-    "location": "Canada",
-    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied&hellip;",
+    "id": "jobicy_171093",
+    "title": "Staff Software Engineer",
+    "company": "Focus Consulting LLC",
+    "location": "USA",
+    "description": "About Focus Focus is a digital services firm dedicated to delivering on projects with impact in the civic tech space. We partner with states and federal agencies—including the Department of State, IRS, and the Department of Education—transform outdated systems into modern, efficient solutions that deliver better outcomes for citizens. At Focus, we believe in doing&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170637-senior-software-engineer-enterprise-ai-2",
+    "url": "https://jobicy.com/jobs/171093-staff-software-engineer-24",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161214+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965733+00:00"
   },
   {
-    "id": "jobicy_170608",
-    "title": "Senior AI Applications Engineer, Finance",
-    "company": "Instacart",
-    "location": "Canada",
-    "description": "We're transforming the grocery industry At Instacart, we invite the world to share love through food because we believe everyone should have access to the food they love and more time to enjoy it together. Where others see a simple need for grocery delivery, we see exciting complexity and endless opportunity to serve the varied&hellip;",
+    "id": "jobicy_171087",
+    "title": "Senior Software Engineer",
+    "company": "Focus Consulting LLC",
+    "location": "USA",
+    "description": "About Focus Focus is a digital services firm dedicated to delivering on projects with impact in the civic tech space. We partner with states and federal agencies—including the Department of State, IRS, and the Department of Education—transform outdated systems into modern, efficient solutions that deliver better outcomes for citizens. At Focus, we believe in doing&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170608-senior-ai-applications-engineer-finance",
+    "url": "https://jobicy.com/jobs/171087-senior-software-engineer-42",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161219+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965738+00:00"
   },
   {
-    "id": "jobicy_170566",
-    "title": "Staff Software Development Engineer",
-    "company": "GoDaddy",
-    "location": "Canada",
-    "description": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ This is a remote position, so you’ll be working remotely from your home. You may&hellip;",
+    "id": "jobicy_171086",
+    "title": "Principal Software Engineer | MLI",
+    "company": "ExtraHop",
+    "location": "USA",
+    "description": "At ExtraHop, we’re on a mission to protect and empower the connected enterprise. We reveal what is happening in the very infrastructure that sustains businesses, lives, and communities, and ensure the integrity of networks, data, systems, and processes. Organizations rely on ExtraHop to provide visibility into the cyber threats, vulnerabilities, and network performance issues that&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170566-staff-software-development-engineer",
+    "url": "https://jobicy.com/jobs/171086-principal-software-engineer-mli",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161224+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965742+00:00"
   },
   {
-    "id": "jobicy_170556",
-    "title": "Senior Software Engineer, GTM Engineering",
-    "company": "Mattermost",
-    "location": "Canada",
-    "description": "Mattermost is the leading collaborative workflow platform for defense, intelligence, security, and critical infrastructure. Trusted by the U.S. Department of War and Fortune 500s, our platform runs on-premises and in private clouds, delivering secure messaging, file sharing, workflow automation, audio/screenshare, and project management—all with full data and operational control. Mattermost powers high-stakes workflows across mission&hellip;",
+    "id": "jobicy_171054",
+    "title": "Full-Stack Software Engineer, Signals",
+    "company": "Reddit",
+    "location": "USA",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170556-senior-software-engineer-gtm-engineering",
+    "url": "https://jobicy.com/jobs/171054-full-stack-software-engineer-signals",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161229+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965747+00:00"
   },
   {
-    "id": "jobicy_170555",
-    "title": "Software Development Engineer",
-    "company": "GoDaddy",
-    "location": "Canada",
-    "description": "Location Details: At GoDaddy the future of work looks different for each team. Some teams work in the office full-time; others have a hybrid arrangement (they work remotely some days and in the office some days) and some work entirely remotely.​ This is a remote position, so you’ll be working remotely from your home. You may&hellip;",
+    "id": "jobicy_171053",
+    "title": "Front End Software Engineer, Consumer Engineering",
+    "company": "Reddit",
+    "location": "USA",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170555-software-development-engineer-2",
+    "url": "https://jobicy.com/jobs/171053-front-end-software-engineer-consumer-engineering-2",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161233+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965752+00:00"
   },
   {
-    "id": "jobicy_170554",
-    "title": "Staff Software Engineer, Backend",
-    "company": "Cresta",
-    "location": "Canada",
-    "description": "Cresta unlocks the true potential of the customer experience, turning every conversation into a competitive advantage. Cresta’s unified AI platform combines conversational AI agents, real-time human agent augmentation, and comprehensive conversation intelligence to drive revenue and efficiency gains across every channel. The world’s leading companies, including United Airlines, Cox Communications, and Marriott, use Cresta to&hellip;",
+    "id": "jobicy_171052",
+    "title": "Engineering Manager, Reddit Perspectives",
+    "company": "Reddit",
+    "location": "USA",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
     "skills_hint": [],
     "deadline": "Rolling / Active",
-    "url": "https://jobicy.com/jobs/170554-staff-software-engineer-backend-4",
+    "url": "https://jobicy.com/jobs/171052-engineering-manager-reddit-perspectives",
     "source": "Jobicy Remote",
-    "fetched_at": "2026-12-23T20:07:15.161238+00:00"
+    "fetched_at": "2026-12-24T20:10:51.965757+00:00"
   },
   {
-    "id": "arbeitnow_4f9b67b49d02",
-    "title": "Forward Deployed Robotics Engineer – Hardware, Software & Customer Installations (m/f/d)",
-    "company": "Batch Robotics GmbH",
+    "id": "jobicy_171051",
+    "title": "Engineering Manager, Brand Safety & Verification",
+    "company": "Reddit",
+    "location": "USA",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
+    "skills_hint": [],
+    "deadline": "Rolling / Active",
+    "url": "https://jobicy.com/jobs/171051-engineering-manager-brand-safety-verification",
+    "source": "Jobicy Remote",
+    "fetched_at": "2026-12-24T20:10:51.965762+00:00"
+  },
+  {
+    "id": "jobicy_171050",
+    "title": "Engineering Manager, Ad Formats Foundation",
+    "company": "Reddit",
+    "location": "USA",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
+    "skills_hint": [],
+    "deadline": "Rolling / Active",
+    "url": "https://jobicy.com/jobs/171050-engineering-manager-ad-formats-foundation",
+    "source": "Jobicy Remote",
+    "fetched_at": "2026-12-24T20:10:51.965767+00:00"
+  },
+  {
+    "id": "jobicy_171049",
+    "title": "Backend Engineer III, User Safety",
+    "company": "Reddit",
+    "location": "USA",
+    "description": "Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about. With 100,000+ active communities and approximately 130 million daily active unique visitors, Reddit&hellip;",
+    "skills_hint": [],
+    "deadline": "Rolling / Active",
+    "url": "https://jobicy.com/jobs/171049-backend-engineer-iii-user-safety",
+    "source": "Jobicy Remote",
+    "fetched_at": "2026-12-24T20:10:51.965771+00:00"
+  },
+  {
+    "id": "arbeitnow_520997e06578",
+    "title": "Senior Manager Reactivation Strategy ( all genders)",
+    "company": "hellofresh",
+    "location": "Berlin, Berlin",
+    "description": "Marketing",
+    "skills_hint": [
+      "Marketing"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.com/jobs/companies/hellofresh/senior-manager-reactivation-strategy-all-genders-berlin-berlin-460393",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.115204+00:00"
+  },
+  {
+    "id": "arbeitnow_5e7c87839eeb",
+    "title": "MMOD Protection Hardware and Analysis Engineer",
+    "company": "The Exploration Company",
     "location": "Munich",
-    "description": "Automation Engineering",
+    "description": "Engineering",
     "skills_hint": [
-      "Automation Engineering"
+      "Engineering"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/batch-robotics-gmbh/forward-deployed-robotics-engineer-hardware-software-customer-installations-munich-254856",
+    "url": "https://www.arbeitnow.com/jobs/companies/the-exploration-company/mmod-protection-hardware-and-analysis-engineer-munich-81373",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.306962+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115282+00:00"
   },
   {
-    "id": "arbeitnow_19f022bb2a19",
-    "title": "(Junior) Software Engineer (m/w/d)",
-    "company": "PflegeHelfer24 GmbH",
-    "location": "Berlin",
-    "description": "Software Development",
+    "id": "arbeitnow_332787da031a",
+    "title": "(Junior) Tragwerksplaner Hochbau (m/w/d)",
+    "company": "Planeco",
+    "location": "Germany",
+    "description": "Fachplaner",
     "skills_hint": [
-      "Software Development"
+      "Fachplaner"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/pflegehelfer24-gmbh/junior-software-engineer-berlin-465641",
+    "url": "https://www.arbeitnow.com/jobs/companies/planeco/junior-tragwerksplaner-hochbau-germany-372273",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307006+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115336+00:00"
   },
   {
-    "id": "arbeitnow_4228e9cce192",
-    "title": "Junior Consultant Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
-    "company": "Digitalagentur1 GmbH",
-    "location": "Aichach, Bayern, Deutschland",
-    "description": "IT & Digitalisierung",
+    "id": "arbeitnow_c1ba106d6eb5",
+    "title": "Working Student People & Talent (m/w/d)",
+    "company": "Alpineeagle",
+    "location": "Aschheim, Bavaria",
+    "description": "People",
     "skills_hint": [
-      "IT & Digitalisierung"
+      "People"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-consultant-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-394284",
+    "url": "https://www.arbeitnow.com/jobs/companies/alpineeagle/working-student-people-talent-aschheim-bavaria-457245",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307078+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115419+00:00"
   },
   {
-    "id": "arbeitnow_b05ff6ac5316",
-    "title": "Junior Projektkoordinator Digitalisierung – für Berufseinsteiger & Quereinsteiger (m/w/d)",
-    "company": "Digitalagentur1 GmbH",
-    "location": "Aichach, Bayern, Deutschland",
-    "description": "IT & Digitalisierung",
+    "id": "arbeitnow_a756797d0a58",
+    "title": "Testing Intern (m/f/d)",
+    "company": "Neuverge Tron",
+    "location": "Munich, Germany",
+    "description": "R&D Department",
     "skills_hint": [
-      "IT & Digitalisierung"
+      "R&D Department"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/digitalagentur1-gmbh/junior-projektkoordinator-digitalisierung-fur-berufseinsteiger-quereinsteiger-aichach-357021",
+    "url": "https://www.arbeitnow.com/jobs/companies/neuverge-tron/testing-intern-munich-240127",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307151+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115453+00:00"
   },
   {
-    "id": "arbeitnow_244aef65ab0e",
-    "title": "Junior PostSales Mitarbeiter / Fachinformatiker für Systemintegration (m/w/d)",
-    "company": "H&G Hansen & Gieraths EDV Vertriebsgesellschaft mbH",
-    "location": "Bonn",
-    "description": "Helpdesk",
+    "id": "arbeitnow_de0f67125e3a",
+    "title": "Working Student - Accounting (m/f/d)",
+    "company": "isaraerospace",
+    "location": "Parsdorf, Bavaria",
+    "description": "Finance",
     "skills_hint": [
-      "Helpdesk"
+      "Finance"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/hg-hansen-gieraths-edv-vertriebsgesellschaft-mbh/junior-postsales-mitarbeiter-fachinformatiker-fur-systemintegration-bonn-405391",
+    "url": "https://www.arbeitnow.com/jobs/companies/isaraerospace/working-student-accounting-parsdorf-bavaria-411184",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307233+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115466+00:00"
   },
   {
-    "id": "arbeitnow_bb80701fa2f7",
-    "title": "Junior 1st Level Support Specialist (m/w/d)",
-    "company": "JobRad® Loop",
-    "location": "Kabelsketal",
-    "description": "Helpdesk",
+    "id": "arbeitnow_bc922f0debf8",
+    "title": "Working Student Global Content (all genders)",
+    "company": "Tonies",
+    "location": "London",
+    "description": "CXO",
     "skills_hint": [
-      "Helpdesk"
+      "CXO"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/jobrad-loop/junior-1st-level-support-specialist-kabelsketal-430426",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/tonies/working-student-global-content-all-genders-london-416996",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307283+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115639+00:00"
   },
   {
-    "id": "arbeitnow_cbfd284ffcb5",
-    "title": "Junior Forward Deployed Engineer (m/w/d) eCommerce & KI",
-    "company": "Adam Matheis GmbH & Co. KG",
-    "location": "Munich",
-    "description": "Web Development",
+    "id": "arbeitnow_ef0e38c69428",
+    "title": "Senior Software Engineer II (Frontend) - Search Core",
+    "company": "Legal Counsel - 12 month FTC at Rightmove Greenhouse",
+    "location": "London",
+    "description": "Front-end",
     "skills_hint": [
-      "Web Development"
+      "Front-end"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/adam-matheis-gmbh-co-kg/junior-forward-deployed-engineer-ecommerce-ki-munich-96937",
+    "url": "https://www.arbeitnow.co.uk/jobs/companies/legal-counsel-12-month-ftc-at-rightmove-greenhouse/senior-software-engineer-ii-frontend-search-core-london-381637",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307329+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115654+00:00"
   },
   {
-    "id": "arbeitnow_2768ad0f98f9",
-    "title": "Test Automation Engineer – Python (m/w/d) Vorstellung auf CTO-Ebene",
-    "company": "wabcon",
-    "location": "Dresden",
-    "description": "Quality Assurance, Inspection",
+    "id": "arbeitnow_e1c527c6e04a",
+    "title": "Staff AI Engineer - Python (x/f/m)",
+    "company": "Doctolib",
+    "location": "Nantes",
+    "description": "Engineering",
     "skills_hint": [
-      "Quality Assurance",
-      "Inspection"
+      "Engineering"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/wabcon/test-automation-engineer-python-vorstellung-auf-cto-ebene-dresden-493073",
+    "url": "https://www.arbeitnow.fr/jobs/companies/doctolib/staff-ai-engineer-python-nantes-125226",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307368+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115743+00:00"
   },
   {
-    "id": "arbeitnow_216323b23df6",
-    "title": "Trainee Redaktion / Journalismus / SEO (m/w/d)",
-    "company": "pd media",
-    "location": "Homeoffice",
-    "description": "pd.digital Hub GmbH, Remote",
+    "id": "arbeitnow_86231160f63a",
+    "title": "Graduation Internship, Research Team (MSc, PhD)",
+    "company": "Hcompany",
+    "location": "Hybrid Paris",
+    "description": "Research",
     "skills_hint": [
-      "pd.digital Hub GmbH",
-      "Remote"
+      "Research"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/pd-media/remote-trainee-redaktion-journalismus-seo-augsburg-349015",
+    "url": "https://www.arbeitnow.fr/jobs/companies/hcompany/graduation-internship-research-team-msc-phd-paris-4292",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307463+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115799+00:00"
   },
   {
-    "id": "arbeitnow_ad1a216022ab",
-    "title": "(Junior) Recruiter/ Talent Acquisition Manager (m/w/d)",
-    "company": "Franklin Institute",
-    "location": "München, Bayern, Deutschland",
-    "description": "People Team/HR",
-    "skills_hint": [
-      "People Team/HR"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.com/jobs/companies/franklin-institute/junior-recruiter-talent-acquisition-manager-munchen-83369",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307490+00:00"
-  },
-  {
-    "id": "arbeitnow_bc64462d3674",
-    "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
-    "company": "Decathlontechnology",
-    "location": "Lille, Upline, Nord; Paris, Paris",
-    "description": "Data",
-    "skills_hint": [
-      "Data"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.fr/jobs/companies/decathlontechnology/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-309919",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307756+00:00"
-  },
-  {
-    "id": "arbeitnow_4b025d71a258",
-    "title": "Data Scientist - Internship - Downstream Forecast (f/m/d)",
-    "company": "Junior Data Scientist - Downstream Demand Forecast - Value Chain ...",
-    "location": "Lille, Upline, Nord; Paris, Paris",
-    "description": "Data",
-    "skills_hint": [
-      "Data"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.fr/jobs/companies/junior-data-scientist-downstream-demand-forecast-value-chain/data-scientist-internship-downstream-forecast-lille-upline-nord-paris-paris-266426",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307765+00:00"
-  },
-  {
-    "id": "arbeitnow_377bff7e6c12",
-    "title": "Senior Hardware DevOps Engineer (Linux & Bare Metal)",
-    "company": "Exotec",
-    "location": "Lille, France",
-    "description": "Logistics and Supply Chain, R&D",
-    "skills_hint": [
-      "Logistics and Supply Chain",
-      "R&D"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.fr/jobs/companies/exotec/senior-hardware-devops-engineer-linux-bare-metal-lille-126286",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307860+00:00"
-  },
-  {
-    "id": "arbeitnow_29af438ed9f3",
-    "title": "Talent Acquisition Lead",
-    "company": "Quandela",
-    "location": "Massy, France",
-    "description": "Computer Hardware, General & Administration",
-    "skills_hint": [
-      "Computer Hardware",
-      "General & Administration"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.fr/jobs/companies/quandela/talent-acquisition-lead-massy-223810",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307873+00:00"
-  },
-  {
-    "id": "arbeitnow_9236811fce65",
-    "title": "Talent Acquisition Intern",
-    "company": "Zefir",
+    "id": "arbeitnow_24932584b446",
+    "title": "Applied Scientist (Internship), EMEA",
+    "company": "Mistral.ai",
     "location": "Paris",
-    "description": "People & Talent",
+    "description": "Solutions",
     "skills_hint": [
-      "People & Talent"
+      "Solutions"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.fr/jobs/companies/zefir/talent-acquisition-intern-paris-482396",
+    "url": "https://www.arbeitnow.fr/jobs/companies/mistralai/applied-scientist-internship-emea-paris-250465",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307940+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115817+00:00"
   },
   {
-    "id": "arbeitnow_395fb6175a94",
-    "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
-    "company": "Imnoo AG",
-    "location": "Remote job",
-    "description": "Software Department, Remote",
+    "id": "arbeitnow_48a214b07d5f",
+    "title": "Seller Operations & Business Development Intern",
+    "company": "Backmarket",
+    "location": "Paris",
+    "description": "INTERNSHIPS",
     "skills_hint": [
-      "Software Department",
-      "Remote"
+      "INTERNSHIPS"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
+    "url": "https://www.arbeitnow.fr/jobs/companies/backmarket/seller-operations-business-development-intern-paris-213670",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307984+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115894+00:00"
   },
   {
-    "id": "arbeitnow_eb84a83ff1b2",
-    "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
-    "company": "Imnoo AG",
-    "location": "Remote job",
-    "description": "Software Department, Remote",
+    "id": "arbeitnow_58fd41c3eba8",
+    "title": "Senior Internal Control & Risk Officer - Financial Crime",
+    "company": "Pennylane SAS",
+    "location": "Paris offices",
+    "description": "Financial Services",
     "skills_hint": [
-      "Software Department",
-      "Remote"
+      "Financial Services"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
+    "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/senior-internal-control-risk-officer-financial-crime-paris-106082",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.307994+00:00"
+    "fetched_at": "2026-12-24T20:10:52.115962+00:00"
   },
   {
-    "id": "arbeitnow_23c2b2279154",
-    "title": "Senior Software Engineer (Java & Python)",
-    "company": "Brack.Alltron AG",
-    "location": "Mägenwil, Aargau, Schweiz",
-    "description": "",
-    "skills_hint": [],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/senior-software-engineer-java-python-magenwil-115507",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308065+00:00"
-  },
-  {
-    "id": "arbeitnow_27033a12c54f",
-    "title": "Lead Frontend Engineer",
-    "company": "Brack.Alltron AG",
-    "location": "Mägenwil, Aargau, Schweiz",
-    "description": "",
-    "skills_hint": [],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.ch/jobs/companies/brackalltron-ag/lead-frontend-engineer-magenwil-491918",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308076+00:00"
-  },
-  {
-    "id": "arbeitnow_ae3ccdbcb61f",
-    "title": "Junior IT Support Specialist – 1st Level",
-    "company": "PROSTAFF Schweiz GmbH",
+    "id": "arbeitnow_ef62a4ad9c54",
+    "title": "Junior Analyst – Trading & Best Execution",
+    "company": "Philos & Partners Ltd.",
     "location": "Zürich",
-    "description": "Helpdesk",
+    "description": "Asset, Fund Management",
     "skills_hint": [
-      "Helpdesk"
+      "Asset",
+      "Fund Management"
     ],
     "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/junior-it-support-specialist-1st-level-zurich-352002",
+    "url": "https://www.arbeitnow.ch/jobs/companies/philos-partners-ltd/junior-analyst-trading-best-execution-zurich-481404",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308210+00:00"
+    "fetched_at": "2026-12-24T20:10:52.116110+00:00"
+  },
+  {
+    "id": "arbeitnow_126184212737",
+    "title": "Senior Imaging Engineer",
+    "company": "Hudl",
+    "location": "Den Bosch",
+    "description": "Hardware R&D",
+    "skills_hint": [
+      "Hardware R&D"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.nl/jobs/companies/hudl/senior-imaging-engineer-den-bosch-430200",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.116209+00:00"
+  },
+  {
+    "id": "arbeitnow_6bf648bec028",
+    "title": "Senior Manager International Supplier FSQA",
+    "company": "hellofresh",
+    "location": "Amsterdam",
+    "description": "Food Safety and Quality",
+    "skills_hint": [
+      "Food Safety and Quality"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.nl/jobs/companies/hellofresh/senior-manager-international-supplier-fsqa-amsterdam-117112",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.116225+00:00"
+  },
+  {
+    "id": "arbeitnow_76a09e373590",
+    "title": "Senior Director, Head of Supply Chain, International",
+    "company": "Bridgebio",
+    "location": "",
+    "description": "Manufacturing",
+    "skills_hint": [
+      "Manufacturing"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.nl/jobs/companies/bridgebio/senior-director-head-of-supply-chain-international-475978",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.116240+00:00"
+  },
+  {
+    "id": "arbeitnow_7aad0107cb26",
+    "title": "Working Student Enterprise Risk Management",
+    "company": "Sunrock Investments B.V.",
+    "location": "Amsterdam, Noord-Holland, Netherlands",
+    "description": "Amsterdam",
+    "skills_hint": [
+      "Amsterdam"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.nl/jobs/companies/sunrock-investments-bv/working-student-enterprise-risk-management-amsterdam-480006",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.116281+00:00"
+  },
+  {
+    "id": "arbeitnow_e82e25a6cc84",
+    "title": "International Expansion - Netherlands",
+    "company": "Axle Careers",
+    "location": "Netherlands",
+    "description": "Commercial",
+    "skills_hint": [
+      "Commercial"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.nl/jobs/companies/axle-careers/international-expansion-netherlands-433449",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.116312+00:00"
+  },
+  {
+    "id": "arbeitnow_d225f496ad4a",
+    "title": "Working Student - Talent Acquisition",
+    "company": "Teampicnic",
+    "location": "Amsterdam",
+    "description": "Students",
+    "skills_hint": [
+      "Students"
+    ],
+    "deadline": "Rolling / Open",
+    "url": "https://www.arbeitnow.nl/jobs/companies/teampicnic/working-student-talent-acquisition-amsterdam-482870",
+    "source": "Arbeitnow",
+    "fetched_at": "2026-12-24T20:10:52.116327+00:00"
   },
   {
     "id": "arbeitnow_e54d321a7bfd",
@@ -1924,90 +2086,6 @@
     "deadline": "Rolling / Open",
     "url": "https://www.arbeitnow.nl/jobs/companies/bit/traineeship-maart-2027-ai-innovation-dutch-speaking-amsterdam-438188",
     "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308319+00:00"
-  },
-  {
-    "id": "arbeitnow_eecc3cace673",
-    "title": "Junior/Medior AI Consultant",
-    "company": "Yellowtail Conclusion",
-    "location": "Naarden, Noord-Holland, Nederland",
-    "description": "Yellowtail",
-    "skills_hint": [
-      "Yellowtail"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-medior-ai-consultant-naarden-125682",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308349+00:00"
-  },
-  {
-    "id": "arbeitnow_a8cbd8c41870",
-    "title": "Junior AI Consultant",
-    "company": "Yellowtail Conclusion",
-    "location": "Naarden, Noord-Holland, Nederland",
-    "description": "Yellowtail",
-    "skills_hint": [
-      "Yellowtail"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-ai-consultant-naarden-151560",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308366+00:00"
-  },
-  {
-    "id": "arbeitnow_c7d4b5d9248c",
-    "title": "Junior/Medior AI Engineer",
-    "company": "Yellowtail Conclusion",
-    "location": "Naarden, Noord-Holland, Nederland",
-    "description": "Yellowtail",
-    "skills_hint": [
-      "Yellowtail"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-medior-ai-engineer-naarden-219280",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308391+00:00"
-  },
-  {
-    "id": "arbeitnow_c4cd89da346f",
-    "title": "Junior Forward Deployed Engineer – AI",
-    "company": "Yellowtail Conclusion",
-    "location": "Naarden, Noord-Holland, Nederland",
-    "description": "Yellowtail",
-    "skills_hint": [
-      "Yellowtail"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.nl/jobs/companies/yellowtail-conclusion/junior-forward-deployed-engineer-ai-naarden-396234",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308431+00:00"
-  },
-  {
-    "id": "arbeitnow_f63d8a90d727",
-    "title": "Internship Data Analytics",
-    "company": "Amsterdam Music Harbour",
-    "location": "Amsterdam, Noord-Holland, Netherlands",
-    "description": "Warner Music Benelux",
-    "skills_hint": [
-      "Warner Music Benelux"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.nl/jobs/companies/amsterdam-music-harbour/internship-data-analytics-amsterdam-331419",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308461+00:00"
-  },
-  {
-    "id": "arbeitnow_b41c1e9c83f4",
-    "title": "IT/OT Project Management Office Internship",
-    "company": "Skynrg",
-    "location": "Amsterdam",
-    "description": "IT & OT",
-    "skills_hint": [
-      "IT & OT"
-    ],
-    "deadline": "Rolling / Open",
-    "url": "https://www.arbeitnow.nl/jobs/companies/skynrg/it-ot-project-management-office-internship-amsterdam-284316",
-    "source": "Arbeitnow",
-    "fetched_at": "2026-12-23T20:07:15.308511+00:00"
+    "fetched_at": "2026-12-24T20:10:52.116400+00:00"
   }
 ]
