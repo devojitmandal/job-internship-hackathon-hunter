@@ -2,6 +2,199 @@
   "candidate": "Devojit Mandal",
   "top_jobs": [
     {
+      "id": "qualcomm_3099142",
+      "title": "FY27 Intern - Digital Design Engineering Intern - Canada (16 months)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3099142",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:37.673751+00:00",
+      "match_score": 95,
+      "matching_skills": [
+        "RTL",
+        "Git"
+      ]
+    },
+    {
+      "id": "qualcomm_3093660",
+      "title": "Intern Hardware Engineer Digital PDTE",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3093660",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:38.123164+00:00",
+      "match_score": 95,
+      "matching_skills": [
+        "HARDWARE",
+        "Git"
+      ]
+    },
+    {
+      "id": "qualcomm_3093661",
+      "title": "Intern Hardware Engineer Digital PDTE",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3093661",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:38.123167+00:00",
+      "match_score": 95,
+      "matching_skills": [
+        "HARDWARE",
+        "Git"
+      ]
+    },
+    {
+      "id": "qualcomm_3095752",
+      "title": "Hardware (CPU, GPU, SoC, Digital Design, DV) Engineering Internship – Summer 2027",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3095752",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:38.123169+00:00",
+      "match_score": 95,
+      "matching_skills": [
+        "HARDWARE",
+        "Git"
+      ]
+    },
+    {
+      "id": "qualcomm_3098738",
+      "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3098738",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:37.673754+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "RTL"
+      ]
+    },
+    {
+      "id": "qualcomm_3100171",
+      "title": "FY27 Intern - Embedded Software Engineering Intern - Canada (16 months)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3100171",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:37.673763+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "EMBEDDED"
+      ]
+    },
+    {
+      "id": "qualcomm_3095120",
+      "title": "Intern Hardware Engineer (Electronics Engineer)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3095120",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:38.123149+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "HARDWARE"
+      ]
+    },
+    {
+      "id": "qualcomm_3101054",
+      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3101054",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:38.123175+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "EMBEDDED"
+      ]
+    },
+    {
+      "id": "qualcomm_3101095",
+      "title": "FY27 Intern - Firmware Engineer Intern | 5G/6G Modem FW/RF - Hod Hasharon",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3101095",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-26T19:01:38.123177+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "EMBEDDED"
+      ]
+    },
+    {
       "id": "unstop_1869819",
       "title": "Hardware Internship",
       "company": "Thales Group",
@@ -10,13 +203,31 @@
       "skills_hint": [
         "hardware"
       ],
-      "deadline": "2027-01-03 (8 days left)",
+      "deadline": "2027-01-03 (7 days left)",
       "url": "https://unstop.com/internships/hardware-internship-thales-group-1869819",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-25T20:02:05.273057+00:00",
+      "fetched_at": "2026-12-26T19:01:45.721981+00:00",
       "match_score": 70,
       "matching_skills": [
         "HARDWARE"
+      ]
+    },
+    {
+      "id": "unstop_1891790",
+      "title": "IoT Internship",
+      "company": "Native Tech Hub Software Solutions Private Limited ",
+      "location": "India (City)",
+      "description": "Internship at Native Tech Hub Software Solutions Private Limited ",
+      "skills_hint": [
+        "iot"
+      ],
+      "deadline": "2027-01-09 (12 days left)",
+      "url": "https://unstop.com/internships/iot-internship-native-tech-hub-software-solutions-private-limited-1891790",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-12-26T19:01:47.012465+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "IOT"
       ]
     },
     {
@@ -28,10 +239,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2027-01-04 (9 days left)",
+      "deadline": "2027-01-04 (8 days left)",
       "url": "https://unstop.com/internships/frontend-developer-internship-fasal-vimaan-1886270",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-25T20:02:07.821782+00:00",
+      "fetched_at": "2026-12-26T19:01:49.308970+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -46,10 +257,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2026-12-31 (5 days left)",
+      "deadline": "2026-12-31 (4 days left)",
       "url": "https://unstop.com/internships/full-stack-developer-internship-open-mnc-llp-1869794",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-25T20:02:07.821785+00:00",
+      "fetched_at": "2026-12-26T19:01:49.308973+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -64,10 +275,10 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2027-01-10 (15 days left)",
+      "deadline": "2027-01-10 (14 days left)",
       "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1853968",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-25T20:02:11.851967+00:00",
+      "fetched_at": "2026-12-26T19:01:53.539961+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -82,10 +293,10 @@
       "skills_hint": [
         "web"
       ],
-      "deadline": "2026-12-27 (1 days left)",
+      "deadline": "2026-12-27 (13 hours left)",
       "url": "https://unstop.com/internships/full-stack-web-developer-internship-vforever-1889784",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-25T20:02:12.640684+00:00",
+      "fetched_at": "2026-12-26T19:01:54.304824+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -100,10 +311,10 @@
       "skills_hint": [
         "web"
       ],
-      "deadline": "2027-01-08 (12 days left)",
+      "deadline": "2027-01-08 (11 days left)",
       "url": "https://unstop.com/internships/full-stack-web-development-internship-teknowgrade-pvtltd-1890492",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-25T20:02:12.640687+00:00",
+      "fetched_at": "2026-12-26T19:01:54.304827+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -123,7 +334,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167726+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058495+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -145,7 +356,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://techacks05.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167735+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058506+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -153,28 +364,6 @@
         "HARDWARE",
         "ROBOTICS",
         "HACK"
-      ]
-    },
-    {
-      "id": "devfolio_50e23a48e3964f43878279a3bf81339d",
-      "name": "haxfinity",
-      "platform": "Devfolio",
-      "tagline": "",
-      "description": "HAXFINITY — Hack the Infinite\n\nThe 24-hour hackathon of XTHRON ’27\n\n\n 3 February – 10:30 AM to 4  February \nAmal College of Advanced Studies (Autonomous), Nilambur, Kerala\n\nPrizes:Exciting prizes — details to be announced  \nTeam size:2–4 participants  \nParticipation: Free\n\nBuild real solutions, solve meaningful problems, and create something that works.\n\nHAXFINITY is a 24-hour hackathon conducted as part of XTHRON ’27, the annual IT fest of the Department of Computer Science, Amal College of Advanced Studies (Autonomous), Nilambur.\n\nStudents from different colleges and backgrounds will identify problems, build software prototypes, and present their work to judges.\n\nThe event includes the opening ceremony, a 21-hour project-building window, demonstrations, judging, and awards.\n\nThere is no compulsory theme. Teams may choose any problem and build a software solution using any suitable technology.\n\n Tracks\n\nOpen Innovation\n\nBuild a product, tool, or prototype that solves a real problem or explores an idea.\n\nAI / ML\n\nBuild an application using machine learning, generative AI, NLP, computer vision, data analysis, or another AI-related technology.\n\nSocial Good\n\nBuild technology that improves people’s lives — for example, in education, healthcare, accessibility, sustainability, financial inclusion, or community welfare.\n\nDetailed judging criteria will be published before the event.\n\n\nBuilding window:*11:00 AM, 3 – 8:00 AM, 4 February (21 hours).\n\nWho Can Participate?\n\nStudents from all colleges, streams, and experience levels are welcome.\n\nYou can participate as a beginner, developer, designer, or creative problem-solver. Interests in AI, cybersecurity, web, mobile, cloud, or social-impact technology are all welcome.\n\nTeam Rules\n\n- Teams must have 2–4 participants.\n- Solo entries are not permitted.\n- Cross-college and interdisciplinary teams are allowed.\n- Each participant may join only one team.\n- Every member should actively contribute to the project.\n\nVenue\n\nAmal College of Advanced Studies (Autonomous)\nSanthigramam, Eranhimangad  \nNilambur, Malappuram, Kerala — 679329\n\nCheck-in and travel details will be shared with registered participants.\n\n What We Provide\n\n- Workspace, power, and internet access\n- Lunch, dinner, breakfast, and midnight snacks\n- Mentoring and technical support\n- Participation certificates\n- Opportunity to demo projects to judges\n Competition Rules\n\n- All project-specific development must happen during the official building window.\n- Teams may arrive with an idea, but pre-built projects cannot be submitted.\n- Open-source libraries, APIs, datasets, and templates are allowed, subject to their licences.\n- Teams must disclose pre-existing components and AI tools used.\n- Generative AI and AI-assisted development tools are allowed across all tracks.\n- Teams should submit early; late submissions may not be accepted.\n- No new features may be added after code freeze.\n- A working prototype or meaningful demonstration is expected.\n- Teams must be able to explain their technology, process, third-party components, and contributions.\n- Projects must not violate copyright, privacy, security, or applicable law.\n- All participants must follow the event Code of Conduct.\n- Organisers may disqualify entries for plagiarism, misconduct, unsafe content, or rule violations.\n\n## Code of Conduct\n\nAll participants are expected to maintain a respectful, inclusive, and welcoming environment. Participants can approach the organising team for assistance or to report a concern.\n\n\n\nHAXFINITY — Hack the Infinite\nXTHRON ’27\n3–4 FEBRUARY 2027\nAmal College of Advanced Studies (Autonomous), Nilambur, Kerala",
-      "dates": "2027-02-04 to 2027-02-05",
-      "location": "Amal College of Advanced Studies, Nilambur, Myladi, Eranhimangad, Kerala, India",
-      "is_online": false,
-      "prizes": "Prize pool & perks listed on site",
-      "url": "https://haxfinity.devfolio.co",
-      "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167770+00:00",
-      "match_score": 99,
-      "matching_skills": [
-        "AI",
-        "WEB",
-        "HACK",
-        "CODE",
-        "INNOVAT"
       ]
     },
     {
@@ -189,7 +378,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://coderave-2.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:56.032895+00:00",
+      "fetched_at": "2026-12-26T19:01:36.196572+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -211,7 +400,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://eclipse.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:56.032906+00:00",
+      "fetched_at": "2026-12-26T19:01:36.196583+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -233,7 +422,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167700+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058464+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -254,7 +443,28 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-mas.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167722+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058491+00:00",
+      "match_score": 95,
+      "matching_skills": [
+        "AI",
+        "HACK",
+        "CODE",
+        "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_1c1045df942041638d26d3715c160fca",
+      "name": "Incursion of Coders -Hackathon (8 Hour)",
+      "platform": "Devfolio",
+      "tagline": "One Arena. Eight relentless hours. Zero slide decks.",
+      "description": "**CODE_D_CODE Coding Club** (SOET Department, Vikram University, Ujjain) presents \"**INCURSION OF CODERS**\" — an 8-hour offline build hackathon. One arena. Eight relentless hours. Zero slide decks. Bring your sharpest stack, rally your squad, and build a working prototype that outlives the countdown.\n\n📍** Event Details:**\n• Date: 4 January 2027 (8:00 AM – 4:00 PM)\n• Venue: SOET Auditorium & Labs, Vikram University, Ujjain\n• Mode: Offline (On-campus)\n• Team Size: Solo (1), Duo (2), or Trio (3)\n• Eligibility: Open to students from all colleges & universities\n• Refreshments: Lunch and snacks provided for all verified participants\n\n\n**🏆 Prizes & Rewards:**\n• Cash Prize Pool: ₹5,000 for the Top 3 Teams\n• AWS Credits: $25 for each winning team\n• Participation certificates for all verified attendees\n\n**⚖️ Judging Criteria:**\n• Working Prototype: 30%\n• Innovation: 25%\n• Technical Depth: 20%\n• Impact & Feasibility: 15%\n• Presentation: 10%",
+      "dates": "2027-01-04 to 2027-01-04",
+      "location": "School Of Engineering And Technology, Samrat Vikramaditya Vishwavidyalaya Ujjain, Dewas Rd, opp. Petrol Pump University Campus, Vikram University, Ujjain, Madhya Pradesh, India",
+      "is_online": false,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://incursion-of-coders-hackathon-hour.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-26T19:01:35.058537+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -275,7 +485,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://makeathon-9.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167758+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058554+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -285,44 +495,22 @@
       ]
     },
     {
-      "id": "devfolio_1c1045df942041638d26d3715c160fca",
-      "name": "Incursion of Coders -Hackathon (8 Hour)",
+      "id": "devfolio_c163f2c5e7bb4c7bb7acbdb3c572bfa3",
+      "name": "HACK WITH GDG S4",
       "platform": "Devfolio",
-      "tagline": "One Arena. Eight relentless hours. Zero slide decks.",
-      "description": "**CODE_D_CODE Coding Club** (SOET Department, Vikram University, Ujjain) presents \"**INCURSION OF CODERS**\" — an 8-hour offline build hackathon. One arena. Eight relentless hours. Zero slide decks. Bring your sharpest stack, rally your squad, and build a working prototype that outlives the countdown.\n\n📍** Event Details:**\n• Date: 4 January 2027 (8:00 AM – 4:00 PM)\n• Venue: SOET Auditorium & Labs, Vikram University, Ujjain\n• Mode: Offline (On-campus)\n• Team Size: Solo (1), Duo (2), or Trio (3)\n• Eligibility: Open to students from all colleges & universities\n• Refreshments: Lunch and snacks provided for all verified participants\n\n\n**🏆 Prizes & Rewards:**\n• Cash Prize Pool: ₹5,000 for the Top 3 Teams\n• AWS Credits: $25 for each winning team\n• Participation certificates for all verified attendees\n\n**⚖️ Judging Criteria:**\n• Working Prototype: 30%\n• Innovation: 25%\n• Technical Depth: 20%\n• Impact & Feasibility: 15%\n• Presentation: 10%",
-      "dates": "2027-01-04 to 2027-01-04",
-      "location": "School Of Engineering And Technology, Samrat Vikramaditya Vishwavidyalaya Ujjain, Dewas Rd, opp. Petrol Pump University Campus, Vikram University, Ujjain, Madhya Pradesh, India",
+      "tagline": "Challenge Reality. Build What's Next.",
+      "description": "# Hack With GDG S4\n\n### 36 Hours of Innovation, Building, and Impact\n\n**Hack With GDG S4** is the fourth season of the flagship hackathon organized by **Google Developer Groups – KSR College of Engineering (GDG KSRCE)**. The event brings together developers, designers, innovators, and problem-solvers to transform ideas into impactful solutions through technology.\n\n## Important Update\n\nDue to unforeseen circumstances, **Hack With GDG S4 has been postponed**.\n\n**The revised dates for the hackathon will be announced soon.**\n\nParticipants are requested to follow our official communication channels for updates regarding the new schedule, submission deadlines, and other event-related announcements.\n\n## Event Structure\n\n### Round 1 — Ideation & Selection\n\nParticipants will submit their **project idea in PPT/PDF format** for evaluation.\n\nTeams will be evaluated based on their problem statement, proposed solution, innovation, feasibility, and potential impact. A working prototype is not mandatory at this stage, but prior technical work may be considered an advantage.\n\nSelected teams will advance to the offline hackathon.\n\n### Round 2 — The Hack\n\nSelected teams will participate in a **36-hour offline hackathon**, where they will build and demonstrate their solutions on-site.\n\nParticipants will have access to:\n\n* Industry mentorship\n* Technical guidance\n* Networking opportunities\n* Side events and activities\n* Meals and refreshments throughout the event\n\n## Who Can Participate?\n\nHack With GDG S4 welcomes participants across different skill levels and backgrounds.\n\n* **Developers** — Build and implement innovative solutions\n* **Designers** — Create engaging and user-friendly experiences\n* **Innovators** — Identify real-world problems and develop meaningful solutions\n\n**Team Size:** 1–4 members\n\nBoth **beginners and experienced participants** are welcome to participate.\n\n## Themes & Innovation\n\nThe hackathon follows an **Open Innovation** approach. Participants are encouraged to identify meaningful real-world problems and develop technology-driven solutions across diverse domains.\n\n## Rewards & Recognition\n\n🏆 **Cash prizes** for winning teams\n📜 **Participation certificates** for attendees\n🤝 **Mentorship and networking opportunities**\n💡 **Hands-on experience building solutions in a 36-hour environment**\n\n## Venue\n\n**KSR College of Engineering**\nNamakkal, Tamil Nadu, India\n\n**Event Format:** Offline\n**Duration:** 36 Hours\n**Dates:** **To be announced**\n\n## Contact\n\nFor queries and further information:\n\n**Email:** [gdgksrce@gmail.com](mailto:gdgksrce@gmail.com)\n**Instagram:** @gdg_ksrce\n\n### Stay Tuned\n\nThe **revised event dates and updated schedule will be announced soon**. Participants are encouraged to stay connected with GDG KSRCE for the latest announcements.",
+      "dates": "2027-01-22 to 2027-01-24",
+      "location": "K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India",
       "is_online": false,
       "prizes": "Prize pool & perks listed on site",
-      "url": "https://incursion-of-coders-hackathon-hour.devfolio.co",
+      "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:56.032878+00:00",
-      "match_score": 95,
+      "fetched_at": "2026-12-26T19:01:35.058504+00:00",
+      "match_score": 85,
       "matching_skills": [
         "AI",
         "HACK",
-        "CODE",
-        "INNOVAT"
-      ]
-    },
-    {
-      "id": "unstop_1889876",
-      "name": "CodeStorm X – AI Cybersecurity Open Innovation Hackathon",
-      "platform": "Unstop",
-      "tagline": "Organized by RANKUP",
-      "description": "Hackathon hosted by RANKUP",
-      "dates": "Deadline: 2027-01-13 (18 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", ",
-      "url": "https://unstop.com/hackathons/codestorm-x-ai-cybersecurity-open-innovation-hackathon-rankup-1889876",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742047+00:00",
-      "match_score": 95,
-      "matching_skills": [
-        "AI",
-        "HACK",
-        "CODE",
         "INNOVAT"
       ]
     },
@@ -338,7 +526,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://goa-buildathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167732+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058514+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -347,18 +535,18 @@
       ]
     },
     {
-      "id": "devfolio_c163f2c5e7bb4c7bb7acbdb3c572bfa3",
-      "name": "HACK WITH GDG S4",
+      "id": "devfolio_8d5ed778177a4fd2b160cdb5000be4e7",
+      "name": "Startup Sengal 2027",
       "platform": "Devfolio",
-      "tagline": "Challenge Reality. Build What's Next.",
-      "description": "# Hack With GDG S4\n\n### 36 Hours of Innovation, Building, and Impact\n\n**Hack With GDG S4** is the fourth season of the flagship hackathon organized by **Google Developer Groups – KSR College of Engineering (GDG KSRCE)**. The event brings together developers, designers, innovators, and problem-solvers to transform ideas into impactful solutions through technology.\n\n## Important Update\n\nDue to unforeseen circumstances, **Hack With GDG S4 has been postponed**.\n\n**The revised dates for the hackathon will be announced soon.**\n\nParticipants are requested to follow our official communication channels for updates regarding the new schedule, submission deadlines, and other event-related announcements.\n\n## Event Structure\n\n### Round 1 — Ideation & Selection\n\nParticipants will submit their **project idea in PPT/PDF format** for evaluation.\n\nTeams will be evaluated based on their problem statement, proposed solution, innovation, feasibility, and potential impact. A working prototype is not mandatory at this stage, but prior technical work may be considered an advantage.\n\nSelected teams will advance to the offline hackathon.\n\n### Round 2 — The Hack\n\nSelected teams will participate in a **36-hour offline hackathon**, where they will build and demonstrate their solutions on-site.\n\nParticipants will have access to:\n\n* Industry mentorship\n* Technical guidance\n* Networking opportunities\n* Side events and activities\n* Meals and refreshments throughout the event\n\n## Who Can Participate?\n\nHack With GDG S4 welcomes participants across different skill levels and backgrounds.\n\n* **Developers** — Build and implement innovative solutions\n* **Designers** — Create engaging and user-friendly experiences\n* **Innovators** — Identify real-world problems and develop meaningful solutions\n\n**Team Size:** 1–4 members\n\nBoth **beginners and experienced participants** are welcome to participate.\n\n## Themes & Innovation\n\nThe hackathon follows an **Open Innovation** approach. Participants are encouraged to identify meaningful real-world problems and develop technology-driven solutions across diverse domains.\n\n## Rewards & Recognition\n\n🏆 **Cash prizes** for winning teams\n📜 **Participation certificates** for attendees\n🤝 **Mentorship and networking opportunities**\n💡 **Hands-on experience building solutions in a 36-hour environment**\n\n## Venue\n\n**KSR College of Engineering**\nNamakkal, Tamil Nadu, India\n\n**Event Format:** Offline\n**Duration:** 36 Hours\n**Dates:** **To be announced**\n\n## Contact\n\nFor queries and further information:\n\n**Email:** [gdgksrce@gmail.com](mailto:gdgksrce@gmail.com)\n**Instagram:** @gdg_ksrce\n\n### Stay Tuned\n\nThe **revised event dates and updated schedule will be announced soon**. Participants are encouraged to stay connected with GDG KSRCE for the latest announcements.",
-      "dates": "2027-01-22 to 2027-01-24",
-      "location": "K S R College of Engineering, KSR Kalvi Nagar, Tamil Nadu, India",
+      "tagline": "SRM SEAD Ramapuram's biggest hackathon yet",
+      "description": "**🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!**\n\n*Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟*\n\n**Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!**\n\n*Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.*\n***\n**Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping.\n\nParticipants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The winning teams will receive cash prizes of ₹10,000 for first place, ₹7,500 for second place, and ₹5,000 for third place. Additionally, the **top 20 teams will receive incubation support under the R. Shivakumar Research and Innovation Foundation**, the parent incubation foundation under which SRM Ramapuram e-Cell itself operates. This provides participants with an opportunity to take their ideas beyond the hackathon and explore their entrepreneurial potential.\n***\n**📌 Program Highlights**\n🔹 24 Hours of Non-Stop Innovation, Building & Teamwork!\n🔹 Kick off with an engaging bootcamp and workshop.\n🔹 Dive straight into 24 hours of continuous hacking, ideation and prototyping.\n🔹 Develop and submit a Proof of Concept (PoC) / MVP by the end of the hackathon.\n🔹 Mentorship from industry experts and faculty throughout the event.\n\n**👥 Team Rules**\n✔️ 4 members per team.\n\n**🏆 Prizes & Opportunities**\n🥇 1st Prize – ₹10,000\n🥈 2nd Prize – ₹7,500\n🥉 3rd Prize – ₹5,000\n\n**🌟 Top 20 Teams will receive Incubation Support at R Shivakumar Research and Innovation Foundation!**\n***\n**✉️ For Queries:** head.startup@srmrmp.edu.in\n**📞 +91 94268 65978** \n\n**📅 Event Date: 6th January 2027**\n\nDon't just think of an idea. Build it, pitch it, and make it happen! 🚀\n\n**Organised by SRM Chennai Ramapuram e-Cell.**",
+      "dates": "2027-01-06 to 2027-01-07",
+      "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
       "is_online": false,
       "prizes": "Prize pool & perks listed on site",
-      "url": "https://hack-with-gdg-s4.devfolio.co",
+      "url": "https://startup-sengal-2026.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167749+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058542+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -378,7 +566,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-1736.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167752+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058546+00:00",
       "match_score": 85,
       "matching_skills": [
         "HACK",
@@ -387,18 +575,18 @@
       ]
     },
     {
-      "id": "devfolio_8d5ed778177a4fd2b160cdb5000be4e7",
-      "name": "Startup Sengal 2027",
+      "id": "devfolio_342ebbc273ba4402bc850ea0f66042f5",
+      "name": "UEC BuildFest Hackathon 2027",
       "platform": "Devfolio",
-      "tagline": "SRM SEAD Ramapuram's biggest hackathon yet",
-      "description": "**🚀 Calling All Innovators of SRMIST SEAD, Chennai Ramapuram!**\n\n*Have an idea? Turn it into reality! Take your first step into the startup ecosystem! 🌟*\n\n**Presenting Startup Sengal 2027; A 24-Hour Idea-Level Startup Hackathon!**\n\n*Open exclusively to students of SRM IST SEAD (1st to 5th Year), organised by SRM Chennai Ramapuram e-Cell.*\n***\n**Startup Sengal 2027** is a 24-hour design and innovation hackathon organised by SRM Ramapuram e-Cell, exclusively for students of SRM IST SEAD (School of Environment, Architecture and Design), across all five years (1st–5th year). Focused on architecture, spatial design, and creative problem-solving, the hackathon aims to encourage students to explore innovative ideas and transform design concepts into practical, impactful solutions. The event will begin with a bootcamp and workshop, followed by 24 hours of continuous ideation, designing, development, and prototyping.\n\nParticipants will work in teams of four to develop and present a Proof of Concept (PoC) or Minimum Viable Product (MVP), with guidance and mentorship from industry experts and faculty. **Participation is completely free of charge.** The winning teams will receive cash prizes of ₹10,000 for first place, ₹7,500 for second place, and ₹5,000 for third place. Additionally, the **top 20 teams will receive incubation support under the R. Shivakumar Research and Innovation Foundation**, the parent incubation foundation under which SRM Ramapuram e-Cell itself operates. This provides participants with an opportunity to take their ideas beyond the hackathon and explore their entrepreneurial potential.\n***\n**📌 Program Highlights**\n🔹 24 Hours of Non-Stop Innovation, Building & Teamwork!\n🔹 Kick off with an engaging bootcamp and workshop.\n🔹 Dive straight into 24 hours of continuous hacking, ideation and prototyping.\n🔹 Develop and submit a Proof of Concept (PoC) / MVP by the end of the hackathon.\n🔹 Mentorship from industry experts and faculty throughout the event.\n\n**👥 Team Rules**\n✔️ 4 members per team.\n\n**🏆 Prizes & Opportunities**\n🥇 1st Prize – ₹10,000\n🥈 2nd Prize – ₹7,500\n🥉 3rd Prize – ₹5,000\n\n**🌟 Top 20 Teams will receive Incubation Support at R Shivakumar Research and Innovation Foundation!**\n***\n**✉️ For Queries:** head.startup@srmrmp.edu.in\n**📞 +91 94268 65978** \n\n**📅 Event Date: 6th January 2027**\n\nDon't just think of an idea. Build it, pitch it, and make it happen! 🚀\n\n**Organised by SRM Chennai Ramapuram e-Cell.**",
-      "dates": "2027-01-06 to 2027-01-07",
-      "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
-      "is_online": false,
+      "tagline": "24-Hour Flagship Offline Hackathon by GDG on Campus – UEC Ujjain",
+      "description": "UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into real-world system engineering, rapid prototyping, and deployable MVPs, UEC BuildFest brings together top builders for an intense 24-hour sprint.\n\nHow It Works\nPhase 1 — Online Screening (Dec 15, 2026 – Jan 3, 2027):\nForm a team of 2–4 members under the Open Innovation theme. Submit your Presentation Deck (PPT/PDF), a working MVP/prototype (GitHub repo or live link), and a YouTube demo video showcasing your solution to a real sociological, infrastructural, or economic challenge.\n\nShortlist Announcement (Jan 10, 2027):\nThe top 20–25 teams (~80 finalists) will be shortlisted by our technical and advisory panel to advance to the on-campus finale.\n\nPhase 2 — 24-Hour Offline Finale (Jan 16–17, 2027 | UEC Campus, Ujjain):\nShortlisted teams will build solutions from scratch on curated on-spot problem statements released at kickoff. The sprint features continuous mentorship, multi-round technical checkpoints, full 24-hour on-campus hospitality (workspace, meals, refreshments, Wi-Fi/power backup, overnight rest setup), and final live product demos before our industry and academic jury.\n\nWhat You Get\nPrize pool & partner track rewards\n\nDeveloper tool credits & swags\n\nOfficial verifiable digital certificates powered by Give My Certificate\n\nDirect exposure to industry mentors, jury members, and peers\n\nEligibility & Team Size\nOpen to all undergraduate and postgraduate college students.\n\nTeam Size: 2 to 4 members (cross-college and cross-year teams allowed).(atleast 1 Female )",
+      "dates": "2026-12-24 to 2027-01-03",
+      "location": "Online",
+      "is_online": true,
       "prizes": "Prize pool & perks listed on site",
-      "url": "https://startup-sengal-2026.devfolio.co",
+      "url": "https://uec-buildfest.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167755+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058549+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -418,7 +606,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://skyvex.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167764+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058559+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -438,7 +626,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://woc6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167729+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058498+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -457,11 +645,30 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-nexus.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:55.167740+00:00",
+      "fetched_at": "2026-12-26T19:01:35.058501+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
         "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_8d31289a000a49e6a0e1377faeddfc2b",
+      "name": "Flat Hack",
+      "platform": "Devfolio",
+      "tagline": "Build. Launch. Earn. First to $100 wins.",
+      "description": "## OFFICIAL REGISTRATION — APPLY HERE\n\n**Register only via the official Google Form: https://docs.google.com/forms/d/e/1FAIpQLSew8E_r6dVWRXDivq7UbVaN1POJKsLHOlgnjsDjAD7ZxPS10w/viewform**\n\n**Applications close Jan 6, 2027.**\n\n---\n\nMost hackathons are a scam. You build for two days, pitch to judges, and go home with a certificate and zero rupees.\n\nFlat Hack is the opposite. Jan 9-10, 2027 in Noida. 12 builders. 6 teams of 2. One flat in Noida. 36 hours, livestreamed.\n\nNo judges. No pitch decks. No demo day theatre. Customers decide. The only metric is real revenue.\n\nThe first team to make $100 in verified revenue wins a GPU worth Rs 80,000. If nobody reaches $100, nobody wins. There is no fallback prize, no consolation, and no \"best effort\" award.\n\n**Who should apply:** Students and professionals are welcome — builders who can build and sell. You must attend in person in Noida for the full event. Existing products are welcome only if they have never made revenue, and only sales made during the event window count. Self payments, circular payments and refunded payments do not count.\n\n**How it works:** Apply via the official Google Form above, shortlisted teams attend a short online interview, and 6 teams are selected. The selected teams build and sell live for 36 hours.\n\nWhatsApp group for applicants and updates: https://chat.whatsapp.com/IQ1o1caoasrItIlFKatF1h",
+      "dates": "2027-01-09 to 2027-01-10",
+      "location": "Noida, Uttar Pradesh, India",
+      "is_online": false,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://flat-hack.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-26T19:01:35.058556+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
       ]
     },
     {
@@ -476,7 +683,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://susegad-sprint-1.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:56.032891+00:00",
+      "fetched_at": "2026-12-26T19:01:36.196554+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -495,7 +702,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://educathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:56.032898+00:00",
+      "fetched_at": "2026-12-26T19:01:36.196576+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -514,11 +721,68 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacktonix-27.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-25T20:01:56.032901+00:00",
+      "fetched_at": "2026-12-26T19:01:36.196579+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
         "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1891302",
+      "name": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
+      "platform": "Unstop",
+      "tagline": "Organized by Panimalar Engineering College (PEC), Chennai",
+      "description": "Hackathon hosted by Panimalar Engineering College (PEC), Chennai",
+      "dates": "Deadline: 2027-01-08 (11 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", , ",
+      "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-26T19:01:37.060171+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "AI",
+        "HACK"
+      ]
+    },
+    {
+      "id": "unstop_1892385",
+      "name": "CodeQuest",
+      "platform": "Unstop",
+      "tagline": "Organized by Anil Neerukonda Institute of Technology and Sciences",
+      "description": "Hackathon hosted by Anil Neerukonda Institute of Technology and Sciences",
+      "dates": "Deadline: 2027-01-30 (1 month left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": ", ",
+      "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-26T19:01:37.060175+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "HACK",
+        "CODE"
+      ]
+    },
+    {
+      "id": "unstop_1889920",
+      "name": "Craft N Code Gujarat",
+      "platform": "Unstop",
+      "tagline": "Organized by International Institute of Information Technology (IIIT), Bhubaneswar",
+      "description": "Hackathon hosted by International Institute of Information Technology (IIIT), Bhubaneswar",
+      "dates": "Deadline: 2026-12-31 (4 days left)",
+      "location": "Online / Campus",
+      "is_online": true,
+      "prizes": "Prizes Available",
+      "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-26T19:01:37.060196+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "HACK",
+        "CODE"
       ]
     },
     {
@@ -527,51 +791,13 @@
       "platform": "Unstop",
       "tagline": "Organized by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
       "description": "Hackathon hosted by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-      "dates": "Deadline: 2027-01-10 (14 days left)",
+      "dates": "Deadline: 2027-01-10 (13 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
       "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742057+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1888814",
-      "name": "CTF – Capture The Flag",
-      "platform": "Unstop",
-      "tagline": "Organized by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-      "description": "Hackathon hosted by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-      "dates": "Deadline: 2027-01-10 (14 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , ",
-      "url": "https://unstop.com/hackathons/ctf-capture-the-flag-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-and-technology-nav-1888814",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742063+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1888478",
-      "name": "CHEM-HACK ’27",
-      "platform": "Unstop",
-      "tagline": "Organized by Rajalakshmi Engineering College (REC), Chennai",
-      "description": "Hackathon hosted by Rajalakshmi Engineering College (REC), Chennai",
-      "dates": "Deadline: 2027-01-01 (6 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/chem-hack-27-hactivate-2027-rajalakshmi-engineering-college-rec-chennai-1888478",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742067+00:00",
+      "fetched_at": "2026-12-26T19:01:37.060218+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -590,71 +816,14 @@
       "prizes": "Prizes Available",
       "url": "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454",
       "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742075+00:00",
+      "fetched_at": "2026-12-26T19:01:37.060220+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
         "INNOVAT"
       ]
-    },
-    {
-      "id": "unstop_1887398",
-      "name": "VibeX 2.0 – Vibe Coding Hackathon| Google Developers Group On Campus",
-      "platform": "Unstop",
-      "tagline": "Organized by Paavai Engineering College (PEC), Namakkal",
-      "description": "Hackathon hosted by Paavai Engineering College (PEC), Namakkal",
-      "dates": "Deadline: 2027-01-10 (14 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", , ",
-      "url": "https://unstop.com/hackathons/vibex-20-gdg-on-campus-paavai-engineering-college-paavai-engineering-college-pec-namakkal-1887398",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742084+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1884813",
-      "name": "QuantAI Hackathon ",
-      "platform": "Unstop",
-      "tagline": "Organized by LNM Institute of Information Technology (LNMIIT), Jaipur",
-      "description": "Hackathon hosted by LNM Institute of Information Technology (LNMIIT), Jaipur",
-      "dates": "Deadline: 2027-01-21 (25 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/quantai-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1884813",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742094+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1883068",
-      "name": "INVERTIX'27",
-      "platform": "Unstop",
-      "tagline": "Organized by Jeppiaar Engineering College (JEC), Chennai",
-      "description": "Hackathon hosted by Jeppiaar Engineering College (JEC), Chennai",
-      "dates": "Deadline: 2027-01-06 (10 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/invertix27-jeppiaar-engineering-college-jec-chennai-1883068",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-25T20:01:56.742097+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "AI",
-        "HACK"
-      ]
     }
   ],
-  "all_scored_jobs_count": 133,
-  "all_scored_hackathons_count": 46
+  "all_scored_jobs_count": 155,
+  "all_scored_hackathons_count": 45
 }
