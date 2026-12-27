@@ -16,7 +16,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3099142",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:37.673751+00:00",
+      "fetched_at": "2026-12-27T19:01:38.327561+00:00",
       "match_score": 95,
       "matching_skills": [
         "RTL",
@@ -38,7 +38,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3093660",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:38.123164+00:00",
+      "fetched_at": "2026-12-27T19:01:38.695488+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
@@ -60,7 +60,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3093661",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:38.123167+00:00",
+      "fetched_at": "2026-12-27T19:01:38.695505+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
@@ -82,10 +82,29 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3095752",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:38.123169+00:00",
+      "fetched_at": "2026-12-27T19:01:38.695510+00:00",
       "match_score": 95,
       "matching_skills": [
         "HARDWARE",
+        "Git"
+      ]
+    },
+    {
+      "id": "jobicy_172018",
+      "title": "Full Stack Web Engineer (Python & React)",
+      "company": "Oowlish Technology",
+      "location": "Argentina,  Brazil,  Mexico",
+      "description": "Join Our Team Oowlish, one of Latin America's rapidly expanding software development companies, is seeking experienced technology professionals to enhance our diverse and vibrant team. As a valued member of Oowlish, you will collaborate with premier clients from the United States and Europe, contributing to pioneering digital solutions. Our commitment to creating a nurturing work&hellip;",
+      "skills_hint": [],
+      "deadline": "Rolling / Active",
+      "url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+      "source": "Jobicy Remote",
+      "fetched_at": "2026-12-27T19:01:56.375103+00:00",
+      "match_score": 90,
+      "matching_skills": [
+        "FRONTEND",
+        "Python",
+        "React",
         "Git"
       ]
     },
@@ -104,7 +123,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3098738",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:37.673754+00:00",
+      "fetched_at": "2026-12-27T19:01:38.327563+00:00",
       "match_score": 80,
       "matching_skills": [
         "RTL"
@@ -125,49 +144,7 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3100171",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:37.673763+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "EMBEDDED"
-      ]
-    },
-    {
-      "id": "qualcomm_3095120",
-      "title": "Intern Hardware Engineer (Electronics Engineer)",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3095120",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:38.123149+00:00",
-      "match_score": 80,
-      "matching_skills": [
-        "HARDWARE"
-      ]
-    },
-    {
-      "id": "qualcomm_3101054",
-      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
-      "company": "Qualcomm",
-      "location": "Bengaluru / Hyderabad, India",
-      "description": "Qualcomm student/interim engineering internship opportunity.",
-      "skills_hint": [
-        "Hardware",
-        "RTL",
-        "Embedded",
-        "Qualcomm"
-      ],
-      "deadline": "Open / Apply on Qualcomm Careers",
-      "url": "https://careers.qualcomm.com/careers/job/3101054",
-      "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:38.123175+00:00",
+      "fetched_at": "2026-12-27T19:01:38.327570+00:00",
       "match_score": 80,
       "matching_skills": [
         "EMBEDDED"
@@ -188,10 +165,94 @@
       "deadline": "Open / Apply on Qualcomm Careers",
       "url": "https://careers.qualcomm.com/careers/job/3101095",
       "source": "Qualcomm Careers Direct",
-      "fetched_at": "2026-12-26T19:01:38.123177+00:00",
+      "fetched_at": "2026-12-27T19:01:38.327574+00:00",
       "match_score": 80,
       "matching_skills": [
         "EMBEDDED"
+      ]
+    },
+    {
+      "id": "qualcomm_3095120",
+      "title": "Intern Hardware Engineer (Electronics Engineer)",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3095120",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-27T19:01:38.695507+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "HARDWARE"
+      ]
+    },
+    {
+      "id": "qualcomm_3101054",
+      "title": "FY27 Intern - Machine Learning & Embedded Systems Engineering Intern - 6 months, Salzburg",
+      "company": "Qualcomm",
+      "location": "Bengaluru / Hyderabad, India",
+      "description": "Qualcomm student/interim engineering internship opportunity.",
+      "skills_hint": [
+        "Hardware",
+        "RTL",
+        "Embedded",
+        "Qualcomm"
+      ],
+      "deadline": "Open / Apply on Qualcomm Careers",
+      "url": "https://careers.qualcomm.com/careers/job/3101054",
+      "source": "Qualcomm Careers Direct",
+      "fetched_at": "2026-12-27T19:01:38.695517+00:00",
+      "match_score": 80,
+      "matching_skills": [
+        "EMBEDDED"
+      ]
+    },
+    {
+      "id": "remoteok_1139530",
+      "title": "Full Stack Software Engineer",
+      "company": "SkyCell AG",
+      "location": "",
+      "description": "full stack, dev, design, react, front end, infosec, docker, technical, customer support, testing, marketing, quality assurance, finance, java, postgres, typescript, api, ops, sys admin, medical, engineer, backend, digital nomad",
+      "skills_hint": [
+        "full stack",
+        "dev",
+        "design",
+        "react",
+        "front end",
+        "infosec",
+        "docker",
+        "technical",
+        "customer support",
+        "testing",
+        "marketing",
+        "quality assurance",
+        "finance",
+        "java",
+        "postgres",
+        "typescript",
+        "api",
+        "ops",
+        "sys admin",
+        "medical",
+        "engineer",
+        "backend",
+        "digital nomad"
+      ],
+      "deadline": "Active",
+      "url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+      "source": "RemoteOK",
+      "fetched_at": "2026-12-27T19:01:56.086688+00:00",
+      "match_score": 75,
+      "matching_skills": [
+        "FRONTEND",
+        "React",
+        "Git"
       ]
     },
     {
@@ -203,10 +264,10 @@
       "skills_hint": [
         "hardware"
       ],
-      "deadline": "2027-01-03 (7 days left)",
+      "deadline": "2027-01-03 (6 days left)",
       "url": "https://unstop.com/internships/hardware-internship-thales-group-1869819",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:45.721981+00:00",
+      "fetched_at": "2026-12-27T19:01:46.980950+00:00",
       "match_score": 70,
       "matching_skills": [
         "HARDWARE"
@@ -221,13 +282,31 @@
       "skills_hint": [
         "iot"
       ],
-      "deadline": "2027-01-09 (12 days left)",
+      "deadline": "2027-01-09 (11 days left)",
       "url": "https://unstop.com/internships/iot-internship-native-tech-hub-software-solutions-private-limited-1891790",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:47.012465+00:00",
+      "fetched_at": "2026-12-27T19:01:48.041745+00:00",
       "match_score": 70,
       "matching_skills": [
         "IOT"
+      ]
+    },
+    {
+      "id": "unstop_1893445",
+      "title": "Frontend Developer Internship ",
+      "company": "PaintOrbit Limited ",
+      "location": "India (Pan_india)",
+      "description": "Internship at PaintOrbit Limited ",
+      "skills_hint": [
+        "developer"
+      ],
+      "deadline": "2027-01-09 (11 days left)",
+      "url": "https://unstop.com/internships/frontend-developer-internship-paintorbit-limited-1893445",
+      "source": "Unstop Internships",
+      "fetched_at": "2026-12-27T19:01:49.770353+00:00",
+      "match_score": 70,
+      "matching_skills": [
+        "FRONTEND"
       ]
     },
     {
@@ -239,28 +318,10 @@
       "skills_hint": [
         "developer"
       ],
-      "deadline": "2027-01-04 (8 days left)",
+      "deadline": "2027-01-04 (7 days left)",
       "url": "https://unstop.com/internships/frontend-developer-internship-fasal-vimaan-1886270",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:49.308970+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1869794",
-      "title": "Full Stack Developer Internship",
-      "company": "Open MNC LLP",
-      "location": "India (City)",
-      "description": "Internship at Open MNC LLP",
-      "skills_hint": [
-        "developer"
-      ],
-      "deadline": "2026-12-31 (4 days left)",
-      "url": "https://unstop.com/internships/full-stack-developer-internship-open-mnc-llp-1869794",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:49.308973+00:00",
+      "fetched_at": "2026-12-27T19:01:49.770361+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -275,28 +336,10 @@
       "skills_hint": [
         "frontend"
       ],
-      "deadline": "2027-01-10 (14 days left)",
+      "deadline": "2027-01-10 (13 days left)",
       "url": "https://unstop.com/internships/frontend-development-internship-codeatrix-1853968",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:53.539961+00:00",
-      "match_score": 70,
-      "matching_skills": [
-        "FRONTEND"
-      ]
-    },
-    {
-      "id": "unstop_1889784",
-      "title": "Full Stack Web Developer Internship",
-      "company": "Vforever",
-      "location": "India (City)",
-      "description": "Internship at Vforever",
-      "skills_hint": [
-        "web"
-      ],
-      "deadline": "2026-12-27 (13 hours left)",
-      "url": "https://unstop.com/internships/full-stack-web-developer-internship-vforever-1889784",
-      "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:54.304824+00:00",
+      "fetched_at": "2026-12-27T19:01:54.124255+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -311,10 +354,10 @@
       "skills_hint": [
         "web"
       ],
-      "deadline": "2027-01-08 (11 days left)",
+      "deadline": "2027-01-08 (10 days left)",
       "url": "https://unstop.com/internships/full-stack-web-development-internship-teknowgrade-pvtltd-1890492",
       "source": "Unstop Internships",
-      "fetched_at": "2026-12-26T19:01:54.304827+00:00",
+      "fetched_at": "2026-12-27T19:01:55.555425+00:00",
       "match_score": 70,
       "matching_skills": [
         "FRONTEND"
@@ -334,7 +377,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://innerve-11.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058495+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140968+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -356,7 +399,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://techacks05.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058506+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140972+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -378,7 +421,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://coderave-2.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:36.196572+00:00",
+      "fetched_at": "2026-12-27T19:01:36.139579+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -400,7 +443,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://eclipse.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:36.196583+00:00",
+      "fetched_at": "2026-12-27T19:01:36.139588+00:00",
       "match_score": 99,
       "matching_skills": [
         "AI",
@@ -422,7 +465,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacksprint-3.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058464+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140937+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -443,7 +486,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-mas.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058491+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140962+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -464,7 +507,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://incursion-of-coders-hackathon-hour.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058537+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140994+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
@@ -485,13 +528,33 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://makeathon-9.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058554+00:00",
+      "fetched_at": "2026-12-27T19:01:35.141004+00:00",
       "match_score": 95,
       "matching_skills": [
         "AI",
         "WEB",
         "HACK",
         "CODE"
+      ]
+    },
+    {
+      "id": "devfolio_f0f28765a7474538b34069fe39ee811b",
+      "name": "HorizonFest 2027",
+      "platform": "Devfolio",
+      "tagline": "Out of the Box, Beyond Intelligence",
+      "description": "Horizon Fest 2027 is a two-day hackathon organised at Biratnagar International College on January 1–2, 2027. Bringing together innovative minds, the event challenges participants to develop creative, practical and technology-driven solutions to transportation challenges in Biratnagar, with a mandatory AI integration surprise challenge to test their adaptability, problem-solving and technical skills.",
+      "dates": "2027-01-01 to 2027-01-02",
+      "location": "Biratnagar International College, Brikuti Marg, Biratnagar, Koshi Province, Nepal",
+      "is_online": false,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://horizonfest2027.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-27T19:01:35.140966+00:00",
+      "match_score": 85,
+      "matching_skills": [
+        "AI",
+        "HACK",
+        "INNOVAT"
       ]
     },
     {
@@ -506,7 +569,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-with-gdg-s4.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058504+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140975+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -526,7 +589,27 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://goa-buildathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058514+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140991+00:00",
+      "match_score": 85,
+      "matching_skills": [
+        "AI",
+        "HACK",
+        "INNOVAT"
+      ]
+    },
+    {
+      "id": "devfolio_342ebbc273ba4402bc850ea0f66042f5",
+      "name": "UEC BuildFest Hackathon 2027",
+      "platform": "Devfolio",
+      "tagline": "24-Hour Flagship Offline Hackathon by GDG on Campus – UEC Ujjain",
+      "description": "UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into real-world system engineering, rapid prototyping, and deployable MVPs, UEC BuildFest brings together top builders for an intense 24-hour sprint.\n\nHow It Works\nPhase 1 — Online Screening (Dec 15, 2026 – Jan 3, 2027):\nForm a team of 2–4 members under the Open Innovation theme. Submit your Presentation Deck (PPT/PDF), a working MVP/prototype (GitHub repo or live link), and a YouTube demo video showcasing your solution to a real sociological, infrastructural, or economic challenge.\n\nShortlist Announcement (Jan 10, 2027):\nThe top 20–25 teams (~80 finalists) will be shortlisted by our technical and advisory panel to advance to the on-campus finale.\n\nPhase 2 — 24-Hour Offline Finale (Jan 16–17, 2027 | UEC Campus, Ujjain):\nShortlisted teams will build solutions from scratch on curated on-spot problem statements released at kickoff. The sprint features continuous mentorship, multi-round technical checkpoints, full 24-hour on-campus hospitality (workspace, meals, refreshments, Wi-Fi/power backup, overnight rest setup), and final live product demos before our industry and academic jury.\n\nWhat You Get\nPrize pool & partner track rewards\n\nDeveloper tool credits & swags\n\nOfficial verifiable digital certificates powered by Give My Certificate\n\nDirect exposure to industry mentors, jury members, and peers\n\nEligibility & Team Size\nOpen to all undergraduate and postgraduate college students.\n\nTeam Size: 2 to 4 members (cross-college and cross-year teams allowed).(atleast 1 Female )",
+      "dates": "2026-12-24 to 2027-01-03",
+      "location": "Online",
+      "is_online": true,
+      "prizes": "Prize pool & perks listed on site",
+      "url": "https://uec-buildfest.devfolio.co",
+      "source": "Devfolio API",
+      "fetched_at": "2026-12-27T19:01:35.140996+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -546,7 +629,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://startup-sengal-2026.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058542+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140998+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -566,7 +649,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-1736.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058546+00:00",
+      "fetched_at": "2026-12-27T19:01:35.141002+00:00",
       "match_score": 85,
       "matching_skills": [
         "HACK",
@@ -575,18 +658,18 @@
       ]
     },
     {
-      "id": "devfolio_342ebbc273ba4402bc850ea0f66042f5",
-      "name": "UEC BuildFest Hackathon 2027",
+      "id": "devfolio_6a93e677694341d3a3c7b726691605d4",
+      "name": "DUHacks 6.0",
       "platform": "Devfolio",
-      "tagline": "24-Hour Flagship Offline Hackathon by GDG on Campus – UEC Ujjain",
-      "description": "UEC BuildFest is the flagship 24-hour offline hackathon hosted by Google Developer Group (GDG) on Campus – Ujjain Engineering College (UEC), Ujjain. Designed to push student developers beyond slide decks into real-world system engineering, rapid prototyping, and deployable MVPs, UEC BuildFest brings together top builders for an intense 24-hour sprint.\n\nHow It Works\nPhase 1 — Online Screening (Dec 15, 2026 – Jan 3, 2027):\nForm a team of 2–4 members under the Open Innovation theme. Submit your Presentation Deck (PPT/PDF), a working MVP/prototype (GitHub repo or live link), and a YouTube demo video showcasing your solution to a real sociological, infrastructural, or economic challenge.\n\nShortlist Announcement (Jan 10, 2027):\nThe top 20–25 teams (~80 finalists) will be shortlisted by our technical and advisory panel to advance to the on-campus finale.\n\nPhase 2 — 24-Hour Offline Finale (Jan 16–17, 2027 | UEC Campus, Ujjain):\nShortlisted teams will build solutions from scratch on curated on-spot problem statements released at kickoff. The sprint features continuous mentorship, multi-round technical checkpoints, full 24-hour on-campus hospitality (workspace, meals, refreshments, Wi-Fi/power backup, overnight rest setup), and final live product demos before our industry and academic jury.\n\nWhat You Get\nPrize pool & partner track rewards\n\nDeveloper tool credits & swags\n\nOfficial verifiable digital certificates powered by Give My Certificate\n\nDirect exposure to industry mentors, jury members, and peers\n\nEligibility & Team Size\nOpen to all undergraduate and postgraduate college students.\n\nTeam Size: 2 to 4 members (cross-college and cross-year teams allowed).(atleast 1 Female )",
-      "dates": "2026-12-24 to 2027-01-03",
-      "location": "Online",
-      "is_online": true,
+      "tagline": "Overtake the Ordinary",
+      "description": "**Great ideas deserve more than just a starting line.🏁**\n\nDUHacks 6.0 is a 36-hour national-level hybrid hackathon organized by Google Developer Groups on Campus, Dharmsinh Desai University (DDU), bringing together passionate developers, innovators, and problem-solvers from across the country.\n\nWith a legacy of five successful editions, DUHacks continues to foster innovation, empower emerging talent, and create opportunities for meaningful collaboration. Whether you're a first-time hacker or an experienced developer, DUHacks is your platform to experiment, learn, and transform ideas into impactful solutions.\n\nInspired by the spirit of Formula 1, this edition brings together speed, precision, creativity, and teamwork. Get ready to challenge conventions, explore emerging technologies, connect with like-minded individuals, and learn from industry experts.\n\n**Fuel your passion. Accelerate innovation. Overtake the Ordinary🏎️**",
+      "dates": "2027-03-13 to 2027-03-14",
+      "location": "In-Person",
+      "is_online": false,
       "prizes": "Prize pool & perks listed on site",
-      "url": "https://uec-buildfest.devfolio.co",
+      "url": "https://duhacks6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058549+00:00",
+      "fetched_at": "2026-12-27T19:01:36.139555+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -595,18 +678,18 @@
       ]
     },
     {
-      "id": "devfolio_752b3f24fe6c47f495239a08416262f7",
-      "name": "SKYVEX'27",
-      "platform": "Devfolio",
-      "tagline": "",
-      "description": "- SKYVEX'26 is an online hackathon organized by student council TIT (Technocrats Institute of Technology). It brings teams together for an online coding challenge.\n- As a team participant, you can put your coding and problem-solving skills into action. Take the next step with a hackathon experience built around the SKYVEX'26 challenge.\n- Bring your team spirit to SKYVEX'26 and take on the online coding challenge. Make your next move with Technocrats Institute of Technology.\n\n### Idea Submission through Unstop\n\nROUND 1: STARTUP IDEA PITCH\n\nChoose ONE problem statement from the following five tracks:\n\n- •HealthTech & Accessibility: Healthcare, telemedicine and assistive technology.\n- •Agriculture, Food & Rural Enterprise: Smart farming, food supply and rural development.\n- •ClimateTech, Energy & Smart Cities: Clean energy, sustainability and smart infrastructure.\n- •Digital Trust, Finance & Governance: FinTech, cybersecurity and e-governance.\n- •Education, Industry & Inclusive Commerce: EdTech, skill development and industrial innovation.\n\nSUBMISSION RULES:  \n• Select ONE problem statement.  \n• Submit ONE pitch deck per team.  \n• Mention the selected track and problem statement on slide 1.  \n• Explain your problem, solution and expected impact.\n\nFormat: PPTX or PDF",
-      "dates": "2026-12-15 to 2027-01-09",
-      "location": "Online",
+      "id": "unstop_1895289",
+      "name": "SUPERBRAIN – The Ultimate Intelligence & Innovation Challenge",
+      "platform": "Unstop",
+      "tagline": "Organized by Admiezo Solutions Pvt Lmtd",
+      "description": "Hackathon hosted by Admiezo Solutions Pvt Lmtd",
+      "dates": "Deadline: 2027-03-16 (2 months left)",
+      "location": "Online / Campus",
       "is_online": true,
-      "prizes": "Prize pool & perks listed on site",
-      "url": "https://skyvex.devfolio.co",
-      "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058559+00:00",
+      "prizes": "Prizes Available",
+      "url": "https://unstop.com/hackathons/superbrain-the-ultimate-intelligence-innovation-challenge-admiezo-solutions-pvt-lmtd-1895289",
+      "source": "Unstop API",
+      "fetched_at": "2026-12-27T19:01:37.655365+00:00",
       "match_score": 85,
       "matching_skills": [
         "AI",
@@ -626,7 +709,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://woc6.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058498+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140970+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -645,7 +728,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hack-nexus.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058501+00:00",
+      "fetched_at": "2026-12-27T19:01:35.140988+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -664,7 +747,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://flat-hack.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:35.058556+00:00",
+      "fetched_at": "2026-12-27T19:01:35.141006+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -683,7 +766,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://susegad-sprint-1.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:36.196554+00:00",
+      "fetched_at": "2026-12-27T19:01:36.139576+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -702,7 +785,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://educathon.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:36.196576+00:00",
+      "fetched_at": "2026-12-27T19:01:36.139582+00:00",
       "match_score": 75,
       "matching_skills": [
         "HACK",
@@ -711,7 +794,7 @@
     },
     {
       "id": "devfolio_6809cd2d90a14f429549a204702088c6",
-      "name": "Hacktonix '27",
+      "name": "Hacktonix'27",
       "platform": "Devfolio",
       "tagline": "",
       "description": "**Hacktonix** is a 24-hour live hackathon organised by Team XplOriCa at **Phoenix**, the annual techno-management fest of Future Institute of Engineering and Management.\n\nFrom brainstorming and coding to intense testing and pitching, Hacktonix is where creativity meets execution, all in a race against time. With mentorship from industry experts, exciting goodies, and a highly collaborative environment, it’s more of an adventure than just a competition.\n\nSo techies, are you ready to take on the challenge at Hacktonix?",
@@ -721,7 +804,7 @@
       "prizes": "Prize pool & perks listed on site",
       "url": "https://hacktonix-27.devfolio.co",
       "source": "Devfolio API",
-      "fetched_at": "2026-12-26T19:01:36.196579+00:00",
+      "fetched_at": "2026-12-27T19:01:36.139584+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -729,18 +812,18 @@
       ]
     },
     {
-      "id": "unstop_1891302",
-      "name": "Zenithon 2.0 – Zenith of Hacks Burst of Ideas",
+      "id": "unstop_1894842",
+      "name": "MechNova: New Year Edition",
       "platform": "Unstop",
-      "tagline": "Organized by Panimalar Engineering College (PEC), Chennai",
-      "description": "Hackathon hosted by Panimalar Engineering College (PEC), Chennai",
-      "dates": "Deadline: 2027-01-08 (11 days left)",
+      "tagline": "Organized by Vellore Institute of Technology (VIT), Chennai",
+      "description": "Hackathon hosted by Vellore Institute of Technology (VIT), Chennai",
+      "dates": "Deadline: 2027-01-06 (9 days left)",
       "location": "Online / Campus",
       "is_online": true,
-      "prizes": ", , ",
-      "url": "https://unstop.com/hackathons/zenithon-20-zenith-of-hacks-burst-of-ideas-panimalar-engineering-college-pec-chennai-1891302",
+      "prizes": "Prizes Available",
+      "url": "https://unstop.com/hackathons/mechnova-new-year-edition-vellore-institute-of-technology-vit-chennai-1894842",
       "source": "Unstop API",
-      "fetched_at": "2026-12-26T19:01:37.060171+00:00",
+      "fetched_at": "2026-12-27T19:01:37.655379+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
@@ -748,82 +831,25 @@
       ]
     },
     {
-      "id": "unstop_1892385",
-      "name": "CodeQuest",
+      "id": "unstop_1892683",
+      "name": "FirstCheq's Build with AI challenge || Entrepreneurship Cel,",
       "platform": "Unstop",
-      "tagline": "Organized by Anil Neerukonda Institute of Technology and Sciences",
-      "description": "Hackathon hosted by Anil Neerukonda Institute of Technology and Sciences",
-      "dates": "Deadline: 2027-01-30 (1 month left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": ", ",
-      "url": "https://unstop.com/hackathons/codequest-anil-neerukonda-institute-of-technology-and-sciences-1892385",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-26T19:01:37.060175+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
-        "CODE"
-      ]
-    },
-    {
-      "id": "unstop_1889920",
-      "name": "Craft N Code Gujarat",
-      "platform": "Unstop",
-      "tagline": "Organized by International Institute of Information Technology (IIIT), Bhubaneswar",
-      "description": "Hackathon hosted by International Institute of Information Technology (IIIT), Bhubaneswar",
-      "dates": "Deadline: 2026-12-31 (4 days left)",
+      "tagline": "Organized by E-Cell, IIT Bombay",
+      "description": "Hackathon hosted by E-Cell, IIT Bombay",
+      "dates": "Deadline: 2027-01-10 (12 days left)",
       "location": "Online / Campus",
       "is_online": true,
       "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/craft-n-code-gujarat-d3-2026-tech-fest-iiit-bhubaneswar-international-institute-of-information-technology-iii-1889920",
+      "url": "https://unstop.com/hackathons/firstcheqs-build-with-ai-challenge-entrepreneurship-cel-e-cell-iit-bombay-1892683",
       "source": "Unstop API",
-      "fetched_at": "2026-12-26T19:01:37.060196+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
-        "CODE"
-      ]
-    },
-    {
-      "id": "unstop_1888850",
-      "name": "CineSynth (🎬 AI Wizarding Film Challenge)",
-      "platform": "Unstop",
-      "tagline": "Organized by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-      "description": "Hackathon hosted by Bharati Vidyapeeth Deemed University Department of Engineering and Technology, Navi Mumbai",
-      "dates": "Deadline: 2027-01-10 (13 days left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/cinesynth-ai-wizarding-film-challenge-alkemy-bharati-vidyapeeth-deemed-university-department-of-engineering-a-1888850",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-26T19:01:37.060218+00:00",
+      "fetched_at": "2026-12-27T19:01:37.655416+00:00",
       "match_score": 75,
       "matching_skills": [
         "AI",
         "HACK"
-      ]
-    },
-    {
-      "id": "unstop_1851454",
-      "name": "Technocrats Innovation Challenge 2k27",
-      "platform": "Unstop",
-      "tagline": "Organized by Technocrats Institute Of Technology & Science",
-      "description": "Hackathon hosted by Technocrats Institute Of Technology & Science",
-      "dates": "Deadline: 2027-02-21 (1 month left)",
-      "location": "Online / Campus",
-      "is_online": true,
-      "prizes": "Prizes Available",
-      "url": "https://unstop.com/hackathons/technocrats-innovation-challenge-2k27-technocrats-institute-of-technology-science-1851454",
-      "source": "Unstop API",
-      "fetched_at": "2026-12-26T19:01:37.060220+00:00",
-      "match_score": 75,
-      "matching_skills": [
-        "HACK",
-        "INNOVAT"
       ]
     }
   ],
-  "all_scored_jobs_count": 155,
-  "all_scored_hackathons_count": 45
+  "all_scored_jobs_count": 152,
+  "all_scored_hackathons_count": 46
 }
